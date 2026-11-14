@@ -1,0 +1,143 @@
+{
+  "registered_plan": {
+    "demand_seeds": [
+      21001,
+      21002
+    ],
+    "traffic_seeds": [
+      8301,
+      8302
+    ],
+    "workloads": [
+      60,
+      100
+    ],
+    "deadline_minutes": [
+      30
+    ],
+    "algorithms": [
+      "greedy",
+      "alns"
+    ],
+    "paired_cases": 8,
+    "runs": 16,
+    "workers": 1
+  },
+  "registered_protocol_sha256": "5eb4beb21df740ad04a224410b9c8bd9067e903a4b6d97423e6af22ec2c0498a",
+  "seed_audit": {
+    "status": "PASS",
+    "scanned_json_files": 675,
+    "scanned_paths_sha256": "f200ecf20d04bb7b042b9c93982c319d9c104311731e4cb4fb58440542db5924",
+    "observed_seed_fields": {
+      "demand": [
+        0,
+        11001,
+        11002,
+        11003,
+        11004,
+        11005
+      ],
+      "traffic": [
+        0,
+        7301,
+        7302,
+        7303,
+        7304,
+        7305
+      ],
+      "scenario_generator": [
+        5100
+      ]
+    },
+    "generic_seed_fields": {
+      "unique_count": 15733,
+      "values_sha256": "ef65acd0569e451b52b6015862849aa0a270c010512b38677c19b6dd8e499d18"
+    },
+    "original_effective_demand_rng_seeds": [
+      5130,
+      5160,
+      5200
+    ],
+    "collisions": [],
+    "scope": "Workspace persisted configuration/scenario/experiment/research artifacts. Registered future-plan references excluded; no claim about unrecorded external executions.",
+    "seed_selection": "Exact pre-existing plan, not selected from observed new outcomes"
+  },
+  "cells": [
+    {
+      "tasks": 60,
+      "deadline_minutes": 30,
+      "demand_seed": 21001,
+      "traffic_seed": 8301
+    },
+    {
+      "tasks": 60,
+      "deadline_minutes": 30,
+      "demand_seed": 21001,
+      "traffic_seed": 8302
+    },
+    {
+      "tasks": 60,
+      "deadline_minutes": 30,
+      "demand_seed": 21002,
+      "traffic_seed": 8301
+    },
+    {
+      "tasks": 60,
+      "deadline_minutes": 30,
+      "demand_seed": 21002,
+      "traffic_seed": 8302
+    },
+    {
+      "tasks": 100,
+      "deadline_minutes": 30,
+      "demand_seed": 21001,
+      "traffic_seed": 8301
+    },
+    {
+      "tasks": 100,
+      "deadline_minutes": 30,
+      "demand_seed": 21001,
+      "traffic_seed": 8302
+    },
+    {
+      "tasks": 100,
+      "deadline_minutes": 30,
+      "demand_seed": 21002,
+      "traffic_seed": 8301
+    },
+    {
+      "tasks": 100,
+      "deadline_minutes": 30,
+      "demand_seed": 21002,
+      "traffic_seed": 8302
+    }
+  ],
+  "scenario_sha256": {
+    "risk_confirm_n60_d30_g21001_t8301": "0e2133fcbb23d2511922716e042c29a1236506bf88039fba0967ceedea549847",
+    "risk_confirm_n60_d30_g21001_t8302": "52aba4a857f4a2bd616dd1c0e8c3e857618f66dd5fd7e1bd2fc1f8d611dae00f",
+    "risk_confirm_n60_d30_g21002_t8301": "30be99ee6cf2347f02fd1494ef73357f4133bda6baf2dc695de8bd0c0192ee7e",
+    "risk_confirm_n60_d30_g21002_t8302": "72e6d6cc615e7a777f7445bff0c79771c0ac1e798358db2b31cae7430895a875",
+    "risk_confirm_n100_d30_g21001_t8301": "6dc04f1a360b143764b05d1bb640e92fce0d405291d5697a057532ae7cc06f20",
+    "risk_confirm_n100_d30_g21001_t8302": "92736e87d37f82f932e234835386e32f889ae5695ed783d785c51cdd057d26d2",
+    "risk_confirm_n100_d30_g21002_t8301": "e32dd5ec9caae14241b6a4f9ea14e6dfeda7caea94b180915d0fde52a177b168",
+    "risk_confirm_n100_d30_g21002_t8302": "a9e74018ef042b25bca795d0c102549fd9b1f6e7c1825e84570226fe25bbae7e"
+  },
+  "frozen_model_version": "catboost:8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+  "feature_order": [
+    "predicted_slack_seconds",
+    "stop_position",
+    "trip_stop_count",
+    "trip_predicted_travel_seconds",
+    "trip_predicted_waiting_seconds",
+    "task_quantity",
+    "trip_total_parcels"
+  ],
+  "policy_configuration_sha256": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+  "production_simulation_config_sha256": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe",
+  "replay_checks": "Both algorithms on first registered cell, decision-log Engine replay, no optimizer refit/rerun; 16 primary policy runs plus 2 integrity replays",
+  "metrics": "Frozen existing probability_metrics: ROC-AUC/AP/Brier/reliability/ECE10; n<50 or either class<5 -> N/A. Pooled and per scenario/policy; no IID row CI.",
+  "support_policy": "Report all finite early-warning predictions offline and separate common-support metrics. API probability remains null outside frozen TRAIN ranges. No extrapolation described as supported.",
+  "confirmation_thresholds": "No final-confirmation acceptance thresholds registered. Prior minimum_VAL improvements are model-selection rules only. Final conclusion must be descriptive MIXED, not post-hoc CONFIRMED/NOT CONFIRMED.",
+  "no_new_threshold_or_fit": true,
+  "workers": 1
+}

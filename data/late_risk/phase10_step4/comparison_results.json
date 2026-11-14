@@ -1,0 +1,4110 @@
+{
+  "provenance": {
+    "configuration_sha256": "2f38c1a783ddeaee8d39c055292a2b525135350c3cf7b2fb47a83cb632beccc8",
+    "frozen_selection_sha256": "eac7b7ca83dfd4683ec1045f71da933712225d00c5af5d6e5451ae7203f1971f",
+    "code_sha256": "051f659eb00a269ae3dc724e4b983e359a62ed0cd266f4bb65d624a7c62771e7",
+    "risk_version": "c16abcb85979d4348f58644683e2e896c9ab5f19b5aaad7f8fb6472900b4eb0e",
+    "pilot_outcome_refit": false
+  },
+  "primary_robust_disagreement_counts": {
+    "robust_disagreement_pairs": 3,
+    "primary_binary:group_better": 1,
+    "secondary_lateness:group_better": 2,
+    "primary_binary:tie": 2,
+    "secondary_lateness:slack_better": 1
+  },
+  "by_environment": {
+    "g11002:t7304": {},
+    "g11003:t7305": {
+      "robust_disagreement_pairs": 2,
+      "primary_binary:tie": 2,
+      "secondary_lateness:group_better": 1,
+      "secondary_lateness:slack_better": 1
+    },
+    "g11005:t7302": {
+      "robust_disagreement_pairs": 1,
+      "primary_binary:group_better": 1,
+      "secondary_lateness:group_better": 1
+    }
+  },
+  "by_state": {
+    "n100_d30_g11002_t7304:d24": {},
+    "n100_d30_g11002_t7304:d44": {},
+    "n140_d30_g11005_t7302:d16": {},
+    "n140_d30_g11005_t7302:d29": {},
+    "n140_d30_g11005_t7302:d37": {
+      "robust_disagreement_pairs": 1,
+      "primary_binary:group_better": 1,
+      "secondary_lateness:group_better": 1
+    },
+    "n180_d15_g11003_t7305:d14": {},
+    "n180_d15_g11003_t7305:d20": {},
+    "n180_d15_g11003_t7305:d30": {
+      "robust_disagreement_pairs": 2,
+      "primary_binary:tie": 2,
+      "secondary_lateness:group_better": 1,
+      "secondary_lateness:slack_better": 1
+    }
+  },
+  "outcome_informative_robust_disagreement_states": 1,
+  "method_anchor_ranking_by_cohort": {
+    "all": {
+      "slack_only_calibration": {
+        "anchor_pairs": 38,
+        "outcome_tie": 17,
+        "concordant": 17,
+        "discordant": 3,
+        "too_close_or_tied": 1
+      },
+      "global_residual_probability": {
+        "anchor_pairs": 38,
+        "outcome_tie": 17,
+        "concordant": 17,
+        "too_close_or_tied": 2,
+        "discordant": 2
+      },
+      "group_residual_probability": {
+        "anchor_pairs": 38,
+        "outcome_tie": 17,
+        "concordant": 19,
+        "too_close_or_tied": 1,
+        "discordant": 1
+      }
+    },
+    "random_control": {
+      "slack_only_calibration": {
+        "anchor_pairs": 38,
+        "outcome_tie": 17,
+        "concordant": 17,
+        "discordant": 3,
+        "too_close_or_tied": 1
+      },
+      "global_residual_probability": {
+        "anchor_pairs": 38,
+        "outcome_tie": 17,
+        "concordant": 17,
+        "too_close_or_tied": 2,
+        "discordant": 2
+      },
+      "group_residual_probability": {
+        "anchor_pairs": 38,
+        "outcome_tie": 17,
+        "concordant": 19,
+        "too_close_or_tied": 1,
+        "discordant": 1
+      }
+    },
+    "disagreement_focus": {
+      "slack_only_calibration": {},
+      "global_residual_probability": {},
+      "group_residual_probability": {}
+    }
+  },
+  "by_cohort": {
+    "random_control": {
+      "robust_disagreement_pairs": 3,
+      "primary_binary:group_better": 1,
+      "secondary_lateness:group_better": 2,
+      "primary_binary:tie": 2,
+      "secondary_lateness:slack_better": 1
+    },
+    "disagreement_focus": {}
+  },
+  "all_anchor_pairs": [
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "2de0cdd66a4f6728",
+      "candidate_b": "fa57ac1b4649f8ca",
+      "task_id": "task_009",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2511013215859031,
+        "global_residual_probability": 0.1634185952090946,
+        "group_residual_probability": 0.18152720621856425
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.2674897119341564,
+        "global_residual_probability": 0.20234470158343484,
+        "group_residual_probability": 0.21827676240208876
+      },
+      "slack_probability_gap": -0.01638839034825329,
+      "group_probability_gap": -0.03674955618352452,
+      "global_probability_gap": -0.03892610637434024,
+      "raw_slack_gap_seconds": 41.47582699999998,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          298.855906,
+          257.380079
+        ],
+        "trip_stop_count": [
+          3,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          1292.8332611777705,
+          942.6638837706978
+        ],
+        "trip_predicted_waiting_seconds": [
+          603.547947,
+          752.992117
+        ],
+        "trip_stop_count_band": [
+          "3+",
+          "2"
+        ],
+        "trip_predicted_travel_band": [
+          ">=1200",
+          "[600,1200)"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "2de0cdd66a4f6728",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:18:51.108498+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "fa57ac1b4649f8ca",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:15:21.510853+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "tie",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "too_close_or_tied",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "too_close_or_tied"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "2de0cdd66a4f6728",
+      "candidate_b": "b03c4865eef75342",
+      "task_id": "task_009",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2511013215859031,
+        "global_residual_probability": 0.1634185952090946,
+        "group_residual_probability": 0.18152720621856425
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.8738738738738738,
+        "global_residual_probability": 0.8550548112058465,
+        "group_residual_probability": 0.901699716713881
+      },
+      "slack_probability_gap": -0.6227725522879708,
+      "group_probability_gap": -0.7201725104953168,
+      "global_probability_gap": -0.6916362159967518,
+      "raw_slack_gap_seconds": 340.513234,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          298.855906,
+          -41.657328
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1292.8332611777705,
+          1256.1454606062143
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "2de0cdd66a4f6728",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:18:51.108498+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "b03c4865eef75342",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:25:42.219340+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 410.21934,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "2de0cdd66a4f6728",
+      "candidate_b": "d29ddf6e1b6bf09b",
+      "task_id": "task_009",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2511013215859031,
+        "global_residual_probability": 0.1634185952090946,
+        "group_residual_probability": 0.18152720621856425
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 0.9994924888347544,
+        "group_residual_probability": 0.9977337110481587
+      },
+      "slack_probability_gap": -0.748898678414097,
+      "group_probability_gap": -0.8162065048295944,
+      "global_probability_gap": -0.8360738936256598,
+      "raw_slack_gap_seconds": 759.167404,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          298.855906,
+          -460.311498
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1292.8332611777705,
+          1525.355461633688
+        ],
+        "trip_predicted_waiting_seconds": [
+          603.547947,
+          752.992117
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "2de0cdd66a4f6728",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:18:51.108498+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "d29ddf6e1b6bf09b",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:34:25.248944+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 933.248944,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "fa57ac1b4649f8ca",
+      "candidate_b": "b03c4865eef75342",
+      "task_id": "task_009",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2674897119341564,
+        "global_residual_probability": 0.20234470158343484,
+        "group_residual_probability": 0.21827676240208876
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.8738738738738738,
+        "global_residual_probability": 0.8550548112058465,
+        "group_residual_probability": 0.901699716713881
+      },
+      "slack_probability_gap": -0.6063841619397174,
+      "group_probability_gap": -0.6834229543117922,
+      "global_probability_gap": -0.6527101096224116,
+      "raw_slack_gap_seconds": 299.03740700000003,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          257.380079,
+          -41.657328
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          942.6638837706978,
+          1256.1454606062143
+        ],
+        "trip_predicted_waiting_seconds": [
+          752.992117,
+          603.547947
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "fa57ac1b4649f8ca",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:15:21.510853+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "b03c4865eef75342",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:25:42.219340+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 410.21934,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "fa57ac1b4649f8ca",
+      "candidate_b": "d29ddf6e1b6bf09b",
+      "task_id": "task_009",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2674897119341564,
+        "global_residual_probability": 0.20234470158343484,
+        "group_residual_probability": 0.21827676240208876
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 0.9994924888347544,
+        "group_residual_probability": 0.9977337110481587
+      },
+      "slack_probability_gap": -0.7325102880658436,
+      "group_probability_gap": -0.7794569486460698,
+      "global_probability_gap": -0.7971477872513195,
+      "raw_slack_gap_seconds": 717.691577,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          257.380079,
+          -460.311498
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          942.6638837706978,
+          1525.355461633688
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "fa57ac1b4649f8ca",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:15:21.510853+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "d29ddf6e1b6bf09b",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:34:25.248944+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 933.248944,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "b03c4865eef75342",
+      "candidate_b": "d29ddf6e1b6bf09b",
+      "task_id": "task_009",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.8738738738738738,
+        "global_residual_probability": 0.8550548112058465,
+        "group_residual_probability": 0.901699716713881
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 0.9994924888347544,
+        "group_residual_probability": 0.9977337110481587
+      },
+      "slack_probability_gap": -0.12612612612612617,
+      "group_probability_gap": -0.09603399433427762,
+      "global_probability_gap": -0.1444376776289079,
+      "raw_slack_gap_seconds": 418.65416999999997,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          -41.657328,
+          -460.311498
+        ],
+        "trip_predicted_travel_seconds": [
+          1256.1454606062143,
+          1525.355461633688
+        ],
+        "trip_predicted_waiting_seconds": [
+          603.547947,
+          752.992117
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "b03c4865eef75342",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:25:42.219340+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 410.21934,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d24",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "d29ddf6e1b6bf09b",
+        "cohort": "random_control",
+        "task_id": "task_009",
+        "branch_trip_id": "trip_0025",
+        "actual_pickup_completion": "2019-03-04T16:34:25.248944+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 933.248944,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "318115410ee85b1d",
+      "candidate_b": "91542abb93ebb9bc",
+      "task_id": "task_070",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.4329896907216495,
+        "global_residual_probability": 0.3336885911490053,
+        "group_residual_probability": 0.42349869451697125
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.48457166057653267,
+        "group_residual_probability": 0.6229299363057325
+      },
+      "slack_probability_gap": -0.18004493249627307,
+      "group_probability_gap": -0.1994312417887612,
+      "global_probability_gap": -0.15088306942752738,
+      "raw_slack_gap_seconds": 83.94580699999999,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          148.927653,
+          64.981846
+        ],
+        "trip_predicted_travel_seconds": [
+          1161.5680396949506,
+          1275.5138477977885
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "318115410ee85b1d",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:17:46.722709+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 276.722709,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "91542abb93ebb9bc",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:15:23.928005+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 133.928005,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "318115410ee85b1d",
+      "candidate_b": "5c8caa32d0eee24b",
+      "task_id": "task_070",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.4329896907216495,
+        "global_residual_probability": 0.3336885911490053,
+        "group_residual_probability": 0.42349869451697125
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.5441696113074204,
+        "global_residual_probability": 0.3678948436865611,
+        "group_residual_probability": 0.46475195822454307
+      },
+      "slack_probability_gap": -0.11117992058577086,
+      "group_probability_gap": -0.04125326370757182,
+      "global_probability_gap": -0.034206252537555826,
+      "raw_slack_gap_seconds": 23.597064999999986,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          148.927653,
+          125.330588
+        ],
+        "trip_predicted_travel_seconds": [
+          1161.5680396949506,
+          1140.1651054505728
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "318115410ee85b1d",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:17:46.722709+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 276.722709,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "5c8caa32d0eee24b",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:10:30.649822+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "b",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "too_close_or_tied"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "318115410ee85b1d",
+      "candidate_b": "8f5cc03481f50d4a",
+      "task_id": "task_070",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.4329896907216495,
+        "global_residual_probability": 0.3336885911490053,
+        "group_residual_probability": 0.42349869451697125
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.183206106870229,
+        "global_residual_probability": 0.12185343077547706,
+        "group_residual_probability": 0.004091653027823241
+      },
+      "slack_probability_gap": 0.2497835838514205,
+      "group_probability_gap": 0.41940704148914804,
+      "global_probability_gap": 0.21183516037352823,
+      "raw_slack_gap_seconds": -209.32717900000003,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          148.927653,
+          358.254832
+        ],
+        "stop_position": [
+          2,
+          1
+        ],
+        "trip_stop_count": [
+          2,
+          1
+        ],
+        "trip_predicted_travel_seconds": [
+          1161.5680396949506,
+          1102.2408613343628
+        ],
+        "stop_position_band": [
+          "2",
+          "1"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "1"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "318115410ee85b1d",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:17:46.722709+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 276.722709,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "8f5cc03481f50d4a",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:13:21.505550+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 11.50555,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "91542abb93ebb9bc",
+      "candidate_b": "5c8caa32d0eee24b",
+      "task_id": "task_070",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.48457166057653267,
+        "group_residual_probability": 0.6229299363057325
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.5441696113074204,
+        "global_residual_probability": 0.3678948436865611,
+        "group_residual_probability": 0.46475195822454307
+      },
+      "slack_probability_gap": 0.0688650119105022,
+      "group_probability_gap": 0.15817797808118939,
+      "global_probability_gap": 0.11667681688997156,
+      "raw_slack_gap_seconds": -60.348742,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          64.981846,
+          125.330588
+        ],
+        "trip_predicted_travel_seconds": [
+          1275.5138477977885,
+          1140.1651054505728
+        ],
+        "trip_predicted_travel_band": [
+          ">=1200",
+          "[600,1200)"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "91542abb93ebb9bc",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:15:23.928005+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 133.928005,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "5c8caa32d0eee24b",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:10:30.649822+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "b",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "91542abb93ebb9bc",
+      "candidate_b": "8f5cc03481f50d4a",
+      "task_id": "task_070",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.48457166057653267,
+        "group_residual_probability": 0.6229299363057325
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.183206106870229,
+        "global_residual_probability": 0.12185343077547706,
+        "group_residual_probability": 0.004091653027823241
+      },
+      "slack_probability_gap": 0.4298285163476936,
+      "group_probability_gap": 0.6188382832779092,
+      "global_probability_gap": 0.3627182298010556,
+      "raw_slack_gap_seconds": -293.272986,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          64.981846,
+          358.254832
+        ],
+        "stop_position": [
+          2,
+          1
+        ],
+        "trip_stop_count": [
+          2,
+          1
+        ],
+        "trip_predicted_travel_seconds": [
+          1275.5138477977885,
+          1102.2408613343628
+        ],
+        "stop_position_band": [
+          "2",
+          "1"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "1"
+        ],
+        "trip_predicted_travel_band": [
+          ">=1200",
+          "[600,1200)"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "91542abb93ebb9bc",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:15:23.928005+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 133.928005,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "8f5cc03481f50d4a",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:13:21.505550+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 11.50555,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "case_id": "n100_d30_g11002_t7304",
+      "cohort": "random_control",
+      "environment": "g11002:t7304",
+      "candidate_a": "5c8caa32d0eee24b",
+      "candidate_b": "8f5cc03481f50d4a",
+      "task_id": "task_070",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.5441696113074204,
+        "global_residual_probability": 0.3678948436865611,
+        "group_residual_probability": 0.46475195822454307
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.183206106870229,
+        "global_residual_probability": 0.12185343077547706,
+        "group_residual_probability": 0.004091653027823241
+      },
+      "slack_probability_gap": 0.3609635044371914,
+      "group_probability_gap": 0.46066030519671985,
+      "global_probability_gap": 0.24604141291108406,
+      "raw_slack_gap_seconds": -232.92424400000002,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          125.330588,
+          358.254832
+        ],
+        "stop_position": [
+          2,
+          1
+        ],
+        "trip_stop_count": [
+          2,
+          1
+        ],
+        "trip_predicted_travel_seconds": [
+          1140.1651054505728,
+          1102.2408613343628
+        ],
+        "stop_position_band": [
+          "2",
+          "1"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "1"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "5c8caa32d0eee24b",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:10:30.649822+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n100_d30_g11002_t7304:d44",
+        "case_id": "n100_d30_g11002_t7304",
+        "candidate_id": "8f5cc03481f50d4a",
+        "cohort": "random_control",
+        "task_id": "task_070",
+        "branch_trip_id": "trip_0045",
+        "actual_pickup_completion": "2019-03-04T19:13:21.505550+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 11.50555,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d16",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "1ca74b231a10ec50",
+      "candidate_b": "fce6327da81f450e",
+      "task_id": "task_138",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.004770423375074538,
+        "global_residual_probability": 0.007815671944782785,
+        "group_residual_probability": 0.0
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.06168831168831169,
+        "global_residual_probability": 0.0567904993909866,
+        "group_residual_probability": 0.11847133757961784
+      },
+      "slack_probability_gap": -0.05691788831323715,
+      "group_probability_gap": -0.11847133757961784,
+      "global_probability_gap": -0.048974827446203816,
+      "raw_slack_gap_seconds": 307.620856,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          812.927948,
+          505.307092
+        ],
+        "stop_position": [
+          1,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          1080.693032797102,
+          1207.2208912100618
+        ],
+        "stop_position_band": [
+          "1",
+          "2"
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d16",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "1ca74b231a10ec50",
+        "cohort": "random_control",
+        "task_id": "task_138",
+        "branch_trip_id": "trip_0017",
+        "actual_pickup_completion": "2019-03-04T15:00:09.845747+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d16",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "fce6327da81f450e",
+        "cohort": "random_control",
+        "task_id": "task_138",
+        "branch_trip_id": "trip_0017",
+        "actual_pickup_completion": "2019-03-04T15:10:17.652850+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "tie",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "987ba3e94846ccdc",
+      "candidate_b": "48d3b80a9cb61752",
+      "task_id": "task_019",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.4759439707673569,
+        "group_residual_probability": 0.25087631447170755
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "slack_probability_gap": -0.38696537678207743,
+      "group_probability_gap": -0.7491236855282924,
+      "global_probability_gap": -0.524056029232643,
+      "raw_slack_gap_seconds": 1148.379016,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          70.745834,
+          -1077.633182
+        ],
+        "stop_position": [
+          1,
+          2
+        ],
+        "trip_stop_count": [
+          4,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          1473.8297922418055,
+          1449.2619828165055
+        ],
+        "stop_position_band": [
+          "1",
+          "2"
+        ],
+        "trip_stop_count_band": [
+          "3+",
+          "2"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "987ba3e94846ccdc",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:19:17.320939+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "48d3b80a9cb61752",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:40:31.991339+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1227.991339,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "987ba3e94846ccdc",
+      "candidate_b": "684fbf525b051423",
+      "task_id": "task_019",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.4759439707673569,
+        "group_residual_probability": 0.25087631447170755
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "slack_probability_gap": -0.38696537678207743,
+      "group_probability_gap": -0.7491236855282924,
+      "global_probability_gap": -0.524056029232643,
+      "raw_slack_gap_seconds": 1096.63038,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          70.745834,
+          -1025.884546
+        ],
+        "stop_position": [
+          1,
+          3
+        ],
+        "trip_stop_count": [
+          4,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1473.8297922418055,
+          1352.5133463952086
+        ],
+        "stop_position_band": [
+          "1",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "987ba3e94846ccdc",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:19:17.320939+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "684fbf525b051423",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:41:35.328858+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1291.328858,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "987ba3e94846ccdc",
+      "candidate_b": "657e7c3975445449",
+      "task_id": "task_019",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.4759439707673569,
+        "group_residual_probability": 0.25087631447170755
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "slack_probability_gap": -0.38696537678207743,
+      "group_probability_gap": -0.7491236855282924,
+      "global_probability_gap": -0.524056029232643,
+      "raw_slack_gap_seconds": 1708.5215560000001,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          70.745834,
+          -1637.775722
+        ],
+        "stop_position": [
+          1,
+          4
+        ],
+        "trip_predicted_travel_seconds": [
+          1473.8297922418055,
+          1814.4045235618946
+        ],
+        "stop_position_band": [
+          "1",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "987ba3e94846ccdc",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:19:17.320939+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "657e7c3975445449",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:51:13.978567+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1869.978567,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "48d3b80a9cb61752",
+      "candidate_b": "684fbf525b051423",
+      "task_id": "task_019",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "slack_probability_gap": 0.0,
+      "group_probability_gap": 0.0,
+      "global_probability_gap": 0.0,
+      "raw_slack_gap_seconds": -51.74863600000003,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          -1077.633182,
+          -1025.884546
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1449.2619828165055,
+          1352.5133463952086
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "48d3b80a9cb61752",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:40:31.991339+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1227.991339,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "684fbf525b051423",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:41:35.328858+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1291.328858,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "too_close_or_tied",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "too_close_or_tied"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "48d3b80a9cb61752",
+      "candidate_b": "657e7c3975445449",
+      "task_id": "task_019",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "slack_probability_gap": 0.0,
+      "group_probability_gap": 0.0,
+      "global_probability_gap": 0.0,
+      "raw_slack_gap_seconds": 560.14254,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          -1077.633182,
+          -1637.775722
+        ],
+        "stop_position": [
+          2,
+          4
+        ],
+        "trip_stop_count": [
+          2,
+          4
+        ],
+        "trip_predicted_travel_seconds": [
+          1449.2619828165055,
+          1814.4045235618946
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "48d3b80a9cb61752",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:40:31.991339+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1227.991339,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "657e7c3975445449",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:51:13.978567+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1869.978567,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "too_close_or_tied",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "too_close_or_tied"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "684fbf525b051423",
+      "candidate_b": "657e7c3975445449",
+      "task_id": "task_019",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 1.0,
+        "global_residual_probability": 1.0,
+        "group_residual_probability": 1.0
+      },
+      "slack_probability_gap": 0.0,
+      "group_probability_gap": 0.0,
+      "global_probability_gap": 0.0,
+      "raw_slack_gap_seconds": 611.8911760000001,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          -1025.884546,
+          -1637.775722
+        ],
+        "stop_position": [
+          3,
+          4
+        ],
+        "trip_stop_count": [
+          3,
+          4
+        ],
+        "trip_predicted_travel_seconds": [
+          1352.5133463952086,
+          1814.4045235618946
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "684fbf525b051423",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:41:35.328858+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1291.328858,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d29",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "657e7c3975445449",
+        "cohort": "random_control",
+        "task_id": "task_019",
+        "branch_trip_id": "trip_0030",
+        "actual_pickup_completion": "2019-03-04T17:51:13.978567+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 1869.978567,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "too_close_or_tied",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "too_close_or_tied"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "d0567ac4e7661db9",
+      "candidate_b": "042750ffa0d51edf",
+      "task_id": "task_115",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.007042253521126761,
+        "global_residual_probability": 0.013144539179861957,
+        "group_residual_probability": 0.0
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.7047619047619048,
+        "global_residual_probability": 0.530349167681689,
+        "group_residual_probability": 0.6535031847133758
+      },
+      "slack_probability_gap": -0.6977196512407781,
+      "group_probability_gap": -0.6535031847133758,
+      "global_probability_gap": -0.5172046285018271,
+      "raw_slack_gap_seconds": 690.387144,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          729.993927,
+          39.606783
+        ],
+        "stop_position": [
+          1,
+          2
+        ],
+        "trip_stop_count": [
+          4,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          1032.88995321712,
+          1292.273278562862
+        ],
+        "stop_position_band": [
+          "1",
+          "2"
+        ],
+        "trip_stop_count_band": [
+          "3+",
+          "2"
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "d0567ac4e7661db9",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:43:17.364230+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "042750ffa0d51edf",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:52:58.374723+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "tie",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "d0567ac4e7661db9",
+      "candidate_b": "50642d5b02ac80d7",
+      "task_id": "task_115",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.007042253521126761,
+        "global_residual_probability": 0.013144539179861957,
+        "group_residual_probability": 0.0
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.46193666260657734,
+        "group_residual_probability": 0.8157156220767072
+      },
+      "slack_probability_gap": -0.6059923696967958,
+      "group_probability_gap": -0.8157156220767072,
+      "global_probability_gap": -0.4487921234267154,
+      "raw_slack_gap_seconds": 652.181543,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          729.993927,
+          77.812384
+        ],
+        "stop_position": [
+          1,
+          3
+        ],
+        "trip_stop_count": [
+          4,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1032.88995321712,
+          1164.0676774802319
+        ],
+        "stop_position_band": [
+          "1",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "d0567ac4e7661db9",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:43:17.364230+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "50642d5b02ac80d7",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:56:01.267088+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 47.267088,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "d0567ac4e7661db9",
+      "candidate_b": "de465eaebf158668",
+      "task_id": "task_115",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.007042253521126761,
+        "global_residual_probability": 0.013144539179861957,
+        "group_residual_probability": 0.0
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.8738738738738738,
+        "global_residual_probability": 0.8485586682907024,
+        "group_residual_probability": 0.8994334277620396
+      },
+      "slack_probability_gap": -0.8668316203527471,
+      "group_probability_gap": -0.8994334277620396,
+      "global_probability_gap": -0.8354141291108405,
+      "raw_slack_gap_seconds": 768.381617,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          729.993927,
+          -38.38769
+        ],
+        "stop_position": [
+          1,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1032.88995321712,
+          1460.8538359800627
+        ],
+        "stop_position_band": [
+          "1",
+          "3+"
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "d0567ac4e7661db9",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:43:17.364230+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "de465eaebf158668",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T19:02:52.994527+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 458.994527,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "042750ffa0d51edf",
+      "candidate_b": "50642d5b02ac80d7",
+      "task_id": "task_115",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.7047619047619048,
+        "global_residual_probability": 0.530349167681689,
+        "group_residual_probability": 0.6535031847133758
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.46193666260657734,
+        "group_residual_probability": 0.8157156220767072
+      },
+      "slack_probability_gap": 0.09172728154398224,
+      "group_probability_gap": -0.16221243736333146,
+      "global_probability_gap": 0.06841250507511171,
+      "raw_slack_gap_seconds": -38.205600999999994,
+      "strict_reversal": true,
+      "robust_disagreement": true,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": true,
+      "raw_slack_group_robust_disagreement": true,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          39.606783,
+          77.812384
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1292.273278562862,
+          1164.0676774802319
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ],
+        "trip_predicted_travel_band": [
+          ">=1200",
+          "[600,1200)"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "042750ffa0d51edf",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:52:58.374723+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "50642d5b02ac80d7",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:56:01.267088+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 47.267088,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "042750ffa0d51edf",
+      "candidate_b": "de465eaebf158668",
+      "task_id": "task_115",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.7047619047619048,
+        "global_residual_probability": 0.530349167681689,
+        "group_residual_probability": 0.6535031847133758
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.8738738738738738,
+        "global_residual_probability": 0.8485586682907024,
+        "group_residual_probability": 0.8994334277620396
+      },
+      "slack_probability_gap": -0.16911196911196902,
+      "group_probability_gap": -0.24593024304866384,
+      "global_probability_gap": -0.3182095006090133,
+      "raw_slack_gap_seconds": 77.994473,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          39.606783,
+          -38.38769
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_stop_count": [
+          2,
+          4
+        ],
+        "trip_predicted_travel_seconds": [
+          1292.273278562862,
+          1460.8538359800627
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "042750ffa0d51edf",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:52:58.374723+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "de465eaebf158668",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T19:02:52.994527+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 458.994527,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "case_id": "n140_d30_g11005_t7302",
+      "cohort": "random_control",
+      "environment": "g11005:t7302",
+      "candidate_a": "50642d5b02ac80d7",
+      "candidate_b": "de465eaebf158668",
+      "task_id": "task_115",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.6130346232179226,
+        "global_residual_probability": 0.46193666260657734,
+        "group_residual_probability": 0.8157156220767072
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.8738738738738738,
+        "global_residual_probability": 0.8485586682907024,
+        "group_residual_probability": 0.8994334277620396
+      },
+      "slack_probability_gap": -0.26083925065595126,
+      "group_probability_gap": -0.08371780568533238,
+      "global_probability_gap": -0.386622005684125,
+      "raw_slack_gap_seconds": 116.200074,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          77.812384,
+          -38.38769
+        ],
+        "trip_stop_count": [
+          3,
+          4
+        ],
+        "trip_predicted_travel_seconds": [
+          1164.0676774802319,
+          1460.8538359800627
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "50642d5b02ac80d7",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T18:56:01.267088+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 47.267088,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n140_d30_g11005_t7302:d37",
+        "case_id": "n140_d30_g11005_t7302",
+        "candidate_id": "de465eaebf158668",
+        "cohort": "random_control",
+        "task_id": "task_115",
+        "branch_trip_id": "trip_0038",
+        "actual_pickup_completion": "2019-03-04T19:02:52.994527+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 458.994527,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d14",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "8e427b99b8052811",
+      "candidate_b": "6e3bd54e5976a10e",
+      "task_id": "task_011",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.11150442477876106,
+        "global_residual_probability": 0.09348355663824603,
+        "group_residual_probability": 0.004947773501924134
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.9984756097560976,
+        "global_residual_probability": 0.997208688591149,
+        "group_residual_probability": 0.9989556135770234
+      },
+      "slack_probability_gap": -0.8869711849773365,
+      "group_probability_gap": -0.9940078400750993,
+      "global_probability_gap": -0.9037251319529029,
+      "raw_slack_gap_seconds": 728.9688430000001,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          407.503456,
+          -321.465387
+        ],
+        "stop_position": [
+          1,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          852.6038458298964,
+          780.6893895032135
+        ],
+        "trip_predicted_waiting_seconds": [
+          125.256169,
+          608.968843
+        ],
+        "stop_position_band": [
+          "1",
+          "2"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d14",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "8e427b99b8052811",
+        "cohort": "random_control",
+        "task_id": "task_011",
+        "branch_trip_id": "trip_0015",
+        "actual_pickup_completion": "2019-03-04T14:26:56.707637+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d14",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "6e3bd54e5976a10e",
+        "cohort": "random_control",
+        "task_id": "task_011",
+        "branch_trip_id": "trip_0015",
+        "actual_pickup_completion": "2019-03-04T14:38:21.396551+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 373.396551,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "3ee9279818dadf48",
+      "candidate_b": "9c3ab715c9d52587",
+      "task_id": "task_060",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.11150442477876106,
+        "global_residual_probability": 0.07810596833130329,
+        "group_residual_probability": 0.029904306220095694
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.21000812017864393,
+        "group_residual_probability": 0.23028720626631854
+      },
+      "slack_probability_gap": -0.16963436525682618,
+      "group_probability_gap": -0.20038290004622286,
+      "global_probability_gap": -0.13190215184734064,
+      "raw_slack_gap_seconds": 195.72994899999998,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          445.701846,
+          249.971897
+        ],
+        "trip_stop_count": [
+          3,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          920.6066250290519,
+          1003.6999720979032
+        ],
+        "trip_predicted_waiting_seconds": [
+          0.0,
+          202.636602
+        ],
+        "trip_stop_count_band": [
+          "3+",
+          "2"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "3ee9279818dadf48",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:24:18.392067+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "9c3ab715c9d52587",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:28:27.559604+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "tie",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "3ee9279818dadf48",
+      "candidate_b": "46d6796974643f62",
+      "task_id": "task_060",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.11150442477876106,
+        "global_residual_probability": 0.07810596833130329,
+        "group_residual_probability": 0.029904306220095694
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.21082013804303695,
+        "group_residual_probability": 0.480823199251637
+      },
+      "slack_probability_gap": -0.16963436525682618,
+      "group_probability_gap": -0.4509188930315413,
+      "global_probability_gap": -0.13271416971173366,
+      "raw_slack_gap_seconds": 196.69568199999998,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          445.701846,
+          249.006164
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          920.6066250290519,
+          1132.3023075979054
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "3ee9279818dadf48",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:24:18.392067+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "46d6796974643f62",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:31:35.354751+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 71.354751,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "3ee9279818dadf48",
+      "candidate_b": "7686ee61452b2a2a",
+      "task_id": "task_060",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.11150442477876106,
+        "global_residual_probability": 0.07810596833130329,
+        "group_residual_probability": 0.029904306220095694
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.029661016949152543,
+        "global_residual_probability": 0.041666666666666664,
+        "group_residual_probability": 0.011961722488038277
+      },
+      "slack_probability_gap": 0.08184340782960851,
+      "group_probability_gap": 0.017942583732057416,
+      "global_probability_gap": 0.036439301664636624,
+      "raw_slack_gap_seconds": -112.72360199999997,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          445.701846,
+          558.425448
+        ],
+        "trip_predicted_travel_seconds": [
+          920.6066250290519,
+          1080.201707586765
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "3ee9279818dadf48",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:24:18.392067+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "7686ee61452b2a2a",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:22:58.680813+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "tie",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "too_close_or_tied"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "9c3ab715c9d52587",
+      "candidate_b": "46d6796974643f62",
+      "task_id": "task_060",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.21000812017864393,
+        "group_residual_probability": 0.23028720626631854
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.21082013804303695,
+        "group_residual_probability": 0.480823199251637
+      },
+      "slack_probability_gap": 0.0,
+      "group_probability_gap": -0.2505359929853185,
+      "global_probability_gap": -0.0008120178643930276,
+      "raw_slack_gap_seconds": 0.9657330000000002,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          249.971897,
+          249.006164
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1003.6999720979032,
+          1132.3023075979054
+        ],
+        "trip_predicted_waiting_seconds": [
+          202.636602,
+          0.0
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "9c3ab715c9d52587",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:28:27.559604+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "46d6796974643f62",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:31:35.354751+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 71.354751,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "a",
+      "better_lateness_seconds": "a",
+      "earlier_actual_pickup": "a",
+      "method_choices": {
+        "slack_only_calibration": "too_close_or_tied",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "9c3ab715c9d52587",
+      "candidate_b": "7686ee61452b2a2a",
+      "task_id": "task_060",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.21000812017864393,
+        "group_residual_probability": 0.23028720626631854
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.029661016949152543,
+        "global_residual_probability": 0.041666666666666664,
+        "group_residual_probability": 0.011961722488038277
+      },
+      "slack_probability_gap": 0.2514777730864347,
+      "group_probability_gap": 0.21832548377828026,
+      "global_probability_gap": 0.16834145351197727,
+      "raw_slack_gap_seconds": -308.45355099999995,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          249.971897,
+          558.425448
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1003.6999720979032,
+          1080.201707586765
+        ],
+        "trip_predicted_waiting_seconds": [
+          202.636602,
+          0.0
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "9c3ab715c9d52587",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:28:27.559604+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "7686ee61452b2a2a",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:22:58.680813+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "tie",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "46d6796974643f62",
+      "candidate_b": "7686ee61452b2a2a",
+      "task_id": "task_060",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.21082013804303695,
+        "group_residual_probability": 0.480823199251637
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.029661016949152543,
+        "global_residual_probability": 0.041666666666666664,
+        "group_residual_probability": 0.011961722488038277
+      },
+      "slack_probability_gap": 0.2514777730864347,
+      "group_probability_gap": 0.46886147676359874,
+      "global_probability_gap": 0.1691534713763703,
+      "raw_slack_gap_seconds": -309.41928399999995,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          249.006164,
+          558.425448
+        ],
+        "stop_position": [
+          3,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          1132.3023075979054,
+          1080.201707586765
+        ],
+        "stop_position_band": [
+          "3+",
+          "2"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "46d6796974643f62",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:31:35.354751+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 71.354751,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d20",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "7686ee61452b2a2a",
+        "cohort": "random_control",
+        "task_id": "task_060",
+        "branch_trip_id": "trip_0021",
+        "actual_pickup_completion": "2019-03-04T15:22:58.680813+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "b",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "5ae08d900d2ff5ce",
+      "candidate_b": "d68b97ccdb2d6ef4",
+      "task_id": "task_055",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.23781973203410475,
+        "group_residual_probability": 0.5369504209541628
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.408,
+        "global_residual_probability": 0.3213560698335363,
+        "group_residual_probability": 0.46114649681528663
+      },
+      "slack_probability_gap": -0.12686120996441275,
+      "group_probability_gap": 0.07580392413887616,
+      "global_probability_gap": -0.08353633779943156,
+      "raw_slack_gap_seconds": 67.877442,
+      "strict_reversal": true,
+      "robust_disagreement": true,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": true,
+      "raw_slack_group_robust_disagreement": true,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          223.869262,
+          155.99182
+        ],
+        "stop_position": [
+          3,
+          2
+        ],
+        "trip_stop_count": [
+          3,
+          2
+        ],
+        "trip_predicted_travel_seconds": [
+          1113.8582077306585,
+          1316.7356501460708
+        ],
+        "stop_position_band": [
+          "3+",
+          "2"
+        ],
+        "trip_stop_count_band": [
+          "3+",
+          "2"
+        ],
+        "trip_predicted_travel_band": [
+          "[600,1200)",
+          ">=1200"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "5ae08d900d2ff5ce",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:04:01.649324+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 263.649324,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "d68b97ccdb2d6ef4",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:03:07.572206+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 209.572206,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "a",
+        "global_residual_probability": "a",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "5ae08d900d2ff5ce",
+      "candidate_b": "e7cda5456fadc77b",
+      "task_id": "task_055",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.23781973203410475,
+        "group_residual_probability": 0.5369504209541628
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.28125,
+        "global_residual_probability": 0.24451887941534714,
+        "group_residual_probability": 0.54911131898971
+      },
+      "slack_probability_gap": -0.00011120996441277287,
+      "group_probability_gap": -0.012160898035547207,
+      "global_probability_gap": -0.006699147381242387,
+      "raw_slack_gap_seconds": 4.884942999999993,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": true,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          223.869262,
+          218.984319
+        ],
+        "trip_predicted_travel_seconds": [
+          1113.8582077306585,
+          1178.7431517521602
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "5ae08d900d2ff5ce",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:04:01.649324+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 263.649324,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "e7cda5456fadc77b",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:02:17.606720+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 159.60672,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "too_close_or_tied",
+        "global_residual_probability": "too_close_or_tied",
+        "group_residual_probability": "too_close_or_tied"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "5ae08d900d2ff5ce",
+      "candidate_b": "b4707bae3a4bfffc",
+      "task_id": "task_055",
+      "same_task_set": true,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.2811387900355872,
+        "global_residual_probability": 0.23781973203410475,
+        "group_residual_probability": 0.5369504209541628
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.004770423375074538,
+        "global_residual_probability": 0.00801867641088104,
+        "group_residual_probability": 0.0
+      },
+      "slack_probability_gap": 0.2763683666605127,
+      "group_probability_gap": 0.5369504209541628,
+      "global_probability_gap": 0.22980105562322373,
+      "raw_slack_gap_seconds": -586.1307380000001,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          223.869262,
+          810.0
+        ],
+        "stop_position": [
+          3,
+          1
+        ],
+        "trip_predicted_travel_seconds": [
+          1113.8582077306585,
+          1151.6940448757632
+        ],
+        "trip_predicted_waiting_seconds": [
+          0.0,
+          123.175781
+        ],
+        "stop_position_band": [
+          "3+",
+          "1"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "5ae08d900d2ff5ce",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:04:01.649324+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 263.649324,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "b4707bae3a4bfffc",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T16:47:00.114091+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "b",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "d68b97ccdb2d6ef4",
+      "candidate_b": "e7cda5456fadc77b",
+      "task_id": "task_055",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.408,
+        "global_residual_probability": 0.3213560698335363,
+        "group_residual_probability": 0.46114649681528663
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.28125,
+        "global_residual_probability": 0.24451887941534714,
+        "group_residual_probability": 0.54911131898971
+      },
+      "slack_probability_gap": 0.12674999999999997,
+      "group_probability_gap": -0.08796482217442336,
+      "global_probability_gap": 0.07683719041818918,
+      "raw_slack_gap_seconds": -62.99249900000001,
+      "strict_reversal": true,
+      "robust_disagreement": true,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": true,
+      "raw_slack_group_robust_disagreement": true,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          155.99182,
+          218.984319
+        ],
+        "stop_position": [
+          2,
+          3
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1316.7356501460708,
+          1178.7431517521602
+        ],
+        "stop_position_band": [
+          "2",
+          "3+"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ],
+        "trip_predicted_travel_band": [
+          ">=1200",
+          "[600,1200)"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "d68b97ccdb2d6ef4",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:03:07.572206+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 209.572206,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "e7cda5456fadc77b",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:02:17.606720+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 159.60672,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "tie",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "a"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "d68b97ccdb2d6ef4",
+      "candidate_b": "b4707bae3a4bfffc",
+      "task_id": "task_055",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.408,
+        "global_residual_probability": 0.3213560698335363,
+        "group_residual_probability": 0.46114649681528663
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.004770423375074538,
+        "global_residual_probability": 0.00801867641088104,
+        "group_residual_probability": 0.0
+      },
+      "slack_probability_gap": 0.4032295766249254,
+      "group_probability_gap": 0.46114649681528663,
+      "global_probability_gap": 0.31333739342265526,
+      "raw_slack_gap_seconds": -654.00818,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          155.99182,
+          810.0
+        ],
+        "stop_position": [
+          2,
+          1
+        ],
+        "trip_stop_count": [
+          2,
+          3
+        ],
+        "trip_predicted_travel_seconds": [
+          1316.7356501460708,
+          1151.6940448757632
+        ],
+        "trip_predicted_waiting_seconds": [
+          0.0,
+          123.175781
+        ],
+        "stop_position_band": [
+          "2",
+          "1"
+        ],
+        "trip_stop_count_band": [
+          "2",
+          "3+"
+        ],
+        "trip_predicted_travel_band": [
+          ">=1200",
+          "[600,1200)"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "d68b97ccdb2d6ef4",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:03:07.572206+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 209.572206,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "b4707bae3a4bfffc",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T16:47:00.114091+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "b",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "case_id": "n180_d15_g11003_t7305",
+      "cohort": "random_control",
+      "environment": "g11003:t7305",
+      "candidate_a": "e7cda5456fadc77b",
+      "candidate_b": "b4707bae3a4bfffc",
+      "task_id": "task_055",
+      "same_task_set": false,
+      "both_supported": true,
+      "probabilities_a": {
+        "slack_only_calibration": 0.28125,
+        "global_residual_probability": 0.24451887941534714,
+        "group_residual_probability": 0.54911131898971
+      },
+      "probabilities_b": {
+        "slack_only_calibration": 0.004770423375074538,
+        "global_residual_probability": 0.00801867641088104,
+        "group_residual_probability": 0.0
+      },
+      "slack_probability_gap": 0.27647957662492545,
+      "group_probability_gap": 0.54911131898971,
+      "global_probability_gap": 0.23650020300446611,
+      "raw_slack_gap_seconds": -591.015681,
+      "strict_reversal": false,
+      "robust_disagreement": false,
+      "weak_reversal": false,
+      "global_group_robust_disagreement": false,
+      "raw_slack_group_robust_disagreement": false,
+      "close_or_tied": false,
+      "changed_features": {
+        "predicted_slack_seconds": [
+          218.984319,
+          810.0
+        ],
+        "stop_position": [
+          3,
+          1
+        ],
+        "trip_predicted_travel_seconds": [
+          1178.7431517521602,
+          1151.6940448757632
+        ],
+        "trip_predicted_waiting_seconds": [
+          0.0,
+          123.175781
+        ],
+        "stop_position_band": [
+          "3+",
+          "1"
+        ]
+      },
+      "interpretation": "Joint feature changes documented; not causal attribution to a single feature",
+      "outcome_a": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "e7cda5456fadc77b",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T17:02:17.606720+00:00",
+        "completion_observed": true,
+        "observed_late_label": 1,
+        "deadline_miss_known_by_horizon": 1,
+        "lateness_seconds": 159.60672,
+        "outcome_type": "completed"
+      },
+      "outcome_b": {
+        "state_id": "n180_d15_g11003_t7305:d30",
+        "case_id": "n180_d15_g11003_t7305",
+        "candidate_id": "b4707bae3a4bfffc",
+        "cohort": "random_control",
+        "task_id": "task_055",
+        "branch_trip_id": "trip_0031",
+        "actual_pickup_completion": "2019-03-04T16:47:00.114091+00:00",
+        "completion_observed": true,
+        "observed_late_label": 0,
+        "deadline_miss_known_by_horizon": 0,
+        "lateness_seconds": 0.0,
+        "outcome_type": "completed"
+      },
+      "better_observed_late_label": "b",
+      "better_lateness_seconds": "b",
+      "earlier_actual_pickup": "b",
+      "method_choices": {
+        "slack_only_calibration": "b",
+        "global_residual_probability": "b",
+        "group_residual_probability": "b"
+      }
+    }
+  ],
+  "candidate_task_set_summaries": [
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "candidate_id": "2de0cdd66a4f6728",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_009",
+        "task_023",
+        "task_058"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "candidate_id": "fa57ac1b4649f8ca",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_009",
+        "task_023"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "candidate_id": "b03c4865eef75342",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_009",
+        "task_023",
+        "task_058"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 410.21934,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "candidate_id": "d29ddf6e1b6bf09b",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_009",
+        "task_023",
+        "task_058"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 933.248944,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "candidate_id": "318115410ee85b1d",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_033",
+        "task_048",
+        "task_070"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 733.167735,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "candidate_id": "91542abb93ebb9bc",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_070",
+        "task_098"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 133.928005,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "candidate_id": "5c8caa32d0eee24b",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_048",
+        "task_070",
+        "task_091"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d44",
+      "candidate_id": "8f5cc03481f50d4a",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_070"
+      ],
+      "n_tasks": 1,
+      "n_observed_completed": 1,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 11.50555,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d16",
+      "candidate_id": "1ca74b231a10ec50",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_083",
+        "task_138"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d16",
+      "candidate_id": "fce6327da81f450e",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_083",
+        "task_138"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "candidate_id": "987ba3e94846ccdc",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_013",
+        "task_019",
+        "task_062",
+        "task_094"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 1724.484803,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "candidate_id": "48d3b80a9cb61752",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_019",
+        "task_037"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 1227.991339,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "candidate_id": "684fbf525b051423",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_019",
+        "task_092",
+        "task_094"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 1291.328858,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "candidate_id": "657e7c3975445449",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_013",
+        "task_019",
+        "task_062",
+        "task_094"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 3315.682956,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "candidate_id": "d0567ac4e7661db9",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_032",
+        "task_086",
+        "task_115",
+        "task_125"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 5619.382503000001,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "candidate_id": "042750ffa0d51edf",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_115",
+        "task_123"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "candidate_id": "50642d5b02ac80d7",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_079",
+        "task_109",
+        "task_115"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 47.267088,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "candidate_id": "de465eaebf158668",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_032",
+        "task_086",
+        "task_115",
+        "task_125"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 7095.465092,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d14",
+      "candidate_id": "8e427b99b8052811",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_011",
+        "task_161"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d14",
+      "candidate_id": "6e3bd54e5976a10e",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_011",
+        "task_161"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 1,
+      "sum_observed_lateness_seconds": 373.396551,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "candidate_id": "3ee9279818dadf48",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_022",
+        "task_060",
+        "task_113",
+        "task_169"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 1655.615987,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "candidate_id": "9c3ab715c9d52587",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_060",
+        "task_088"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 0,
+      "sum_observed_lateness_seconds": 0,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "candidate_id": "46d6796974643f62",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_060",
+        "task_105",
+        "task_169"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 2,
+      "sum_observed_lateness_seconds": 1334.997206,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "candidate_id": "7686ee61452b2a2a",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_022",
+        "task_060",
+        "task_113",
+        "task_169"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 2,
+      "sum_observed_lateness_seconds": 2914.885134,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "candidate_id": "5ae08d900d2ff5ce",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_055",
+        "task_066",
+        "task_126",
+        "task_128"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 4,
+      "sum_observed_lateness_seconds": 6220.151588999999,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "candidate_id": "d68b97ccdb2d6ef4",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_055",
+        "task_092"
+      ],
+      "n_tasks": 2,
+      "n_observed_completed": 2,
+      "n_observed_late": 2,
+      "sum_observed_lateness_seconds": 294.645854,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "candidate_id": "e7cda5456fadc77b",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_055",
+        "task_115",
+        "task_126"
+      ],
+      "n_tasks": 3,
+      "n_observed_completed": 3,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 1153.265631,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "candidate_id": "b4707bae3a4bfffc",
+      "cohort": "random_control",
+      "task_ids": [
+        "task_055",
+        "task_066",
+        "task_126",
+        "task_128"
+      ],
+      "n_tasks": 4,
+      "n_observed_completed": 4,
+      "n_observed_late": 3,
+      "sum_observed_lateness_seconds": 7498.631804,
+      "scope": "Candidate-task set only; not whole-day objective and not comparable across unequal task sets"
+    }
+  ],
+  "same_task_set_candidate_comparisons_only": [
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "candidate_a": "2de0cdd66a4f6728",
+      "candidate_b": "b03c4865eef75342",
+      "task_ids": [
+        "task_009",
+        "task_023",
+        "task_058"
+      ],
+      "late_count_difference_a_minus_b": -1,
+      "lateness_seconds_difference_a_minus_b": -410.21934,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "candidate_a": "2de0cdd66a4f6728",
+      "candidate_b": "d29ddf6e1b6bf09b",
+      "task_ids": [
+        "task_009",
+        "task_023",
+        "task_058"
+      ],
+      "late_count_difference_a_minus_b": -1,
+      "lateness_seconds_difference_a_minus_b": -933.248944,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n100_d30_g11002_t7304:d24",
+      "candidate_a": "b03c4865eef75342",
+      "candidate_b": "d29ddf6e1b6bf09b",
+      "task_ids": [
+        "task_009",
+        "task_023",
+        "task_058"
+      ],
+      "late_count_difference_a_minus_b": 0,
+      "lateness_seconds_difference_a_minus_b": -523.0296040000001,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d16",
+      "candidate_a": "1ca74b231a10ec50",
+      "candidate_b": "fce6327da81f450e",
+      "task_ids": [
+        "task_083",
+        "task_138"
+      ],
+      "late_count_difference_a_minus_b": 0,
+      "lateness_seconds_difference_a_minus_b": 0,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d29",
+      "candidate_a": "987ba3e94846ccdc",
+      "candidate_b": "657e7c3975445449",
+      "task_ids": [
+        "task_013",
+        "task_019",
+        "task_062",
+        "task_094"
+      ],
+      "late_count_difference_a_minus_b": 0,
+      "lateness_seconds_difference_a_minus_b": -1591.198153,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n140_d30_g11005_t7302:d37",
+      "candidate_a": "d0567ac4e7661db9",
+      "candidate_b": "de465eaebf158668",
+      "task_ids": [
+        "task_032",
+        "task_086",
+        "task_115",
+        "task_125"
+      ],
+      "late_count_difference_a_minus_b": 0,
+      "lateness_seconds_difference_a_minus_b": -1476.0825889999996,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d14",
+      "candidate_a": "8e427b99b8052811",
+      "candidate_b": "6e3bd54e5976a10e",
+      "task_ids": [
+        "task_011",
+        "task_161"
+      ],
+      "late_count_difference_a_minus_b": -1,
+      "lateness_seconds_difference_a_minus_b": -373.396551,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d20",
+      "candidate_a": "3ee9279818dadf48",
+      "candidate_b": "7686ee61452b2a2a",
+      "task_ids": [
+        "task_022",
+        "task_060",
+        "task_113",
+        "task_169"
+      ],
+      "late_count_difference_a_minus_b": 1,
+      "lateness_seconds_difference_a_minus_b": -1259.2691470000002,
+      "no_weighted_winner_or_fleet_claim": true
+    },
+    {
+      "state_id": "n180_d15_g11003_t7305:d30",
+      "candidate_a": "5ae08d900d2ff5ce",
+      "candidate_b": "b4707bae3a4bfffc",
+      "task_ids": [
+        "task_055",
+        "task_066",
+        "task_126",
+        "task_128"
+      ],
+      "late_count_difference_a_minus_b": 1,
+      "lateness_seconds_difference_a_minus_b": -1278.4802150000005,
+      "no_weighted_winner_or_fleet_claim": true
+    }
+  ],
+  "gate": "INCONCLUSIVE",
+  "gate_reason": "Insufficient or mixed outcome-discordant evidence across environments. Recommend stopping extension within current thesis scope, not expanding automatically.",
+  "policy_scope": "Task-level selection within shared state/world. Different task sets are not fleet-level choices. No full-day policy benefit or significance claimed.",
+  "dependency_warning": "Shared state pairs, workload prefixes and reused development worlds are correlated. Counts are not independent trials.",
+  "computational_cost_seconds": {
+    "source_replay_and_candidate_survey": 125.44313629996032,
+    "feature_build": 0.06063930178061128,
+    "risk_scoring": 0.08054299559444189,
+    "counterfactual_fork_and_execution": 47.64533339999616,
+    "total_wall": 173.20078109996393,
+    "scope": "Research wall-clock only; includes mixed prediction cache conditions, no controlled throughput claim"
+  }
+}

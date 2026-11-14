@@ -1,0 +1,5534 @@
+{
+  "status": "PASS",
+  "scope": "48 crossed cases, two demand and two traffic seeds; shared demand prefixes/deadline variants and traffic worlds imply dependence; descriptive effects without significance claims",
+  "summary_sha256": "935773953c492037258fc33247d7d1909400b85682de1841d2ec8b3ef83366e5",
+  "analysis_source_sha256": "26b508b63582e2a29e6acb4efa7ccb0f74e9b0ace7f290829b01cc89af230c97",
+  "overall": {
+    "cases": 48,
+    "win_tie_loss": [
+      38,
+      3,
+      7
+    ],
+    "paired_differences_alns_minus_greedy": {
+      "unserved_tasks": {
+        "mean": -0.08333333333333333,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0,
+        "min": -2.0,
+        "max": 0.0,
+        "negative": 3,
+        "zero": 45,
+        "positive": 0
+      },
+      "total_lateness_seconds": {
+        "mean": -60984.430708,
+        "median": -7447.5185715,
+        "p10": -191751.82936530001,
+        "p90": 0.0,
+        "min": -292331.5329059999,
+        "max": 708.351007,
+        "negative": 35,
+        "zero": 10,
+        "positive": 3
+      },
+      "total_simulated_actual_travel_seconds": {
+        "mean": -4606.394985999999,
+        "median": -3011.065996000005,
+        "p10": -11563.676530800003,
+        "p90": 30.67584969999814,
+        "min": -13514.129159999997,
+        "max": 620.8369840000014,
+        "negative": 39,
+        "zero": 3,
+        "positive": 6
+      },
+      "on_time_completed_tasks": {
+        "mean": 8.916666666666666,
+        "median": 3.0,
+        "p10": 0.0,
+        "p90": 23.60000000000001,
+        "min": -5.0,
+        "max": 41.0,
+        "negative": 4,
+        "zero": 11,
+        "positive": 33
+      },
+      "late_completed_tasks": {
+        "mean": -8.833333333333334,
+        "median": -3.0,
+        "p10": -23.6,
+        "p90": 0.0,
+        "min": -41.0,
+        "max": 5.0,
+        "negative": 33,
+        "zero": 11,
+        "positive": 4
+      },
+      "total_travel_distance_m": {
+        "mean": -20551.78946580763,
+        "median": -12790.527734080999,
+        "p10": -48443.26702821568,
+        "p90": 297.41352286742784,
+        "min": -62091.22293415881,
+        "max": 3364.3776624159655,
+        "negative": 39,
+        "zero": 3,
+        "positive": 6
+      },
+      "number_of_trips": {
+        "mean": 0.7291666666666666,
+        "median": 0.0,
+        "p10": -1.0,
+        "p90": 3.0,
+        "min": -2.0,
+        "max": 5.0,
+        "negative": 9,
+        "zero": 18,
+        "positive": 21
+      },
+      "total_predicted_travel_seconds": {
+        "mean": -3852.8723014081115,
+        "median": -2547.6715583491605,
+        "p10": -9300.817897310317,
+        "p90": 0.0,
+        "min": -10202.210937447751,
+        "max": 359.61778150754253,
+        "negative": 41,
+        "zero": 3,
+        "positive": 4
+      }
+    },
+    "greedy": {
+      "mean_kpi": {
+        "unserved_tasks": 0.08333333333333333,
+        "total_lateness_seconds": 146511.46004002084,
+        "total_simulated_actual_travel_seconds": 72280.02461552083,
+        "on_time_completed_tasks": 66.20833333333333,
+        "late_completed_tasks": 53.708333333333336,
+        "total_travel_distance_m": 303634.7277725934,
+        "number_of_trips": 52.145833333333336,
+        "total_predicted_travel_seconds": 57742.246007251466
+      },
+      "planner_seconds_sum": 1021.5361682139337,
+      "total_seconds_sum": 2236.6944418018684,
+      "solution_evaluations": 365121
+    },
+    "alns": {
+      "mean_kpi": {
+        "unserved_tasks": 0.0,
+        "total_lateness_seconds": 85527.02933202083,
+        "total_simulated_actual_travel_seconds": 67673.62962952083,
+        "on_time_completed_tasks": 75.125,
+        "late_completed_tasks": 44.875,
+        "total_travel_distance_m": 283082.9383067857,
+        "number_of_trips": 52.875,
+        "total_predicted_travel_seconds": 53889.373705843354
+      },
+      "planner_seconds_sum": 1740.6510783960111,
+      "total_seconds_sum": 2885.834546800237,
+      "solution_evaluations": 2455878
+    }
+  },
+  "by_workload_deadline": {
+    "60/15": {
+      "cases": 4,
+      "win_tie_loss": [
+        1,
+        3,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -67.91493300000002,
+          "median": 0.0,
+          "p10": -190.16181240000003,
+          "p90": 0.0,
+          "min": -271.6597320000001,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -233.39775849999933,
+          "median": 0.0,
+          "p10": -653.513723799998,
+          "p90": 0.0,
+          "min": -933.5910339999973,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 0.25,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.7000000000000002,
+          "min": 0.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 3,
+          "positive": 1
+        },
+        "late_completed_tasks": {
+          "mean": -0.25,
+          "median": 0.0,
+          "p10": -0.7,
+          "p90": 0.0,
+          "min": -1.0,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -729.7455875802334,
+          "median": 0.0,
+          "p10": -2043.2876452246533,
+          "p90": 0.0,
+          "min": -2918.9823503209336,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": -0.25,
+          "median": 0.0,
+          "p10": -0.7,
+          "p90": 0.0,
+          "min": -1.0,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 0
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -169.6909340141665,
+          "median": 0.0,
+          "p10": -475.1346152396661,
+          "p90": 0.0,
+          "min": -678.763736056666,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 1387.56009825,
+          "total_simulated_actual_travel_seconds": 50062.6869335,
+          "on_time_completed_tasks": 54.5,
+          "late_completed_tasks": 5.5,
+          "total_travel_distance_m": 201231.89033252632,
+          "number_of_trips": 48.25,
+          "total_predicted_travel_seconds": 39466.22498109361
+        },
+        "planner_seconds_sum": 40.522758797742426,
+        "total_seconds_sum": 89.04376079980284,
+        "solution_evaluations": 2287
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 1319.64516525,
+          "total_simulated_actual_travel_seconds": 49829.289175,
+          "on_time_completed_tasks": 54.75,
+          "late_completed_tasks": 5.25,
+          "total_travel_distance_m": 200502.1447449461,
+          "number_of_trips": 48.0,
+          "total_predicted_travel_seconds": 39296.53404707945
+        },
+        "planner_seconds_sum": 42.538659702055156,
+        "total_seconds_sum": 92.05999319953844,
+        "solution_evaluations": 4439
+      }
+    },
+    "60/30": {
+      "cases": 4,
+      "win_tie_loss": [
+        2,
+        0,
+        2
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": 21.94439624999999,
+          "median": -26.5110645,
+          "p10": -118.06133260000001,
+          "p90": 200.71449370000005,
+          "min": -145.935277,
+          "max": 286.734991,
+          "negative": 2,
+          "zero": 1,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": 6.0349014999956125,
+          "median": 132.34749899999224,
+          "p10": -557.4506310000025,
+          "p90": 468.47035599999657,
+          "min": -740.8330920000008,
+          "max": 500.27769999999873,
+          "negative": 2,
+          "zero": 0,
+          "positive": 2
+        },
+        "on_time_completed_tasks": {
+          "mean": 0.0,
+          "median": 0.5,
+          "p10": -1.4,
+          "p90": 1.0,
+          "min": -2.0,
+          "max": 1.0,
+          "negative": 1,
+          "zero": 1,
+          "positive": 2
+        },
+        "late_completed_tasks": {
+          "mean": 0.0,
+          "median": -0.5,
+          "p10": -1.0,
+          "p90": 1.4000000000000004,
+          "min": -1.0,
+          "max": 2.0,
+          "negative": 2,
+          "zero": 1,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": 469.0214514013569,
+          "median": 496.1031678966392,
+          "p10": -1448.3144183220866,
+          "p90": 2364.6919479285743,
+          "min": -1541.954897258227,
+          "max": 2425.834367070376,
+          "negative": 2,
+          "zero": 0,
+          "positive": 2
+        },
+        "number_of_trips": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": -1.4,
+          "p90": 1.4000000000000004,
+          "min": -2.0,
+          "max": 2.0,
+          "negative": 1,
+          "zero": 2,
+          "positive": 1
+        },
+        "total_predicted_travel_seconds": {
+          "mean": 83.12821246958629,
+          "median": 99.47479670573375,
+          "p10": -193.00201025720452,
+          "p90": 346.18116780745913,
+          "min": -226.05452504066488,
+          "max": 359.61778150754253,
+          "negative": 2,
+          "zero": 0,
+          "positive": 2
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 49.739351500000005,
+          "total_simulated_actual_travel_seconds": 48947.99865075001,
+          "on_time_completed_tasks": 59.5,
+          "late_completed_tasks": 0.5,
+          "total_travel_distance_m": 197744.66600565566,
+          "number_of_trips": 47.0,
+          "total_predicted_travel_seconds": 38701.76837732715
+        },
+        "planner_seconds_sum": 43.89931059954688,
+        "total_seconds_sum": 97.51043999986723,
+        "solution_evaluations": 2024
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 71.68374775,
+          "total_simulated_actual_travel_seconds": 48954.03355225,
+          "on_time_completed_tasks": 59.5,
+          "late_completed_tasks": 0.5,
+          "total_travel_distance_m": 198213.687457057,
+          "number_of_trips": 47.0,
+          "total_predicted_travel_seconds": 38784.896589796735
+        },
+        "planner_seconds_sum": 44.22332380246371,
+        "total_seconds_sum": 97.60789630003273,
+        "solution_evaluations": 4032
+      }
+    },
+    "60/60": {
+      "cases": 4,
+      "win_tie_loss": [
+        1,
+        0,
+        3
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": 106.99918049999906,
+          "median": 33.83590750000076,
+          "p10": -82.51775000000634,
+          "p90": 355.0467294000032,
+          "min": -128.9978270000065,
+          "max": 489.3227340000012,
+          "negative": 1,
+          "zero": 0,
+          "positive": 3
+        },
+        "on_time_completed_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "late_completed_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": 308.7251516631295,
+          "median": 441.8835016585799,
+          "p10": -836.6614108255569,
+          "p90": 1347.5850341554558,
+          "min": -1229.8199674710922,
+          "max": 1580.9535708064504,
+          "negative": 1,
+          "zero": 0,
+          "positive": 3
+        },
+        "number_of_trips": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3.5431490892697184,
+          "median": -54.016361361704185,
+          "p10": -101.92610385439039,
+          "p90": 135.21837549379856,
+          "min": -115.87947576247097,
+          "max": 209.73960212880047,
+          "negative": 3,
+          "zero": 0,
+          "positive": 1
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 0.0,
+          "total_simulated_actual_travel_seconds": 48784.30179875,
+          "on_time_completed_tasks": 60.0,
+          "late_completed_tasks": 0.0,
+          "total_travel_distance_m": 197231.9772687959,
+          "number_of_trips": 47.0,
+          "total_predicted_travel_seconds": 38609.27823603783
+        },
+        "planner_seconds_sum": 43.29086780222133,
+        "total_seconds_sum": 97.08557820040733,
+        "solution_evaluations": 2032
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 0.0,
+          "total_simulated_actual_travel_seconds": 48891.300979249994,
+          "on_time_completed_tasks": 60.0,
+          "late_completed_tasks": 0.0,
+          "total_travel_distance_m": 197540.702420459,
+          "number_of_trips": 47.0,
+          "total_predicted_travel_seconds": 38605.73508694857
+        },
+        "planner_seconds_sum": 43.104208602104336,
+        "total_seconds_sum": 96.23356569977477,
+        "solution_evaluations": 3830
+      }
+    },
+    "100/15": {
+      "cases": 4,
+      "win_tie_loss": [
+        4,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -4307.2849289999995,
+          "median": -3253.1488789999985,
+          "p10": -8466.8959241,
+          "p90": -990.9827738999991,
+          "min": -9995.961953,
+          "max": -726.880005,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -2239.4412130000055,
+          "median": -2224.968874500002,
+          "p10": -2730.42927090001,
+          "p90": -1760.0310259000034,
+          "min": -2771.150964000015,
+          "max": -1736.6761390000029,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 8.5,
+          "median": 7.0,
+          "p10": 0.9000000000000001,
+          "p90": 17.3,
+          "min": 0.0,
+          "max": 20.0,
+          "negative": 0,
+          "zero": 1,
+          "positive": 3
+        },
+        "late_completed_tasks": {
+          "mean": -8.5,
+          "median": -7.0,
+          "p10": -17.3,
+          "p90": -0.8999999999999995,
+          "min": -20.0,
+          "max": 0.0,
+          "negative": 3,
+          "zero": 1,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -7468.825721332556,
+          "median": -7628.204881204205,
+          "p10": -9522.835191819275,
+          "p90": -5287.312922948517,
+          "min": -10193.600851077412,
+          "max": -4425.292271844402,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 1.5,
+          "median": 1.5,
+          "p10": 0.30000000000000004,
+          "p90": 2.7,
+          "min": 0.0,
+          "max": 3.0,
+          "negative": 0,
+          "zero": 1,
+          "positive": 3
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -1746.2738499873976,
+          "median": -1595.3697047591195,
+          "p10": -2415.6597597076493,
+          "p90": -1197.6112564497685,
+          "min": -2764.6515687030696,
+          "max": -1029.704421728282,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 14486.039385,
+          "total_simulated_actual_travel_seconds": 67408.09973650001,
+          "on_time_completed_tasks": 63.25,
+          "late_completed_tasks": 36.75,
+          "total_travel_distance_m": 280633.21348656097,
+          "number_of_trips": 52.0,
+          "total_predicted_travel_seconds": 54215.62288470672
+        },
+        "planner_seconds_sum": 51.00984960794449,
+        "total_seconds_sum": 134.3302088007331,
+        "solution_evaluations": 7509
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 10178.754456,
+          "total_simulated_actual_travel_seconds": 65168.658523499995,
+          "on_time_completed_tasks": 71.75,
+          "late_completed_tasks": 28.25,
+          "total_travel_distance_m": 273164.3877652284,
+          "number_of_trips": 53.5,
+          "total_predicted_travel_seconds": 52469.349034719315
+        },
+        "planner_seconds_sum": 55.353661998175085,
+        "total_seconds_sum": 135.62655879976228,
+        "solution_evaluations": 31559
+      }
+    },
+    "100/30": {
+      "cases": 4,
+      "win_tie_loss": [
+        3,
+        0,
+        1
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -1295.178871,
+          "median": -644.1778615,
+          "p10": -3186.5949547,
+          "p90": 75.43640509999999,
+          "min": -4058.4408490000005,
+          "max": 166.0810879999999,
+          "negative": 3,
+          "zero": 0,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -1756.6794947500039,
+          "median": -1707.5866920000008,
+          "p10": -3052.2497596000057,
+          "p90": -500.3834721000041,
+          "min": -3390.363718000008,
+          "max": -221.18087700000615,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 7.0,
+          "median": 5.0,
+          "p10": 2.3,
+          "p90": 13.3,
+          "min": 2.0,
+          "max": 16.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "late_completed_tasks": {
+          "mean": -7.0,
+          "median": -5.0,
+          "p10": -13.3,
+          "p90": -2.3,
+          "min": -16.0,
+          "max": -2.0,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -6514.818196251246,
+          "median": -8698.620052565733,
+          "p10": -11502.882714460691,
+          "p90": 220.28780700978996,
+          "min": -12026.410342289484,
+          "max": 3364.3776624159655,
+          "negative": 3,
+          "zero": 0,
+          "positive": 1
+        },
+        "number_of_trips": {
+          "mean": 0.25,
+          "median": 1.0,
+          "p10": -1.0999999999999999,
+          "p90": 1.0,
+          "min": -2.0,
+          "max": 1.0,
+          "negative": 1,
+          "zero": 0,
+          "positive": 3
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -1110.3728362640759,
+          "median": -1341.9240320239405,
+          "p10": -1892.839338849052,
+          "p90": -142.66537707120784,
+          "min": -1977.2784965018654,
+          "max": 219.63521549344296,
+          "negative": 3,
+          "zero": 0,
+          "positive": 1
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 2723.68565725,
+          "total_simulated_actual_travel_seconds": 65601.6495225,
+          "on_time_completed_tasks": 87.0,
+          "late_completed_tasks": 13.0,
+          "total_travel_distance_m": 274701.9963379152,
+          "number_of_trips": 48.75,
+          "total_predicted_travel_seconds": 52361.66334900241
+        },
+        "planner_seconds_sum": 48.28224239544943,
+        "total_seconds_sum": 128.09383049979806,
+        "solution_evaluations": 6603
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 1428.50678625,
+          "total_simulated_actual_travel_seconds": 63844.97002775,
+          "on_time_completed_tasks": 94.0,
+          "late_completed_tasks": 6.0,
+          "total_travel_distance_m": 268187.17814166396,
+          "number_of_trips": 49.0,
+          "total_predicted_travel_seconds": 51251.29051273834
+        },
+        "planner_seconds_sum": 51.940773295704275,
+        "total_seconds_sum": 130.51385450083762,
+        "solution_evaluations": 32255
+      }
+    },
+    "100/60": {
+      "cases": 4,
+      "win_tie_loss": [
+        3,
+        0,
+        1
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": 116.02516499999999,
+          "median": 0.0,
+          "p10": -170.9752429,
+          "p90": 495.8457049000001,
+          "min": -244.250347,
+          "max": 708.351007,
+          "negative": 1,
+          "zero": 2,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -1446.0097929999993,
+          "median": -1932.592096999997,
+          "p10": -2443.6893286000013,
+          "p90": -59.06441419999862,
+          "min": -2539.6919620000044,
+          "max": 620.8369840000014,
+          "negative": 3,
+          "zero": 0,
+          "positive": 1
+        },
+        "on_time_completed_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": -0.7,
+          "p90": 0.7000000000000002,
+          "min": -1.0,
+          "max": 1.0,
+          "negative": 1,
+          "zero": 2,
+          "positive": 1
+        },
+        "late_completed_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": -0.7,
+          "p90": 0.7000000000000002,
+          "min": -1.0,
+          "max": 1.0,
+          "negative": 1,
+          "zero": 2,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -9112.224301865885,
+          "median": -8871.251908412989,
+          "p10": -12385.60862987229,
+          "p90": -6031.617888621796,
+          "min": -13554.645125872514,
+          "max": -5151.748264765047,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 0.75,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 2.1000000000000005,
+          "min": 0.0,
+          "max": 3.0,
+          "negative": 0,
+          "zero": 3,
+          "positive": 1
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -1743.1530947019073,
+          "median": -1653.7372074419,
+          "p10": -2146.929784258202,
+          "p90": -1410.9091149536187,
+          "min": -2330.6915479952513,
+          "max": -1334.446415928578,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 61.06258675,
+          "total_simulated_actual_travel_seconds": 64599.464474,
+          "on_time_completed_tasks": 99.75,
+          "late_completed_tasks": 0.25,
+          "total_travel_distance_m": 273059.107713435,
+          "number_of_trips": 48.0,
+          "total_predicted_travel_seconds": 51972.17157940392
+        },
+        "planner_seconds_sum": 45.43208200717345,
+        "total_seconds_sum": 125.86194720026106,
+        "solution_evaluations": 6001
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 177.08775175,
+          "total_simulated_actual_travel_seconds": 63153.454680999996,
+          "on_time_completed_tasks": 99.75,
+          "late_completed_tasks": 0.25,
+          "total_travel_distance_m": 263946.8834115692,
+          "number_of_trips": 48.75,
+          "total_predicted_travel_seconds": 50229.01848470201
+        },
+        "planner_seconds_sum": 54.81787619320676,
+        "total_seconds_sum": 136.9215903999284,
+        "solution_evaluations": 34921
+      }
+    },
+    "140/15": {
+      "cases": 4,
+      "win_tie_loss": [
+        4,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -92801.34153125,
+          "median": -89266.07506500001,
+          "p10": -131628.94986780002,
+          "p90": -56801.94636769999,
+          "min": -142735.14719400002,
+          "max": -49938.06880099999,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -6248.628002749989,
+          "median": -5773.653723499985,
+          "p10": -8967.22578259999,
+          "p90": -3910.0096462999904,
+          "min": -10196.22353599999,
+          "max": -3250.9810279999947,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 11.5,
+          "median": 14.0,
+          "p10": -0.1999999999999993,
+          "p90": 21.200000000000003,
+          "min": -5.0,
+          "max": 23.0,
+          "negative": 1,
+          "zero": 0,
+          "positive": 3
+        },
+        "late_completed_tasks": {
+          "mean": -11.5,
+          "median": -14.0,
+          "p10": -21.2,
+          "p90": 0.20000000000000284,
+          "min": -23.0,
+          "max": 5.0,
+          "negative": 3,
+          "zero": 0,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -25032.820873269186,
+          "median": -23940.785987212468,
+          "p10": -28845.013122184995,
+          "p90": -22094.25653319875,
+          "min": -30616.408725130605,
+          "max": -21633.3027935212,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 0.5,
+          "median": 0.0,
+          "p10": -0.7,
+          "p90": 2.1000000000000005,
+          "min": -1.0,
+          "max": 3.0,
+          "negative": 1,
+          "zero": 2,
+          "positive": 1
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -4417.291481708322,
+          "median": -4276.990283918327,
+          "p10": -5291.795221753391,
+          "p90": -3655.0286998952483,
+          "min": -5489.841854718361,
+          "max": -3625.343504278273,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 193232.98212,
+          "total_simulated_actual_travel_seconds": 78785.33460049999,
+          "on_time_completed_tasks": 35.0,
+          "late_completed_tasks": 105.0,
+          "total_travel_distance_m": 329080.76830873825,
+          "number_of_trips": 51.75,
+          "total_predicted_travel_seconds": 62233.80696468617
+        },
+        "planner_seconds_sum": 83.35178539296612,
+        "total_seconds_sum": 194.60584580013528,
+        "solution_evaluations": 31154
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 100431.64058875,
+          "total_simulated_actual_travel_seconds": 72536.70659775,
+          "on_time_completed_tasks": 46.5,
+          "late_completed_tasks": 93.5,
+          "total_travel_distance_m": 304047.947435469,
+          "number_of_trips": 52.25,
+          "total_predicted_travel_seconds": 57816.515482977855
+        },
+        "planner_seconds_sum": 115.68665459845215,
+        "total_seconds_sum": 221.11219460051507,
+        "solution_evaluations": 203484
+      }
+    },
+    "140/30": {
+      "cases": 4,
+      "win_tie_loss": [
+        4,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -73925.15090675,
+          "median": -64545.483033,
+          "p10": -110241.3108785,
+          "p90": -45112.72523399999,
+          "min": -127645.94723,
+          "max": -38963.69033099999,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -5346.907401249991,
+          "median": -5824.768914999993,
+          "p10": -8961.007399199993,
+          "p90": -1350.5181922999873,
+          "min": -9509.52694499999,
+          "max": -228.56482999998843,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 14.5,
+          "median": 12.5,
+          "p10": 11.0,
+          "p90": 19.6,
+          "min": 11.0,
+          "max": 22.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "late_completed_tasks": {
+          "mean": -14.5,
+          "median": -12.5,
+          "p10": -19.6,
+          "p90": -11.0,
+          "min": -22.0,
+          "max": -11.0,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -24554.89987882937,
+          "median": -27181.493158856843,
+          "p10": -35239.899142658396,
+          "p90": -11768.625990978358,
+          "min": -36987.28485629539,
+          "max": -6869.328341308399,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 0.5,
+          "median": 0.5,
+          "p10": -0.7,
+          "p90": 1.7000000000000002,
+          "min": -1.0,
+          "max": 2.0,
+          "negative": 1,
+          "zero": 1,
+          "positive": 2
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -4770.419091503207,
+          "median": -5199.210724822831,
+          "p10": -7537.633933910063,
+          "p90": -1660.1709424406504,
+          "min": -7750.890765438162,
+          "max": -932.3641509290028,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 125072.59679449999,
+          "total_simulated_actual_travel_seconds": 79508.614477,
+          "on_time_completed_tasks": 53.5,
+          "late_completed_tasks": 86.5,
+          "total_travel_distance_m": 334884.9738774749,
+          "number_of_trips": 51.5,
+          "total_predicted_travel_seconds": 63449.05654926552
+        },
+        "planner_seconds_sum": 86.78110670298338,
+        "total_seconds_sum": 200.2754570003599,
+        "solution_evaluations": 34056
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 51147.44588775,
+          "total_simulated_actual_travel_seconds": 74161.70707575002,
+          "on_time_completed_tasks": 68.0,
+          "late_completed_tasks": 72.0,
+          "total_travel_distance_m": 310330.0739986455,
+          "number_of_trips": 52.0,
+          "total_predicted_travel_seconds": 58678.637457762314
+        },
+        "planner_seconds_sum": 134.75298500806093,
+        "total_seconds_sum": 240.76331350021064,
+        "solution_evaluations": 248694
+      }
+    },
+    "140/60": {
+      "cases": 4,
+      "win_tie_loss": [
+        4,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -16248.62653675,
+          "median": -12495.922182999999,
+          "p10": -29294.3511913,
+          "p90": -6205.065365199999,
+          "min": -35998.528009,
+          "max": -4004.133772,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -11007.364847249997,
+          "median": -11988.837687500003,
+          "p10": -12168.219251399996,
+          "p90": -9061.332170899994,
+          "min": -12185.832875999993,
+          "max": -7865.951137999989,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 29.0,
+          "median": 29.5,
+          "p10": 18.1,
+          "p90": 39.5,
+          "min": 16.0,
+          "max": 41.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "late_completed_tasks": {
+          "mean": -29.0,
+          "median": -29.5,
+          "p10": -39.5,
+          "p90": -18.099999999999998,
+          "min": -41.0,
+          "max": -16.0,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -47666.0134651212,
+          "median": -50370.786627982074,
+          "p10": -57396.74495441177,
+          "p90": -35771.46344554193,
+          "min": -58632.59092911624,
+          "max": -31289.88967540441,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 3.25,
+          "median": 3.0,
+          "p10": 2.3,
+          "p90": 4.4,
+          "min": 2.0,
+          "max": 5.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -8528.881148823612,
+          "median": -9183.764917820812,
+          "p10": -10063.841363187941,
+          "p90": -6470.01391926152,
+          "min": -10202.210937447751,
+          "max": -5545.7838222050705,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 16862.80547925,
+          "total_simulated_actual_travel_seconds": 79368.23656774999,
+          "on_time_completed_tasks": 107.0,
+          "late_completed_tasks": 33.0,
+          "total_travel_distance_m": 339581.75901451707,
+          "number_of_trips": 49.75,
+          "total_predicted_travel_seconds": 63807.72324538734
+        },
+        "planner_seconds_sum": 82.94652780145407,
+        "total_seconds_sum": 194.41890320088714,
+        "solution_evaluations": 30815
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 614.1789425,
+          "total_simulated_actual_travel_seconds": 68360.8717205,
+          "on_time_completed_tasks": 136.0,
+          "late_completed_tasks": 4.0,
+          "total_travel_distance_m": 291915.7455493958,
+          "number_of_trips": 53.0,
+          "total_predicted_travel_seconds": 55278.84209656372
+        },
+        "planner_seconds_sum": 117.22559469472617,
+        "total_seconds_sum": 223.45528570003808,
+        "solution_evaluations": 200336
+      }
+    },
+    "180/15": {
+      "cases": 4,
+      "win_tie_loss": [
+        4,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -182367.6963435,
+          "median": -175243.066601,
+          "p10": -211068.41113770005,
+          "p90": -159366.68534329996,
+          "min": -224329.06646700006,
+          "max": -154655.58570499998,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -8748.802023749995,
+          "median": -9100.168969500002,
+          "p10": -9932.398607099994,
+          "p90": -7284.111883799989,
+          "min": -10160.751557999989,
+          "max": -6634.118597999986,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 8.5,
+          "median": 5.0,
+          "p10": 1.0,
+          "p90": 18.800000000000004,
+          "min": 1.0,
+          "max": 23.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "late_completed_tasks": {
+          "mean": -8.5,
+          "median": -5.0,
+          "p10": -18.799999999999997,
+          "p90": -1.0,
+          "min": -23.0,
+          "max": -1.0,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -41220.457616019805,
+          "median": -41706.417534050765,
+          "p10": -46442.24414471897,
+          "p90": -35609.903152895866,
+          "min": -47748.79488065472,
+          "max": -33720.20051532297,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": -1.0,
+          "median": -1.0,
+          "p10": -1.7,
+          "p90": -0.2999999999999998,
+          "min": -2.0,
+          "max": 0.0,
+          "negative": 3,
+          "zero": 1,
+          "positive": 0
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -8079.598782850888,
+          "median": -8591.115472529651,
+          "p10": -9049.650374542049,
+          "p90": -6700.333839416716,
+          "min": -9114.702836618497,
+          "max": -6021.461349725752,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 584885.07110675,
+          "total_simulated_actual_travel_seconds": 94315.65517375,
+          "on_time_completed_tasks": 34.25,
+          "late_completed_tasks": 145.75,
+          "total_travel_distance_m": 402651.88052284275,
+          "number_of_trips": 62.0,
+          "total_predicted_travel_seconds": 75772.1968596107
+        },
+        "planner_seconds_sum": 152.8146745963022,
+        "total_seconds_sum": 309.5765838995576,
+        "solution_evaluations": 76949
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 402517.37476325,
+          "total_simulated_actual_travel_seconds": 85566.85315,
+          "on_time_completed_tasks": 42.75,
+          "late_completed_tasks": 137.25,
+          "total_travel_distance_m": 361431.42290682293,
+          "number_of_trips": 61.0,
+          "total_predicted_travel_seconds": 67692.59807675981
+        },
+        "planner_seconds_sum": 348.71235700137913,
+        "total_seconds_sum": 487.067919800058,
+        "solution_evaluations": 582006
+      }
+    },
+    "180/30": {
+      "cases": 4,
+      "win_tie_loss": [
+        4,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.5,
+          "median": -0.5,
+          "p10": -1.0,
+          "p90": 0.0,
+          "min": -1.0,
+          "max": 0.0,
+          "negative": 2,
+          "zero": 2,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -223704.05763975,
+          "median": -222165.967842,
+          "p10": -272268.6417992999,
+          "p90": -176369.9453184,
+          "min": -292331.5329059999,
+          "max": -158152.761969,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -10440.018836750005,
+          "median": -10326.840955500003,
+          "p10": -11785.423740000006,
+          "p90": -9185.156238500005,
+          "min": -11933.150145000007,
+          "max": -9173.243291000006,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 11.75,
+          "median": 8.5,
+          "p10": 3.9000000000000004,
+          "p90": 22.200000000000003,
+          "min": 3.0,
+          "max": 27.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "late_completed_tasks": {
+          "mean": -11.25,
+          "median": -7.5,
+          "p10": -21.9,
+          "p90": -3.5999999999999996,
+          "min": -27.0,
+          "max": -3.0,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -49580.76633531034,
+          "median": -48292.35397508193,
+          "p10": -58482.966665668544,
+          "p90": -41709.29589313486,
+          "min": -62091.22293415881,
+          "max": -39647.13445691869,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 0.25,
+          "median": 0.5,
+          "p10": -0.7,
+          "p90": 1.0,
+          "min": -1.0,
+          "max": 1.0,
+          "negative": 1,
+          "zero": 1,
+          "positive": 2
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -9183.473819526382,
+          "median": -9289.175355014086,
+          "p10": -9983.29041591207,
+          "p90": -8299.095994750529,
+          "min": -10089.663577478146,
+          "max": -8065.880990599209,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.5,
+          "total_lateness_seconds": 519140.37593950005,
+          "total_simulated_actual_travel_seconds": 96163.65619675,
+          "on_time_completed_tasks": 56.25,
+          "late_completed_tasks": 123.25,
+          "total_travel_distance_m": 411762.9783498106,
+          "number_of_trips": 60.75,
+          "total_predicted_travel_seconds": 77110.94585321737
+        },
+        "planner_seconds_sum": 163.22176610725,
+        "total_seconds_sum": 317.18999309977517,
+        "solution_evaluations": 82026
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 295436.31829975,
+          "total_simulated_actual_travel_seconds": 85723.63736000001,
+          "on_time_completed_tasks": 68.0,
+          "late_completed_tasks": 112.0,
+          "total_travel_distance_m": 362182.2120145002,
+          "number_of_trips": 61.0,
+          "total_predicted_travel_seconds": 67927.47203369098
+        },
+        "planner_seconds_sum": 344.7469839011319,
+        "total_seconds_sum": 483.7194954995066,
+        "solution_evaluations": 541539
+      }
+    },
+    "180/60": {
+      "cases": 4,
+      "win_tie_loss": [
+        4,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.5,
+          "median": 0.0,
+          "p10": -1.4,
+          "p90": 0.0,
+          "min": -2.0,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -137233.88636625,
+          "median": -129579.11347699999,
+          "p10": -225602.50046689998,
+          "p90": -54989.090577,
+          "min": -248466.10262899997,
+          "max": -41311.21588200002,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -7922.524542999996,
+          "median": -6654.6362994999945,
+          "p10": -11552.128749899995,
+          "p90": -5307.2309308999975,
+          "min": -13514.129159999997,
+          "max": -4866.696412999998,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 16.0,
+          "median": 21.5,
+          "p10": 1.9000000000000012,
+          "p90": 25.7,
+          "min": -5.0,
+          "max": 26.0,
+          "negative": 1,
+          "zero": 0,
+          "positive": 3
+        },
+        "late_completed_tasks": {
+          "mean": -15.5,
+          "median": -20.5,
+          "p10": -25.7,
+          "p90": -1.2999999999999963,
+          "min": -26.0,
+          "max": 5.0,
+          "negative": 3,
+          "zero": 0,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -35518.64821717623,
+          "median": -32257.73720579481,
+          "p10": -47441.614333273974,
+          "p90": -26204.410910183633,
+          "min": -53227.59990261699,
+          "max": -24331.518554498325,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 3.0,
+          "median": 2.5,
+          "p10": 2.0,
+          "p90": 4.4,
+          "min": 2.0,
+          "max": 5.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -6564.897640897692,
+          "median": -5828.032968179672,
+          "p10": -8851.157453251111,
+          "p90": -4868.129566718689,
+          "min": -10073.540561975577,
+          "max": -4529.984065255849,
+          "negative": 4,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.5,
+          "total_lateness_seconds": 300235.6019615,
+          "total_simulated_actual_travel_seconds": 93814.5972545,
+          "on_time_completed_tasks": 84.5,
+          "late_completed_tasks": 95.0,
+          "total_travel_distance_m": 401051.52205284813,
+          "number_of_trips": 59.0,
+          "total_predicted_travel_seconds": 75206.49320727885
+        },
+        "planner_seconds_sum": 179.98319640289992,
+        "total_seconds_sum": 348.7018933002837,
+        "solution_evaluations": 83665
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 163001.71559525,
+          "total_simulated_actual_travel_seconds": 85892.07271149999,
+          "on_time_completed_tasks": 100.5,
+          "late_completed_tasks": 79.5,
+          "total_travel_distance_m": 365532.8738356719,
+          "number_of_trips": 62.0,
+          "total_predicted_travel_seconds": 68641.59556638116
+        },
+        "planner_seconds_sum": 387.54799959855154,
+        "total_seconds_sum": 540.7528788000345,
+        "solution_evaluations": 568783
+      }
+    }
+  },
+  "by_workload": {
+    "60": {
+      "cases": 12,
+      "win_tie_loss": [
+        4,
+        3,
+        5
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 12,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -15.32351225000001,
+          "median": 0.0,
+          "p10": -136.6439622,
+          "p90": 0.0,
+          "min": -271.6597320000001,
+          "max": 286.734991,
+          "negative": 3,
+          "zero": 8,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -40.12122550000155,
+          "median": 0.0,
+          "p10": -679.7056050000014,
+          "p90": 479.81578260000026,
+          "min": -933.5910339999973,
+          "max": 500.27769999999873,
+          "negative": 4,
+          "zero": 3,
+          "positive": 5
+        },
+        "on_time_completed_tasks": {
+          "mean": 0.08333333333333333,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 1.0,
+          "min": -2.0,
+          "max": 1.0,
+          "negative": 1,
+          "zero": 8,
+          "positive": 3
+        },
+        "late_completed_tasks": {
+          "mean": -0.08333333333333333,
+          "median": 0.0,
+          "p10": -1.0,
+          "p90": 0.0,
+          "min": -1.0,
+          "max": 2.0,
+          "negative": 3,
+          "zero": 8,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": 16.000338494751002,
+          "median": 0.0,
+          "p10": -1510.7414042795135,
+          "p90": 2157.9190300185787,
+          "min": -2918.9823503209336,
+          "max": 2425.834367070376,
+          "negative": 4,
+          "zero": 3,
+          "positive": 5
+        },
+        "number_of_trips": {
+          "mean": -0.08333333333333333,
+          "median": 0.0,
+          "p10": -0.8999999999999999,
+          "p90": 0.0,
+          "min": -2.0,
+          "max": 2.0,
+          "negative": 2,
+          "zero": 9,
+          "positive": 1
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -30.035290211283307,
+          "median": -19.33224332726968,
+          "p10": -215.03702011284548,
+          "p90": 304.32012246941815,
+          "min": -678.763736056666,
+          "max": 359.61778150754253,
+          "negative": 6,
+          "zero": 3,
+          "positive": 3
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 479.0998165833334,
+          "total_simulated_actual_travel_seconds": 49264.99579433332,
+          "on_time_completed_tasks": 58.0,
+          "late_completed_tasks": 2.0,
+          "total_travel_distance_m": 198736.17786899258,
+          "number_of_trips": 47.416666666666664,
+          "total_predicted_travel_seconds": 38925.75719815287
+        },
+        "planner_seconds_sum": 127.71293719951063,
+        "total_seconds_sum": 283.6397790000774,
+        "solution_evaluations": 6343
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 463.77630433333337,
+          "total_simulated_actual_travel_seconds": 49224.87456883333,
+          "on_time_completed_tasks": 58.083333333333336,
+          "late_completed_tasks": 1.9166666666666667,
+          "total_travel_distance_m": 198752.17820748742,
+          "number_of_trips": 47.333333333333336,
+          "total_predicted_travel_seconds": 38895.72190794158
+        },
+        "planner_seconds_sum": 129.8661921066232,
+        "total_seconds_sum": 285.90145519934595,
+        "solution_evaluations": 12301
+      }
+    },
+    "100": {
+      "cases": 12,
+      "win_tie_loss": [
+        10,
+        0,
+        2
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 12,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -1828.8128783333332,
+          "median": -485.565176,
+          "p10": -4815.0117559,
+          "p90": 149.47297919999997,
+          "min": -9995.961953,
+          "max": 708.351007,
+          "negative": 8,
+          "zero": 2,
+          "positive": 2
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -1814.0435002500028,
+          "median": -2017.1044729999994,
+          "p10": -2757.5770663000135,
+          "p90": -314.2484087000052,
+          "min": -3390.363718000008,
+          "max": 620.8369840000014,
+          "negative": 11,
+          "zero": 0,
+          "positive": 1
+        },
+        "on_time_completed_tasks": {
+          "mean": 5.166666666666667,
+          "median": 2.5,
+          "p10": 0.0,
+          "p90": 15.500000000000002,
+          "min": -1.0,
+          "max": 20.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 8
+        },
+        "late_completed_tasks": {
+          "mean": -5.166666666666667,
+          "median": -2.5,
+          "p10": -15.5,
+          "p90": 0.0,
+          "min": -20.0,
+          "max": 1.0,
+          "negative": 8,
+          "zero": 3,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -7698.622739816562,
+          "median": -8021.181165585585,
+          "p10": -11851.90113301322,
+          "p90": -4497.937871136467,
+          "min": -13554.645125872514,
+          "max": 3364.3776624159655,
+          "negative": 11,
+          "zero": 0,
+          "positive": 1
+        },
+        "number_of_trips": {
+          "mean": 0.8333333333333334,
+          "median": 1.0,
+          "p10": 0.0,
+          "p90": 2.9000000000000004,
+          "min": -2.0,
+          "max": 3.0,
+          "negative": 1,
+          "zero": 4,
+          "positive": 7
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -1533.2665936511269,
+          "median": -1595.3697047591195,
+          "p10": -2295.350242845913,
+          "p90": -992.2005259226826,
+          "min": -2764.6515687030696,
+          "max": 219.63521549344296,
+          "negative": 11,
+          "zero": 0,
+          "positive": 1
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 5756.929209666666,
+          "total_simulated_actual_travel_seconds": 65869.737911,
+          "on_time_completed_tasks": 83.33333333333333,
+          "late_completed_tasks": 16.666666666666668,
+          "total_travel_distance_m": 276131.43917930376,
+          "number_of_trips": 49.583333333333336,
+          "total_predicted_travel_seconds": 52849.81927103768
+        },
+        "planner_seconds_sum": 144.72417401056737,
+        "total_seconds_sum": 388.2859865007922,
+        "solution_evaluations": 20113
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 3928.116331333333,
+          "total_simulated_actual_travel_seconds": 64055.694410749995,
+          "on_time_completed_tasks": 88.5,
+          "late_completed_tasks": 11.5,
+          "total_travel_distance_m": 268432.81643948716,
+          "number_of_trips": 50.416666666666664,
+          "total_predicted_travel_seconds": 51316.55267738656
+        },
+        "planner_seconds_sum": 162.11231148708612,
+        "total_seconds_sum": 403.0620037005283,
+        "solution_evaluations": 98735
+      }
+    },
+    "140": {
+      "cases": 12,
+      "win_tie_loss": [
+        12,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 12,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -60991.70632491665,
+          "median": -54699.271070999996,
+          "p10": -125452.801451,
+          "p90": -11571.6423694,
+          "min": -142735.14719400002,
+          "max": -4004.133772,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -7534.300083749992,
+          "median": -7773.5397984999945,
+          "p10": -12099.464172700002,
+          "p90": -3322.7238622999935,
+          "min": -12185.832875999993,
+          "max": -228.56482999998843,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 18.333333333333332,
+          "median": 16.5,
+          "p10": 11.0,
+          "p90": 34.7,
+          "min": -5.0,
+          "max": 41.0,
+          "negative": 1,
+          "zero": 0,
+          "positive": 11
+        },
+        "late_completed_tasks": {
+          "mean": -18.333333333333332,
+          "median": -16.5,
+          "p10": -34.699999999999996,
+          "p90": -11.0,
+          "min": -41.0,
+          "max": 5.0,
+          "negative": 11,
+          "zero": 0,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -32417.911405739917,
+          "median": -30889.537267984677,
+          "p10": -53684.640803010814,
+          "p90": -21786.954040080385,
+          "min": -58632.59092911624,
+          "max": -6869.328341308399,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 1.4166666666666667,
+          "median": 1.5,
+          "p10": -0.8999999999999999,
+          "p90": 3.0,
+          "min": -1.0,
+          "max": 5.0,
+          "negative": 2,
+          "zero": 3,
+          "positive": 7
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -5905.530574011714,
+          "median": -5517.812838461716,
+          "p10": -9629.536202162872,
+          "p90": -3385.082460798874,
+          "min": -10202.210937447751,
+          "max": -932.3641509290028,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 111722.79479791666,
+          "total_simulated_actual_travel_seconds": 79220.72854841666,
+          "on_time_completed_tasks": 65.16666666666667,
+          "late_completed_tasks": 74.83333333333333,
+          "total_travel_distance_m": 334515.8337335767,
+          "number_of_trips": 51.0,
+          "total_predicted_travel_seconds": 63163.528919779674
+        },
+        "planner_seconds_sum": 253.07941989740357,
+        "total_seconds_sum": 589.3002060013823,
+        "solution_evaluations": 96025
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 50731.088473,
+          "total_simulated_actual_travel_seconds": 71686.42846466668,
+          "on_time_completed_tasks": 83.5,
+          "late_completed_tasks": 56.5,
+          "total_travel_distance_m": 302097.92232783674,
+          "number_of_trips": 52.416666666666664,
+          "total_predicted_travel_seconds": 57257.99834576796
+        },
+        "planner_seconds_sum": 367.66523430123925,
+        "total_seconds_sum": 685.3307938007638,
+        "solution_evaluations": 652514
+      }
+    },
+    "180": {
+      "cases": 12,
+      "win_tie_loss": [
+        12,
+        0,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.3333333333333333,
+          "median": 0.0,
+          "p10": -1.0,
+          "p90": 0.0,
+          "min": -2.0,
+          "max": 0.0,
+          "negative": 3,
+          "zero": 9,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -181101.8801165,
+          "median": -176190.488729,
+          "p10": -246165.01528779996,
+          "p90": -93679.27694929998,
+          "min": -292331.5329059999,
+          "max": -41311.21588200002,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -9037.115134499998,
+          "median": -9193.098203500005,
+          "p10": -11883.908010000006,
+          "p90": -6365.042185199995,
+          "min": -13514.129159999997,
+          "max": -4866.696412999998,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 12.083333333333334,
+          "median": 10.0,
+          "p10": 1.0,
+          "p90": 25.9,
+          "min": -5.0,
+          "max": 27.0,
+          "negative": 1,
+          "zero": 0,
+          "positive": 11
+        },
+        "late_completed_tasks": {
+          "mean": -11.75,
+          "median": -9.5,
+          "p10": -25.9,
+          "p90": -1.0,
+          "min": -27.0,
+          "max": 5.0,
+          "negative": 11,
+          "zero": 0,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -42106.624056168796,
+          "median": -41706.417534050765,
+          "p10": -52911.210116274415,
+          "p90": -30889.063817636714,
+          "min": -62091.22293415881,
+          "max": -24331.518554498325,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 0.75,
+          "median": 0.5,
+          "p10": -1.0,
+          "p90": 2.9000000000000004,
+          "min": -2.0,
+          "max": 5.0,
+          "negative": 4,
+          "zero": 2,
+          "positive": 6
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -7942.65674775832,
+          "median": -8563.816993232955,
+          "p10": -10039.695143003808,
+          "p90": -5691.315183074854,
+          "min": -10089.663577478146,
+          "max": -4529.984065255849,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.3333333333333333,
+          "total_lateness_seconds": 468087.0163359167,
+          "total_simulated_actual_travel_seconds": 94764.63620833332,
+          "on_time_completed_tasks": 58.333333333333336,
+          "late_completed_tasks": 121.33333333333333,
+          "total_travel_distance_m": 405155.4603085005,
+          "number_of_trips": 60.583333333333336,
+          "total_predicted_travel_seconds": 76029.87864003565
+        },
+        "planner_seconds_sum": 496.01963710645214,
+        "total_seconds_sum": 975.4684702996165,
+        "solution_evaluations": 242640
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 286985.1362194167,
+          "total_simulated_actual_travel_seconds": 85727.52107383333,
+          "on_time_completed_tasks": 70.41666666666667,
+          "late_completed_tasks": 109.58333333333333,
+          "total_travel_distance_m": 363048.8362523317,
+          "number_of_trips": 61.333333333333336,
+          "total_predicted_travel_seconds": 68087.22189227732
+        },
+        "planner_seconds_sum": 1081.0073405010626,
+        "total_seconds_sum": 1511.5402940995991,
+        "solution_evaluations": 1692328
+      }
+    }
+  },
+  "by_deadline": {
+    "15": {
+      "cases": 16,
+      "win_tie_loss": [
+        13,
+        3,
+        0
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 16,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -69886.05943418751,
+          "median": -29967.015376999992,
+          "p10": -175243.066601,
+          "p90": 0.0,
+          "min": -224329.06646700006,
+          "max": 0.0,
+          "negative": 13,
+          "zero": 3,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4367.567249499997,
+          "median": -3011.065996000005,
+          "p10": -9780.163306499999,
+          "p90": 0.0,
+          "min": -10196.22353599999,
+          "max": 0.0,
+          "negative": 13,
+          "zero": 3,
+          "positive": 0
+        },
+        "on_time_completed_tasks": {
+          "mean": 7.1875,
+          "median": 2.0,
+          "p10": 0.0,
+          "p90": 21.5,
+          "min": -5.0,
+          "max": 23.0,
+          "negative": 1,
+          "zero": 4,
+          "positive": 11
+        },
+        "late_completed_tasks": {
+          "mean": -7.1875,
+          "median": -2.0,
+          "p10": -21.5,
+          "p90": 0.0,
+          "min": -23.0,
+          "max": 5.0,
+          "negative": 11,
+          "zero": 4,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -18612.962449550447,
+          "median": -15913.451822299307,
+          "p10": -41706.417534050765,
+          "p90": 0.0,
+          "min": -47748.79488065472,
+          "max": 0.0,
+          "negative": 13,
+          "zero": 3,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 0.1875,
+          "median": 0.0,
+          "p10": -1.0,
+          "p90": 2.5,
+          "min": -2.0,
+          "max": 3.0,
+          "negative": 5,
+          "zero": 7,
+          "positive": 4
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3603.2137621401935,
+          "median": -3194.9975364906713,
+          "p10": -8591.115472529651,
+          "p90": 0.0,
+          "min": -9114.702836618497,
+          "max": 0.0,
+          "negative": 13,
+          "zero": 3,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 198497.9131775,
+          "total_simulated_actual_travel_seconds": 72642.9441110625,
+          "on_time_completed_tasks": 46.75,
+          "late_completed_tasks": 73.25,
+          "total_travel_distance_m": 303399.4381626671,
+          "number_of_trips": 53.5,
+          "total_predicted_travel_seconds": 57921.962922524304
+        },
+        "planner_seconds_sum": 327.69906839495525,
+        "total_seconds_sum": 727.5563993002288,
+        "solution_evaluations": 117899
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 128611.85374331252,
+          "total_simulated_actual_travel_seconds": 68275.3768615625,
+          "on_time_completed_tasks": 53.9375,
+          "late_completed_tasks": 66.0625,
+          "total_travel_distance_m": 284786.4757131166,
+          "number_of_trips": 53.6875,
+          "total_predicted_travel_seconds": 54318.749160384104
+        },
+        "planner_seconds_sum": 562.2913333000615,
+        "total_seconds_sum": 935.8666663998738,
+        "solution_evaluations": 821488
+      }
+    },
+    "30": {
+      "cases": 16,
+      "win_tie_loss": [
+        13,
+        0,
+        3
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.125,
+          "median": 0.0,
+          "p10": -0.5,
+          "p90": 0.0,
+          "min": -1.0,
+          "max": 0.0,
+          "negative": 2,
+          "zero": 14,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -74725.6107553125,
+          "median": -21511.065589999995,
+          "p10": -222165.967842,
+          "p90": 83.04054399999995,
+          "min": -292331.5329059999,
+          "max": 286.734991,
+          "negative": 13,
+          "zero": 1,
+          "positive": 2
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4384.392707812502,
+          "median": -2826.8404540000047,
+          "p10": -10475.127869999997,
+          "p90": 132.34749899999224,
+          "min": -11933.150145000007,
+          "max": 500.27769999999873,
+          "negative": 14,
+          "zero": 0,
+          "positive": 2
+        },
+        "on_time_completed_tasks": {
+          "mean": 8.3125,
+          "median": 6.5,
+          "p10": 0.5,
+          "p90": 19.0,
+          "min": -2.0,
+          "max": 27.0,
+          "negative": 1,
+          "zero": 1,
+          "positive": 14
+        },
+        "late_completed_tasks": {
+          "mean": -8.1875,
+          "median": -6.0,
+          "p10": -19.0,
+          "p90": -0.5,
+          "min": -27.0,
+          "max": 2.0,
+          "negative": 14,
+          "zero": 1,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -20045.3657397474,
+          "median": -11153.864295908163,
+          "p10": -48292.35397508193,
+          "p90": 2323.9303351673734,
+          "min": -62091.22293415881,
+          "max": 3364.3776624159655,
+          "negative": 13,
+          "zero": 0,
+          "positive": 3
+        },
+        "number_of_trips": {
+          "mean": 0.25,
+          "median": 0.5,
+          "p10": -1.5,
+          "p90": 1.5,
+          "min": -2.0,
+          "max": 2.0,
+          "negative": 4,
+          "zero": 4,
+          "positive": 8
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3745.2843837060195,
+          "median": -1836.5465670805097,
+          "p10": -9289.175355014086,
+          "p90": 267.2321423336871,
+          "min": -10089.663577478146,
+          "max": 359.61778150754253,
+          "negative": 13,
+          "zero": 0,
+          "positive": 3
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.125,
+          "total_lateness_seconds": 161746.59943568747,
+          "total_simulated_actual_travel_seconds": 72555.47971175,
+          "on_time_completed_tasks": 64.0625,
+          "late_completed_tasks": 55.8125,
+          "total_travel_distance_m": 304773.653642714,
+          "number_of_trips": 52.0,
+          "total_predicted_travel_seconds": 57905.858532203114
+        },
+        "planner_seconds_sum": 342.1844258052297,
+        "total_seconds_sum": 743.0697205998003,
+        "solution_evaluations": 124709
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 87020.98868037501,
+          "total_simulated_actual_travel_seconds": 68171.0870039375,
+          "on_time_completed_tasks": 72.375,
+          "late_completed_tasks": 47.625,
+          "total_travel_distance_m": 284728.28790296667,
+          "number_of_trips": 52.25,
+          "total_predicted_travel_seconds": 54160.57414849709
+        },
+        "planner_seconds_sum": 575.6640660073608,
+        "total_seconds_sum": 952.6045598005876,
+        "solution_evaluations": 826520
+      }
+    },
+    "60": {
+      "cases": 16,
+      "win_tie_loss": [
+        12,
+        0,
+        4
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.125,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": -2.0,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 15,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -38341.6219345,
+          "median": -2124.1920595,
+          "p10": -129579.11347699999,
+          "p90": 0.0,
+          "min": -248466.10262899997,
+          "max": 708.351007,
+          "negative": 9,
+          "zero": 6,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -5067.225000687498,
+          "median": -3703.194187500001,
+          "p10": -12156.476834999998,
+          "p90": 265.52939300000435,
+          "min": -13514.129159999997,
+          "max": 620.8369840000014,
+          "negative": 12,
+          "zero": 0,
+          "positive": 4
+        },
+        "on_time_completed_tasks": {
+          "mean": 11.25,
+          "median": 0.5,
+          "p10": -0.5,
+          "p90": 31.0,
+          "min": -5.0,
+          "max": 41.0,
+          "negative": 2,
+          "zero": 6,
+          "positive": 8
+        },
+        "late_completed_tasks": {
+          "mean": -11.125,
+          "median": -0.5,
+          "p10": -31.0,
+          "p90": 0.5,
+          "min": -41.0,
+          "max": 5.0,
+          "negative": 8,
+          "zero": 6,
+          "positive": 2
+        },
+        "total_travel_distance_m": {
+          "mean": -22997.040208125047,
+          "median": -18943.08184018542,
+          "p10": -53870.352124692494,
+          "p90": 441.8835016585799,
+          "min": -58632.59092911624,
+          "max": 1580.9535708064504,
+          "negative": 13,
+          "zero": 0,
+          "positive": 3
+        },
+        "number_of_trips": {
+          "mean": 1.75,
+          "median": 2.0,
+          "p10": 0.0,
+          "p90": 4.0,
+          "min": 0.0,
+          "max": 5.0,
+          "negative": 0,
+          "zero": 7,
+          "positive": 9
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -4210.11875837812,
+          "median": -3430.33780662555,
+          "p10": -9907.259792611982,
+          "p90": -54.016361361704185,
+          "min": -10202.210937447751,
+          "max": 209.73960212880047,
+          "negative": 15,
+          "zero": 0,
+          "positive": 1
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.125,
+          "total_lateness_seconds": 79289.86750687499,
+          "total_simulated_actual_travel_seconds": 71641.65002375,
+          "on_time_completed_tasks": 87.8125,
+          "late_completed_tasks": 32.0625,
+          "total_travel_distance_m": 302731.091512399,
+          "number_of_trips": 50.9375,
+          "total_predicted_travel_seconds": 57398.91656702699
+        },
+        "planner_seconds_sum": 351.65267401374876,
+        "total_seconds_sum": 766.0683219018392,
+        "solution_evaluations": 122513
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 40948.245572374995,
+          "total_simulated_actual_travel_seconds": 66574.4250230625,
+          "on_time_completed_tasks": 99.0625,
+          "late_completed_tasks": 20.9375,
+          "total_travel_distance_m": 279734.05130427395,
+          "number_of_trips": 52.6875,
+          "total_predicted_travel_seconds": 53188.797808648866
+        },
+        "planner_seconds_sum": 602.6956790885888,
+        "total_seconds_sum": 997.3633205997758,
+        "solution_evaluations": 807870
+      }
+    }
+  },
+  "by_demand_seed": {
+    "11001": {
+      "cases": 24,
+      "win_tie_loss": [
+        20,
+        1,
+        3
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.041666666666666664,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": -1.0,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 23,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -52008.749596291666,
+          "median": -11823.6169515,
+          "p10": -157103.6090898,
+          "p90": 0.0,
+          "min": -218876.706467,
+          "max": 708.351007,
+          "negative": 19,
+          "zero": 3,
+          "positive": 2
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4906.870359249998,
+          "median": -4041.5775379999905,
+          "p10": -10185.58194259999,
+          "p90": -38.69934810000204,
+          "min": -12185.832875999993,
+          "max": 620.8369840000014,
+          "negative": 21,
+          "zero": 1,
+          "positive": 2
+        },
+        "on_time_completed_tasks": {
+          "mean": 9.625,
+          "median": 3.0,
+          "p10": -0.6999999999999997,
+          "p90": 23.0,
+          "min": -5.0,
+          "max": 41.0,
+          "negative": 3,
+          "zero": 4,
+          "positive": 17
+        },
+        "late_completed_tasks": {
+          "mean": -9.583333333333334,
+          "median": -3.0,
+          "p10": -23.0,
+          "p90": 0.6999999999999993,
+          "min": -41.0,
+          "max": 5.0,
+          "negative": 17,
+          "zero": 4,
+          "positive": 3
+        },
+        "total_travel_distance_m": {
+          "mean": -20912.286108068136,
+          "median": -18362.230192492774,
+          "p10": -45378.015964697974,
+          "p90": -1229.8199674710922,
+          "min": -50063.70203919127,
+          "max": 80.70855468069203,
+          "negative": 22,
+          "zero": 1,
+          "positive": 1
+        },
+        "number_of_trips": {
+          "mean": 0.5416666666666666,
+          "median": 0.0,
+          "p10": -1.0,
+          "p90": 3.0,
+          "min": -2.0,
+          "max": 5.0,
+          "negative": 6,
+          "zero": 9,
+          "positive": 9
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -4060.1667903647663,
+          "median": -3580.1889797485237,
+          "p10": -8816.46815117254,
+          "p90": -115.87947576246589,
+          "min": -9735.086372257894,
+          "max": 0.0,
+          "negative": 23,
+          "zero": 1,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.041666666666666664,
+          "total_lateness_seconds": 131263.04286970836,
+          "total_simulated_actual_travel_seconds": 71373.59363029165,
+          "on_time_completed_tasks": 70.04166666666667,
+          "late_completed_tasks": 49.916666666666664,
+          "total_travel_distance_m": 303727.46215419384,
+          "number_of_trips": 52.916666666666664,
+          "total_predicted_travel_seconds": 57686.945491500956
+        },
+        "planner_seconds_sum": 466.01863790210336,
+        "total_seconds_sum": 1043.956532000564,
+        "solution_evaluations": 163201
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 79254.29327341665,
+          "total_simulated_actual_travel_seconds": 66466.72327104167,
+          "on_time_completed_tasks": 79.66666666666667,
+          "late_completed_tasks": 40.333333333333336,
+          "total_travel_distance_m": 282815.17604612577,
+          "number_of_trips": 53.458333333333336,
+          "total_predicted_travel_seconds": 53626.77870113619
+        },
+        "planner_seconds_sum": 811.6163329826668,
+        "total_seconds_sum": 1364.525260899216,
+        "solution_evaluations": 1151704
+      }
+    },
+    "11002": {
+      "cases": 24,
+      "win_tie_loss": [
+        18,
+        2,
+        4
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.125,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": -2.0,
+          "max": 0.0,
+          "negative": 2,
+          "zero": 22,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -69960.11181970833,
+          "median": -4451.604481,
+          "p10": -225117.38039200002,
+          "p90": 0.0,
+          "min": -292331.5329059999,
+          "max": 166.0810879999999,
+          "negative": 16,
+          "zero": 7,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4305.91961275,
+          "median": -3011.065996000005,
+          "p10": -11908.371475800006,
+          "p90": 283.75798289999193,
+          "min": -13514.129159999997,
+          "max": 500.27769999999873,
+          "negative": 18,
+          "zero": 2,
+          "positive": 4
+        },
+        "on_time_completed_tasks": {
+          "mean": 8.208333333333334,
+          "median": 4.5,
+          "p10": 0.0,
+          "p90": 23.599999999999994,
+          "min": -5.0,
+          "max": 36.0,
+          "negative": 1,
+          "zero": 7,
+          "positive": 16
+        },
+        "late_completed_tasks": {
+          "mean": -8.083333333333334,
+          "median": -4.0,
+          "p10": -23.299999999999997,
+          "p90": 0.0,
+          "min": -36.0,
+          "max": 5.0,
+          "negative": 16,
+          "zero": 7,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -20191.29282354713,
+          "median": -10237.459550302126,
+          "p10": -54127.453013522696,
+          "p90": 2029.7044835269942,
+          "min": -62091.22293415881,
+          "max": 3364.3776624159655,
+          "negative": 17,
+          "zero": 2,
+          "positive": 5
+        },
+        "number_of_trips": {
+          "mean": 0.9166666666666666,
+          "median": 0.5,
+          "p10": -0.6999999999999997,
+          "p90": 3.0,
+          "min": -2.0,
+          "max": 5.0,
+          "negative": 3,
+          "zero": 9,
+          "positive": 12
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3645.577812451456,
+          "median": -2241.4019521207447,
+          "p10": -9973.772100357419,
+          "p90": 216.6665314840502,
+          "min": -10202.210937447751,
+          "max": 359.61778150754253,
+          "negative": 18,
+          "zero": 2,
+          "positive": 4
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.125,
+          "total_lateness_seconds": 161759.87721033333,
+          "total_simulated_actual_travel_seconds": 73186.45560074999,
+          "on_time_completed_tasks": 62.375,
+          "late_completed_tasks": 57.5,
+          "total_travel_distance_m": 303541.9933909929,
+          "number_of_trips": 51.375,
+          "total_predicted_travel_seconds": 57797.546523001976
+        },
+        "planner_seconds_sum": 555.5175303118303,
+        "total_seconds_sum": 1192.7379098013043,
+        "solution_evaluations": 201920
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 91799.76539062499,
+          "total_simulated_actual_travel_seconds": 68880.535988,
+          "on_time_completed_tasks": 70.58333333333333,
+          "late_completed_tasks": 49.416666666666664,
+          "total_travel_distance_m": 283350.7005674458,
+          "number_of_trips": 52.291666666666664,
+          "total_predicted_travel_seconds": 54151.968710550515
+        },
+        "planner_seconds_sum": 929.0347454133444,
+        "total_seconds_sum": 1521.3092859010212,
+        "solution_evaluations": 1304174
+      }
+    }
+  },
+  "by_traffic_seed": {
+    "7301": {
+      "cases": 24,
+      "win_tie_loss": [
+        19,
+        2,
+        3
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 24,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -60413.129377124984,
+          "median": -7000.0478625,
+          "p10": -208138.12187670002,
+          "p90": 0.0,
+          "min": -292331.5329059999,
+          "max": 708.351007,
+          "negative": 17,
+          "zero": 5,
+          "positive": 2
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4652.7286679166655,
+          "median": -2186.044063000001,
+          "p10": -12068.929599300003,
+          "p90": 342.52591380000047,
+          "min": -13514.129159999997,
+          "max": 620.8369840000014,
+          "negative": 19,
+          "zero": 2,
+          "positive": 3
+        },
+        "on_time_completed_tasks": {
+          "mean": 7.166666666666667,
+          "median": 2.5,
+          "p10": -0.6999999999999997,
+          "p90": 23.0,
+          "min": -5.0,
+          "max": 27.0,
+          "negative": 3,
+          "zero": 5,
+          "positive": 16
+        },
+        "late_completed_tasks": {
+          "mean": -7.166666666666667,
+          "median": -2.5,
+          "p10": -23.0,
+          "p90": 0.6999999999999993,
+          "min": -27.0,
+          "max": 5.0,
+          "negative": 16,
+          "zero": 5,
+          "positive": 3
+        },
+        "total_travel_distance_m": {
+          "mean": -20593.502579953627,
+          "median": -8021.181165585585,
+          "p10": -51127.860604590736,
+          "p90": 1106.6674995645142,
+          "min": -62091.22293415881,
+          "max": 3364.3776624159655,
+          "negative": 19,
+          "zero": 2,
+          "positive": 3
+        },
+        "number_of_trips": {
+          "mean": 0.6666666666666666,
+          "median": 0.0,
+          "p10": -1.0,
+          "p90": 3.0,
+          "min": -2.0,
+          "max": 5.0,
+          "negative": 4,
+          "zero": 10,
+          "positive": 10
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3896.234109009056,
+          "median": -1595.3697047591195,
+          "p10": -9488.04370518297,
+          "p90": 146.81772149016018,
+          "min": -10089.663577478146,
+          "max": 359.61778150754253,
+          "negative": 19,
+          "zero": 2,
+          "positive": 3
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 134286.83396758334,
+          "total_simulated_actual_travel_seconds": 70634.47621858334,
+          "on_time_completed_tasks": 69.16666666666667,
+          "late_completed_tasks": 50.833333333333336,
+          "total_travel_distance_m": 304656.81644093205,
+          "number_of_trips": 52.75,
+          "total_predicted_travel_seconds": 57957.05776744752
+        },
+        "planner_seconds_sum": 469.9377243043855,
+        "total_seconds_sum": 1042.9217957011424,
+        "solution_evaluations": 173009
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 73873.70459045832,
+          "total_simulated_actual_travel_seconds": 65981.74755066667,
+          "on_time_completed_tasks": 76.33333333333333,
+          "late_completed_tasks": 43.666666666666664,
+          "total_travel_distance_m": 284063.31386097847,
+          "number_of_trips": 53.416666666666664,
+          "total_predicted_travel_seconds": 54060.82365843846
+        },
+        "planner_seconds_sum": 797.5786303998902,
+        "total_seconds_sum": 1338.1905566998757,
+        "solution_evaluations": 1187786
+      }
+    },
+    "7302": {
+      "cases": 24,
+      "win_tie_loss": [
+        19,
+        1,
+        4
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.16666666666666666,
+          "median": 0.0,
+          "p10": -0.6999999999999997,
+          "p90": 0.0,
+          "min": -2.0,
+          "max": 0.0,
+          "negative": 3,
+          "zero": 21,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -61555.732038874994,
+          "median": -8119.823803,
+          "p10": -177765.04605180002,
+          "p90": 0.0,
+          "min": -225455.22921700001,
+          "max": 286.734991,
+          "negative": 18,
+          "zero": 5,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4560.061304083331,
+          "median": -3679.3865444999974,
+          "p10": -9476.541377999996,
+          "p90": 18.15503409999581,
+          "min": -11850.554581000004,
+          "max": 394.2532199999914,
+          "negative": 20,
+          "zero": 1,
+          "positive": 3
+        },
+        "on_time_completed_tasks": {
+          "mean": 10.666666666666666,
+          "median": 9.0,
+          "p10": 0.0,
+          "p90": 24.4,
+          "min": -2.0,
+          "max": 41.0,
+          "negative": 1,
+          "zero": 6,
+          "positive": 17
+        },
+        "late_completed_tasks": {
+          "mean": -10.5,
+          "median": -8.5,
+          "p10": -24.4,
+          "p90": 0.0,
+          "min": -41.0,
+          "max": 2.0,
+          "negative": 17,
+          "zero": 6,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -20510.07635166163,
+          "median": -18362.230192492774,
+          "p10": -47380.45818975008,
+          "p90": 56.49598827648437,
+          "min": -58632.59092911624,
+          "max": 2425.834367070376,
+          "negative": 20,
+          "zero": 1,
+          "positive": 3
+        },
+        "number_of_trips": {
+          "mean": 0.7916666666666666,
+          "median": 0.0,
+          "p10": -1.0,
+          "p90": 3.0,
+          "min": -2.0,
+          "max": 5.0,
+          "negative": 5,
+          "zero": 8,
+          "positive": 11
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3809.510493807166,
+          "median": -3061.5191790021163,
+          "p10": -9033.27128696403,
+          "p90": -47.87561147883828,
+          "min": -10202.210937447751,
+          "max": 314.8290691739312,
+          "negative": 22,
+          "zero": 1,
+          "positive": 1
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.16666666666666666,
+          "total_lateness_seconds": 158736.08611245835,
+          "total_simulated_actual_travel_seconds": 73925.57301245834,
+          "on_time_completed_tasks": 63.25,
+          "late_completed_tasks": 56.583333333333336,
+          "total_travel_distance_m": 302612.63910425466,
+          "number_of_trips": 51.541666666666664,
+          "total_predicted_travel_seconds": 57527.434247055404
+        },
+        "planner_seconds_sum": 551.5984439095482,
+        "total_seconds_sum": 1193.772646100726,
+        "solution_evaluations": 192112
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 97180.35407358332,
+          "total_simulated_actual_travel_seconds": 69365.511708375,
+          "on_time_completed_tasks": 73.91666666666667,
+          "late_completed_tasks": 46.083333333333336,
+          "total_travel_distance_m": 282102.562752593,
+          "number_of_trips": 52.333333333333336,
+          "total_predicted_travel_seconds": 53717.92375324824
+        },
+        "planner_seconds_sum": 943.0724479961209,
+        "total_seconds_sum": 1547.6439901003614,
+        "solution_evaluations": 1268092
+      }
+    }
+  },
+  "by_seed_pair": {
+    "11001/7301": {
+      "cases": 12,
+      "win_tie_loss": [
+        10,
+        1,
+        1
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 12,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -47358.0153385,
+          "median": -11823.6169515,
+          "p10": -152908.93471610002,
+          "p90": 0.0,
+          "min": -170359.25116599997,
+          "max": 708.351007,
+          "negative": 9,
+          "zero": 2,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4933.085133083332,
+          "median": -4485.278396499998,
+          "p10": -10192.67633819999,
+          "p90": -12.899782700000605,
+          "min": -12185.832875999993,
+          "max": 620.8369840000014,
+          "negative": 10,
+          "zero": 1,
+          "positive": 1
+        },
+        "on_time_completed_tasks": {
+          "mean": 6.833333333333333,
+          "median": 2.0,
+          "p10": -0.8999999999999999,
+          "p90": 22.700000000000003,
+          "min": -5.0,
+          "max": 23.0,
+          "negative": 2,
+          "zero": 2,
+          "positive": 8
+        },
+        "late_completed_tasks": {
+          "mean": -6.833333333333333,
+          "median": -2.0,
+          "p10": -22.7,
+          "p90": 0.9000000000000004,
+          "min": -23.0,
+          "max": 5.0,
+          "negative": 8,
+          "zero": 2,
+          "positive": 2
+        },
+        "total_travel_distance_m": {
+          "mean": -20639.525864718515,
+          "median": -19287.06202267378,
+          "p10": -43018.97663047387,
+          "p90": -1229.8199674710922,
+          "min": -46228.46890919615,
+          "max": 0.0,
+          "negative": 11,
+          "zero": 1,
+          "positive": 0
+        },
+        "number_of_trips": {
+          "mean": 0.75,
+          "median": 0.0,
+          "p10": -0.8999999999999999,
+          "p90": 3.0,
+          "min": -2.0,
+          "max": 5.0,
+          "negative": 2,
+          "zero": 6,
+          "positive": 4
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -4044.1299841630876,
+          "median": -3545.593696718348,
+          "p10": -8570.483830213834,
+          "p90": -115.87947576246442,
+          "min": -8897.86129636367,
+          "max": 0.0,
+          "negative": 11,
+          "zero": 1,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 116441.74435258335,
+          "total_simulated_actual_travel_seconds": 69164.44530325,
+          "on_time_completed_tasks": 74.66666666666667,
+          "late_completed_tasks": 45.333333333333336,
+          "total_travel_distance_m": 305147.7105952921,
+          "number_of_trips": 53.916666666666664,
+          "total_predicted_travel_seconds": 57999.93758052296
+        },
+        "planner_seconds_sum": 198.12218000553548,
+        "total_seconds_sum": 453.45578450057656,
+        "solution_evaluations": 75021
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 69083.72901408332,
+          "total_simulated_actual_travel_seconds": 64231.36017016667,
+          "on_time_completed_tasks": 81.5,
+          "late_completed_tasks": 38.5,
+          "total_travel_distance_m": 284508.1847305736,
+          "number_of_trips": 54.666666666666664,
+          "total_predicted_travel_seconds": 53955.80759635986
+        },
+        "planner_seconds_sum": 352.018400891684,
+        "total_seconds_sum": 597.3747507994995,
+        "solution_evaluations": 563175
+      }
+    },
+    "11001/7302": {
+      "cases": 12,
+      "win_tie_loss": [
+        10,
+        0,
+        2
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.08333333333333333,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": -1.0,
+          "max": 0.0,
+          "negative": 1,
+          "zero": 11,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -56659.48385408334,
+          "median": -20028.484429,
+          "p10": -151954.62185749997,
+          "p90": -24.425034699999912,
+          "min": -218876.706467,
+          "max": 286.734991,
+          "negative": 10,
+          "zero": 1,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4880.655585416663,
+          "median": -3855.5301394999915,
+          "p10": -9498.531755999993,
+          "p90": -760.1088862000004,
+          "min": -11440.728795000003,
+          "max": 41.736052000007476,
+          "negative": 11,
+          "zero": 0,
+          "positive": 1
+        },
+        "on_time_completed_tasks": {
+          "mean": 12.416666666666666,
+          "median": 11.0,
+          "p10": 0.0,
+          "p90": 24.8,
+          "min": -2.0,
+          "max": 41.0,
+          "negative": 1,
+          "zero": 2,
+          "positive": 9
+        },
+        "late_completed_tasks": {
+          "mean": -12.333333333333334,
+          "median": -10.5,
+          "p10": -24.8,
+          "p90": 0.0,
+          "min": -41.0,
+          "max": 2.0,
+          "negative": 9,
+          "zero": 2,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -21185.046351417754,
+          "median": -18362.230192492774,
+          "p10": -46672.64387821878,
+          "p90": -1679.657642564497,
+          "min": -50063.70203919127,
+          "max": 80.70855468069203,
+          "negative": 11,
+          "zero": 0,
+          "positive": 1
+        },
+        "number_of_trips": {
+          "mean": 0.3333333333333333,
+          "median": 0.0,
+          "p10": -1.0,
+          "p90": 2.0,
+          "min": -2.0,
+          "max": 3.0,
+          "negative": 4,
+          "zero": 3,
+          "positive": 5
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -4076.203596566445,
+          "median": -3580.1889797485237,
+          "p10": -8978.321629500464,
+          "p90": -271.3254461422648,
+          "min": -9735.086372257894,
+          "max": -38.66448665453936,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.08333333333333333,
+          "total_lateness_seconds": 146084.34138683332,
+          "total_simulated_actual_travel_seconds": 73582.74195733333,
+          "on_time_completed_tasks": 65.41666666666667,
+          "late_completed_tasks": 54.5,
+          "total_travel_distance_m": 302307.21371309564,
+          "number_of_trips": 51.916666666666664,
+          "total_predicted_travel_seconds": 57373.953402478975
+        },
+        "planner_seconds_sum": 267.8964578965679,
+        "total_seconds_sum": 590.5007474999875,
+        "solution_evaluations": 88180
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 89424.85753275,
+          "total_simulated_actual_travel_seconds": 68702.08637191667,
+          "on_time_completed_tasks": 77.83333333333333,
+          "late_completed_tasks": 42.166666666666664,
+          "total_travel_distance_m": 281122.16736167786,
+          "number_of_trips": 52.25,
+          "total_predicted_travel_seconds": 53297.74980591253
+        },
+        "planner_seconds_sum": 459.5979320909828,
+        "total_seconds_sum": 767.1505100997165,
+        "solution_evaluations": 588529
+      }
+    },
+    "11002/7301": {
+      "cases": 12,
+      "win_tie_loss": [
+        9,
+        1,
+        2
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p10": 0.0,
+          "p90": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 12,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -73468.24341575,
+          "median": -2365.5068885,
+          "p10": -246052.3990128,
+          "p90": 0.0,
+          "min": -292331.5329059999,
+          "max": 166.0810879999999,
+          "negative": 8,
+          "zero": 3,
+          "positive": 1
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4372.37220275,
+          "median": -1691.0885745000014,
+          "p10": -12107.723729100002,
+          "p90": 440.3904606000013,
+          "min": -13514.129159999997,
+          "max": 500.27769999999873,
+          "negative": 9,
+          "zero": 1,
+          "positive": 2
+        },
+        "on_time_completed_tasks": {
+          "mean": 7.5,
+          "median": 2.5,
+          "p10": 0.0,
+          "p90": 25.000000000000004,
+          "min": -5.0,
+          "max": 27.0,
+          "negative": 1,
+          "zero": 3,
+          "positive": 8
+        },
+        "late_completed_tasks": {
+          "mean": -7.5,
+          "median": -2.5,
+          "p10": -25.0,
+          "p90": 0.0,
+          "min": -27.0,
+          "max": 5.0,
+          "negative": 8,
+          "zero": 3,
+          "positive": 1
+        },
+        "total_travel_distance_m": {
+          "mean": -20547.479295188743,
+          "median": -7691.670726572833,
+          "p10": -54384.5539023529,
+          "p90": 2157.9190300185787,
+          "min": -62091.22293415881,
+          "max": 3364.3776624159655,
+          "negative": 8,
+          "zero": 1,
+          "positive": 3
+        },
+        "number_of_trips": {
+          "mean": 0.5833333333333334,
+          "median": 0.5,
+          "p10": -0.8999999999999999,
+          "p90": 2.0,
+          "min": -2.0,
+          "max": 3.0,
+          "negative": 2,
+          "zero": 4,
+          "positive": 6
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3748.338233855025,
+          "median": -1461.920143364241,
+          "p10": -10040.284408102858,
+          "p90": 218.6456541569787,
+          "min": -10089.663577478146,
+          "max": 359.61778150754253,
+          "negative": 8,
+          "zero": 1,
+          "positive": 3
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 152131.92358258335,
+          "total_simulated_actual_travel_seconds": 72104.50713391666,
+          "on_time_completed_tasks": 63.666666666666664,
+          "late_completed_tasks": 56.333333333333336,
+          "total_travel_distance_m": 304165.9222865721,
+          "number_of_trips": 51.583333333333336,
+          "total_predicted_travel_seconds": 57914.1779543721
+        },
+        "planner_seconds_sum": 271.81554429885,
+        "total_seconds_sum": 589.4660112005658,
+        "solution_evaluations": 97988
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 78663.68016683334,
+          "total_simulated_actual_travel_seconds": 67732.13493116667,
+          "on_time_completed_tasks": 71.16666666666667,
+          "late_completed_tasks": 48.833333333333336,
+          "total_travel_distance_m": 283618.4429913834,
+          "number_of_trips": 52.166666666666664,
+          "total_predicted_travel_seconds": 54165.83972051708
+        },
+        "planner_seconds_sum": 445.56022950820625,
+        "total_seconds_sum": 740.8158059003763,
+        "solution_evaluations": 624611
+      }
+    },
+    "11002/7302": {
+      "cases": 12,
+      "win_tie_loss": [
+        9,
+        1,
+        2
+      ],
+      "paired_differences_alns_minus_greedy": {
+        "unserved_tasks": {
+          "mean": -0.25,
+          "median": 0.0,
+          "p10": -0.8999999999999999,
+          "p90": 0.0,
+          "min": -2.0,
+          "max": 0.0,
+          "negative": 2,
+          "zero": 10,
+          "positive": 0
+        },
+        "total_lateness_seconds": {
+          "mean": -66451.98022366666,
+          "median": -8119.823803,
+          "p10": -179339.60337460003,
+          "p90": 0.0,
+          "min": -225455.22921700001,
+          "max": 0.0,
+          "negative": 8,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_simulated_actual_travel_seconds": {
+          "mean": -4239.467022750001,
+          "median": -3679.3865444999974,
+          "p10": -8919.330821700003,
+          "p90": 23.342186699994645,
+          "min": -11850.554581000004,
+          "max": 394.2532199999914,
+          "negative": 9,
+          "zero": 1,
+          "positive": 2
+        },
+        "on_time_completed_tasks": {
+          "mean": 8.916666666666666,
+          "median": 6.5,
+          "p10": 0.0,
+          "p90": 17.9,
+          "min": 0.0,
+          "max": 36.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 8
+        },
+        "late_completed_tasks": {
+          "mean": -8.666666666666666,
+          "median": -6.0,
+          "p10": -16.9,
+          "p90": 0.0,
+          "min": -36.0,
+          "max": 0.0,
+          "negative": 8,
+          "zero": 4,
+          "positive": 0
+        },
+        "total_travel_distance_m": {
+          "mean": -19835.106351905513,
+          "median": -16740.81937820089,
+          "p10": -45240.92537140763,
+          "p90": 722.7526037728213,
+          "min": -58632.59092911624,
+          "max": 2425.834367070376,
+          "negative": 9,
+          "zero": 1,
+          "positive": 2
+        },
+        "number_of_trips": {
+          "mean": 1.25,
+          "median": 0.5,
+          "p10": 0.0,
+          "p90": 3.0,
+          "min": -1.0,
+          "max": 5.0,
+          "negative": 1,
+          "zero": 5,
+          "positive": 6
+        },
+        "total_predicted_travel_seconds": {
+          "mean": -3542.817391047887,
+          "median": -3061.5191790021163,
+          "p10": -8561.084038965824,
+          "p90": -6.936823606886876,
+          "min": -10202.210937447751,
+          "max": 314.8290691739312,
+          "negative": 10,
+          "zero": 1,
+          "positive": 1
+        }
+      },
+      "greedy": {
+        "mean_kpi": {
+          "unserved_tasks": 0.25,
+          "total_lateness_seconds": 171387.83083808332,
+          "total_simulated_actual_travel_seconds": 74268.40406758334,
+          "on_time_completed_tasks": 61.083333333333336,
+          "late_completed_tasks": 58.666666666666664,
+          "total_travel_distance_m": 302918.06449541374,
+          "number_of_trips": 51.166666666666664,
+          "total_predicted_travel_seconds": 57680.91509163185
+        },
+        "planner_seconds_sum": 283.70198601298034,
+        "total_seconds_sum": 603.2718986007385,
+        "solution_evaluations": 103932
+      },
+      "alns": {
+        "mean_kpi": {
+          "unserved_tasks": 0.0,
+          "total_lateness_seconds": 104935.85061441666,
+          "total_simulated_actual_travel_seconds": 70028.93704483334,
+          "on_time_completed_tasks": 70.0,
+          "late_completed_tasks": 50.0,
+          "total_travel_distance_m": 283082.95814350824,
+          "number_of_trips": 52.416666666666664,
+          "total_predicted_travel_seconds": 54138.09770058396
+        },
+        "planner_seconds_sum": 483.4745159051381,
+        "total_seconds_sum": 780.4934800006449,
+        "solution_evaluations": 679563
+      }
+    }
+  },
+  "matched_demand_seed_contrast": {
+    "blocks": 24,
+    "contrast": "demand_seed 11002 minus 11001, matched workload/deadline/traffic_seed",
+    "scope": "Descriptive matched contrasts, shared seeds imply dependence",
+    "greedy": {
+      "unserved_tasks": {
+        "mean": 0.08333333333333333,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0,
+        "min": 0.0,
+        "max": 2.0,
+        "negative": 0,
+        "zero": 23,
+        "positive": 1
+      },
+      "total_lateness_seconds": {
+        "mean": 30496.834340624995,
+        "median": 0.0,
+        "p10": -19200.540494099998,
+        "p90": 134065.47999680002,
+        "min": -62297.24210500001,
+        "max": 187001.94901599997,
+        "negative": 11,
+        "zero": 4,
+        "positive": 9
+      },
+      "total_simulated_actual_travel_seconds": {
+        "mean": 1812.8619704583343,
+        "median": 1499.9014895,
+        "p10": -1892.2826939000065,
+        "p90": 5472.002083399999,
+        "min": -3051.524888999993,
+        "max": 8331.219688999998,
+        "negative": 8,
+        "zero": 0,
+        "positive": 16
+      }
+    },
+    "alns": {
+      "unserved_tasks": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "negative": 0,
+        "zero": 24,
+        "positive": 0
+      },
+      "total_lateness_seconds": {
+        "mean": 12545.47211720833,
+        "median": 0.0,
+        "p10": -7552.254697099992,
+        "p90": 77948.05609109996,
+        "min": -68192.829198,
+        "max": 96566.51682699996,
+        "negative": 11,
+        "zero": 4,
+        "positive": 9
+      },
+      "total_simulated_actual_travel_seconds": {
+        "mean": 2413.8127169583317,
+        "median": 2133.5944710000003,
+        "p10": -513.1877384000056,
+        "p90": 6417.761072899997,
+        "min": -3369.207481999998,
+        "max": 6652.790486999991,
+        "negative": 4,
+        "zero": 0,
+        "positive": 20
+      }
+    },
+    "change_in_alns_minus_greedy_effect": {
+      "unserved_tasks": {
+        "mean": -0.08333333333333333,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0,
+        "min": -2.0,
+        "max": 0.0,
+        "negative": 1,
+        "zero": 23,
+        "positive": 0
+      },
+      "total_lateness_seconds": {
+        "mean": -17951.362223416665,
+        "median": 0.0,
+        "p10": -90562.94404210002,
+        "p90": 28864.148353699995,
+        "min": -207154.88674699995,
+        "max": 68185.47388900002,
+        "negative": 11,
+        "zero": 3,
+        "positive": 10
+      },
+      "total_simulated_actual_travel_seconds": {
+        "mean": 600.9507464999973,
+        "median": 624.0782415000067,
+        "p10": -2584.039318500002,
+        "p90": 4708.419238900007,
+        "min": -7178.984354,
+        "max": 7452.563629000011,
+        "negative": 9,
+        "zero": 1,
+        "positive": 14
+      }
+    }
+  },
+  "matched_traffic_seed_contrast": {
+    "blocks": 24,
+    "contrast": "traffic_seed 7302 minus 7301, matched workload/deadline/demand_seed",
+    "scope": "Descriptive matched contrasts, shared seeds imply dependence",
+    "greedy": {
+      "unserved_tasks": {
+        "mean": 0.16666666666666666,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.6999999999999993,
+        "min": 0.0,
+        "max": 2.0,
+        "negative": 0,
+        "zero": 21,
+        "positive": 3
+      },
+      "total_lateness_seconds": {
+        "mean": 24449.252144875,
+        "median": 8250.957742,
+        "p10": 0.0,
+        "p90": 63605.296277600006,
+        "min": -145.935277,
+        "max": 105963.46106,
+        "negative": 2,
+        "zero": 3,
+        "positive": 19
+      },
+      "total_simulated_actual_travel_seconds": {
+        "mean": 3291.0967938749995,
+        "median": 2957.2115420000046,
+        "p10": 1021.6007016999997,
+        "p90": 5298.827576900005,
+        "min": 482.8063600000023,
+        "max": 6901.518404999995,
+        "negative": 0,
+        "zero": 0,
+        "positive": 24
+      }
+    },
+    "alns": {
+      "unserved_tasks": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "negative": 0,
+        "zero": 24,
+        "positive": 0
+      },
+      "total_lateness_seconds": {
+        "mean": 23306.649483125002,
+        "median": 840.7008675,
+        "p10": -308.1650778999998,
+        "p90": 87123.28545239998,
+        "min": -30849.698432000005,
+        "max": 138429.397442,
+        "negative": 4,
+        "zero": 4,
+        "positive": 16
+      },
+      "total_simulated_actual_travel_seconds": {
+        "mean": 3383.7641577083327,
+        "median": 3875.6775675000026,
+        "p10": -406.648035399997,
+        "p90": 6168.319580800001,
+        "min": -939.3214040000021,
+        "max": 9772.37903299999,
+        "negative": 4,
+        "zero": 0,
+        "positive": 20
+      }
+    },
+    "change_in_alns_minus_greedy_effect": {
+      "unserved_tasks": {
+        "mean": -0.16666666666666666,
+        "median": 0.0,
+        "p10": -0.6999999999999997,
+        "p90": 0.0,
+        "min": -2.0,
+        "max": 0.0,
+        "negative": 3,
+        "zero": 21,
+        "positive": 0
+      },
+      "total_lateness_seconds": {
+        "mean": -1142.602661750003,
+        "median": -135.82986600000004,
+        "p10": -54288.6928485,
+        "p90": 52304.14977660001,
+        "min": -69917.48650400001,
+        "max": 76212.00720699999,
+        "negative": 12,
+        "zero": 4,
+        "positive": 8
+      },
+      "total_simulated_actual_travel_seconds": {
+        "mean": 92.6673638333338,
+        "median": -537.3309205000005,
+        "p10": -2846.1643813999945,
+        "p90": 3851.889272800002,
+        "min": -3739.8445409999986,
+        "max": 8647.432746999999,
+        "negative": 14,
+        "zero": 1,
+        "positive": 9
+      }
+    }
+  },
+  "latency_pooled_decisions": {
+    "greedy": {
+      "p50": 0.23999590007588267,
+      "p95": 0.954544239956884,
+      "max": 1.8248681002296507
+    },
+    "alns": {
+      "p50": 0.2422321499325335,
+      "p95": 2.337246500048785,
+      "max": 4.235520000103861
+    }
+  },
+  "latency_by_execution_origin": {
+    "historical": {
+      "greedy": {
+        "p50": 0.18647760013118386,
+        "p95": 0.691845329850912,
+        "max": 1.4935280997306108
+      },
+      "alns": {
+        "p50": 0.19486220041289926,
+        "p95": 2.0361800200305877,
+        "max": 3.7169452998787165
+      }
+    },
+    "new": {
+      "greedy": {
+        "p50": 0.25465684989467263,
+        "p95": 1.0414078747853637,
+        "max": 1.8248681002296507
+      },
+      "alns": {
+        "p50": 0.2617700002156198,
+        "p95": 2.437597040086983,
+        "max": 4.235520000103861
+      }
+    }
+  },
+  "runtime_notes": "New 36 pairs used two worker processes, reused 12 serial historical runs; runtime totals are measured CPU/host-dependent costs, not a controlled speedup ratio. Controls ran sequentially, fixed GA then AG once per order; no randomized-order or repeated timing confidence interval.",
+  "losses": [
+    {
+      "case_id": "n60_d30_g11001_t7302",
+      "U_L_T": {
+        "greedy": [
+          0,
+          0.0,
+          50481.613201
+        ],
+        "alns": [
+          0,
+          286.734991,
+          49740.780109
+        ]
+      },
+      "delta": {
+        "total_tasks": 0,
+        "released_tasks": 0,
+        "completed_tasks": 0,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": -2,
+        "late_completed_tasks": 2,
+        "total_lateness_seconds": 286.734991,
+        "total_predicted_travel_seconds": -226.05452504066488,
+        "total_simulated_actual_travel_seconds": -740.8330920000008,
+        "total_travel_distance_m": -1541.954897258227,
+        "committed_predicted_leg_seconds": -226.05452504066488,
+        "number_of_trips": -2,
+        "completed_trips": -2,
+        "unfinished_trips": 0,
+        "waiting_seconds": -1422.9637189999994,
+        "picked_quantity": 0,
+        "delivered_quantity": 0,
+        "onboard_quantity": 0
+      },
+      "unserved_only_alns": [],
+      "predicted_and_actual_costs": {
+        "greedy": {
+          "total_predicted_travel_seconds": 37793.1418089192,
+          "total_simulated_actual_travel_seconds": 50481.613201,
+          "total_travel_distance_m": 193697.66181103833,
+          "number_of_trips": 46
+        },
+        "alns": {
+          "total_predicted_travel_seconds": 37567.087283878536,
+          "total_simulated_actual_travel_seconds": 49740.780109,
+          "total_travel_distance_m": 192155.7069137801,
+          "number_of_trips": 44
+        }
+      },
+      "first_three_estimated_search_improvements": [
+        {
+          "now": "2019-03-04T09:51:50.142786-05:00",
+          "initial": [
+            0,
+            242.863161,
+            12710.826835665897
+          ],
+          "best": [
+            0,
+            242.863161,
+            12647.770281166138
+          ]
+        },
+        {
+          "now": "2019-03-04T11:40:29.759031-05:00",
+          "initial": [
+            0,
+            0.0,
+            25763.136842911743
+          ],
+          "best": [
+            0,
+            0.0,
+            25710.873543236445
+          ]
+        }
+      ],
+      "top_worsened_tasks": [
+        {
+          "task_id": "task_048",
+          "greedy": {
+            "status": "COMPLETED",
+            "quantity": 4,
+            "release": "2019-03-04T11:38:42-05:00",
+            "ready": "2019-03-04T11:43:27-05:00",
+            "deadline": "2019-03-04T12:13:27-05:00",
+            "actual_pickup": "2019-03-04T12:05:59.371493-05:00",
+            "predicted_pickup": "2019-03-04T16:56:13.690132+00:00",
+            "assignment_time": "2019-03-04T11:40:29.759031-05:00",
+            "trip_tasks": [
+              "task_059",
+              "task_048"
+            ],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": 585.681361
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 4,
+            "release": "2019-03-04T11:38:42-05:00",
+            "ready": "2019-03-04T11:43:27-05:00",
+            "deadline": "2019-03-04T12:13:27-05:00",
+            "actual_pickup": "2019-03-04T12:16:53.563393-05:00",
+            "predicted_pickup": "2019-03-04T17:10:31.929660+00:00",
+            "assignment_time": "2019-03-04T11:40:29.759031-05:00",
+            "trip_tasks": [
+              "task_047",
+              "task_048"
+            ],
+            "lateness_seconds": 206.563393,
+            "prediction_error_seconds": 381.633733
+          }
+        },
+        {
+          "task_id": "task_059",
+          "greedy": {
+            "status": "COMPLETED",
+            "quantity": 3,
+            "release": "2019-03-04T11:33:21-05:00",
+            "ready": "2019-03-04T11:45:40-05:00",
+            "deadline": "2019-03-04T12:15:40-05:00",
+            "actual_pickup": "2019-03-04T11:47:25-05:00",
+            "predicted_pickup": "2019-03-04T16:47:25+00:00",
+            "assignment_time": "2019-03-04T11:40:29.759031-05:00",
+            "trip_tasks": [
+              "task_059",
+              "task_048"
+            ],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": 0.0
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 3,
+            "release": "2019-03-04T11:33:21-05:00",
+            "ready": "2019-03-04T11:45:40-05:00",
+            "deadline": "2019-03-04T12:15:40-05:00",
+            "actual_pickup": "2019-03-04T12:17:00.171598-05:00",
+            "predicted_pickup": "2019-03-04T17:13:38.778664+00:00",
+            "assignment_time": "2019-03-04T11:55:10.458242-05:00",
+            "trip_tasks": [
+              "task_004",
+              "task_018",
+              "task_059"
+            ],
+            "lateness_seconds": 80.171598,
+            "prediction_error_seconds": 201.392934
+          }
+        }
+      ],
+      "first_divergence": {
+        "greedy": {
+          "now": "2019-03-04T09:51:50.142786-05:00",
+          "shipper_id": "shipper_1",
+          "task_ids": [
+            "task_043",
+            "task_015",
+            "task_003"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_17",
+              "task_ids": [
+                "task_043"
+              ]
+            },
+            {
+              "location_id": "shop_12",
+              "task_ids": [
+                "task_015"
+              ]
+            },
+            {
+              "location_id": "shop_04",
+              "task_ids": [
+                "task_003"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            242.863161,
+            12710.826835665897
+          ],
+          "predicted_pickup_completions": {
+            "task_043": "2019-03-04T14:56:52.244850+00:00",
+            "task_015": "2019-03-04T15:04:52.669945+00:00",
+            "task_003": "2019-03-04T15:15:28.310736+00:00"
+          }
+        },
+        "alns": {
+          "now": "2019-03-04T09:51:50.142786-05:00",
+          "shipper_id": "shipper_1",
+          "task_ids": [
+            "task_003",
+            "task_015",
+            "task_043"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_04",
+              "task_ids": [
+                "task_003"
+              ]
+            },
+            {
+              "location_id": "shop_12",
+              "task_ids": [
+                "task_015"
+              ]
+            },
+            {
+              "location_id": "shop_17",
+              "task_ids": [
+                "task_043"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            242.863161,
+            12647.770281166138
+          ],
+          "predicted_pickup_completions": {
+            "task_003": "2019-03-04T14:59:50.038918+00:00",
+            "task_015": "2019-03-04T15:09:33.255782+00:00",
+            "task_043": "2019-03-04T15:18:05.373674+00:00"
+          }
+        }
+      },
+      "scope": "Observed planning/forecast/execution differences, not isolated causal attribution to one operator"
+    },
+    {
+      "case_id": "n60_d30_g11002_t7302",
+      "U_L_T": {
+        "greedy": [
+          0,
+          0.0,
+          50190.550362
+        ],
+        "alns": [
+          0,
+          0.0,
+          50584.80358199999
+        ]
+      },
+      "delta": {
+        "total_tasks": 0,
+        "released_tasks": 0,
+        "completed_tasks": 0,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 0,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 314.8290691739312,
+        "total_simulated_actual_travel_seconds": 394.2532199999914,
+        "total_travel_distance_m": 2425.834367070376,
+        "committed_predicted_leg_seconds": 314.8290691739239,
+        "number_of_trips": 2,
+        "completed_trips": 2,
+        "unfinished_trips": 0,
+        "waiting_seconds": -99.24598599999808,
+        "picked_quantity": 0,
+        "delivered_quantity": 0,
+        "onboard_quantity": 0
+      },
+      "unserved_only_alns": [],
+      "predicted_and_actual_costs": {
+        "greedy": {
+          "total_predicted_travel_seconds": 39095.0364853977,
+          "total_simulated_actual_travel_seconds": 50190.550362,
+          "total_travel_distance_m": 199466.95401533128,
+          "number_of_trips": 46
+        },
+        "alns": {
+          "total_predicted_travel_seconds": 39409.86555457163,
+          "total_simulated_actual_travel_seconds": 50584.80358199999,
+          "total_travel_distance_m": 201892.78838240166,
+          "number_of_trips": 48
+        }
+      },
+      "first_three_estimated_search_improvements": [
+        {
+          "now": "2019-03-04T09:30:10.793821-05:00",
+          "initial": [
+            0,
+            0.0,
+            11007.975252561266
+          ],
+          "best": [
+            0,
+            0.0,
+            10971.304905022333
+          ]
+        },
+        {
+          "now": "2019-03-04T11:30:55.233233-05:00",
+          "initial": [
+            0,
+            0.0,
+            25034.996506125844
+          ],
+          "best": [
+            0,
+            0.0,
+            24940.422173246752
+          ]
+        },
+        {
+          "now": "2019-03-04T13:44:08.696365-05:00",
+          "initial": [
+            0,
+            0.0,
+            39672.55018555875
+          ],
+          "best": [
+            0,
+            0.0,
+            39395.60670941095
+          ]
+        }
+      ],
+      "top_worsened_tasks": [],
+      "first_divergence": {
+        "greedy": {
+          "now": "2019-03-04T09:30:10.793821-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_026",
+            "task_018"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_18",
+              "task_ids": [
+                "task_026"
+              ]
+            },
+            {
+              "location_id": "shop_15",
+              "task_ids": [
+                "task_018"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            11007.975252561266
+          ],
+          "predicted_pickup_completions": {
+            "task_026": "2019-03-04T14:36:05.712152+00:00",
+            "task_018": "2019-03-04T14:42:56.003282+00:00"
+          }
+        },
+        "alns": {
+          "now": "2019-03-04T09:30:10.793821-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_026"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_18",
+              "task_ids": [
+                "task_026"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            10971.304905022333
+          ],
+          "predicted_pickup_completions": {
+            "task_026": "2019-03-04T14:36:05.712152+00:00"
+          }
+        }
+      },
+      "scope": "Observed planning/forecast/execution differences, not isolated causal attribution to one operator"
+    },
+    {
+      "case_id": "n60_d60_g11001_t7302",
+      "U_L_T": {
+        "greedy": [
+          0,
+          0.0,
+          50127.98877899999
+        ],
+        "alns": [
+          0,
+          0.0,
+          50169.724831
+        ]
+      },
+      "delta": {
+        "total_tasks": 0,
+        "released_tasks": 0,
+        "completed_tasks": 0,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 0,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": -38.66448665453936,
+        "total_simulated_actual_travel_seconds": 41.736052000007476,
+        "total_travel_distance_m": 80.70855468069203,
+        "committed_predicted_leg_seconds": -38.66448665453936,
+        "number_of_trips": 0,
+        "completed_trips": 0,
+        "unfinished_trips": 0,
+        "waiting_seconds": 0.0,
+        "picked_quantity": 0,
+        "delivered_quantity": 0,
+        "onboard_quantity": 0
+      },
+      "unserved_only_alns": [],
+      "predicted_and_actual_costs": {
+        "greedy": {
+          "total_predicted_travel_seconds": 37602.6747724384,
+          "total_simulated_actual_travel_seconds": 50127.98877899999,
+          "total_travel_distance_m": 192504.25513253405,
+          "number_of_trips": 46
+        },
+        "alns": {
+          "total_predicted_travel_seconds": 37564.01028578386,
+          "total_simulated_actual_travel_seconds": 50169.724831,
+          "total_travel_distance_m": 192584.96368721474,
+          "number_of_trips": 46
+        }
+      },
+      "first_three_estimated_search_improvements": [
+        {
+          "now": "2019-03-04T11:55:10.458242-05:00",
+          "initial": [
+            0,
+            0.0,
+            26326.01009913522
+          ],
+          "best": [
+            0,
+            0.0,
+            26281.67992361043
+          ]
+        }
+      ],
+      "top_worsened_tasks": [],
+      "first_divergence": {
+        "greedy": {
+          "now": "2019-03-04T11:55:10.458242-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_004",
+            "task_047",
+            "task_022"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_10",
+              "task_ids": [
+                "task_004"
+              ]
+            },
+            {
+              "location_id": "shop_13",
+              "task_ids": [
+                "task_047"
+              ]
+            },
+            {
+              "location_id": "shop_09",
+              "task_ids": [
+                "task_022"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            26326.01009913522
+          ],
+          "predicted_pickup_completions": {
+            "task_004": "2019-03-04T17:01:22+00:00",
+            "task_047": "2019-03-04T17:07:54.284406+00:00",
+            "task_022": "2019-03-04T17:15:46.299171+00:00"
+          }
+        },
+        "alns": {
+          "now": "2019-03-04T11:55:10.458242-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_018"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_07",
+              "task_ids": [
+                "task_018"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            26281.67992361043
+          ],
+          "predicted_pickup_completions": {
+            "task_018": "2019-03-04T17:03:08.719304+00:00"
+          }
+        }
+      },
+      "scope": "Observed planning/forecast/execution differences, not isolated causal attribution to one operator"
+    },
+    {
+      "case_id": "n60_d60_g11002_t7301",
+      "U_L_T": {
+        "greedy": [
+          0,
+          0.0,
+          49213.240625
+        ],
+        "alns": [
+          0,
+          0.0,
+          49702.563359
+        ]
+      },
+      "delta": {
+        "total_tasks": 0,
+        "released_tasks": 0,
+        "completed_tasks": 0,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 0,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 209.73960212880047,
+        "total_simulated_actual_travel_seconds": 489.3227340000012,
+        "total_travel_distance_m": 1580.9535708064504,
+        "committed_predicted_leg_seconds": 209.73960212880047,
+        "number_of_trips": 0,
+        "completed_trips": 0,
+        "unfinished_trips": 0,
+        "waiting_seconds": 201.52806899999996,
+        "picked_quantity": 0,
+        "delivered_quantity": 0,
+        "onboard_quantity": 0
+      },
+      "unserved_only_alns": [],
+      "predicted_and_actual_costs": {
+        "greedy": {
+          "total_predicted_travel_seconds": 39483.38714464087,
+          "total_simulated_actual_travel_seconds": 49213.240625,
+          "total_travel_distance_m": 201302.18889019266,
+          "number_of_trips": 47
+        },
+        "alns": {
+          "total_predicted_travel_seconds": 39693.12674676967,
+          "total_simulated_actual_travel_seconds": 49702.563359,
+          "total_travel_distance_m": 202883.1424609991,
+          "number_of_trips": 47
+        }
+      },
+      "first_three_estimated_search_improvements": [
+        {
+          "now": "2019-03-04T09:34:29.662550-05:00",
+          "initial": [
+            0,
+            0.0,
+            11032.8541018279
+          ],
+          "best": [
+            0,
+            0.0,
+            10996.432358326896
+          ]
+        }
+      ],
+      "top_worsened_tasks": [],
+      "first_divergence": {
+        "greedy": {
+          "now": "2019-03-04T09:34:29.662550-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_018",
+            "task_026"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_15",
+              "task_ids": [
+                "task_018"
+              ]
+            },
+            {
+              "location_id": "shop_18",
+              "task_ids": [
+                "task_026"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            11032.8541018279
+          ],
+          "predicted_pickup_completions": {
+            "task_018": "2019-03-04T14:44:29.382961+00:00",
+            "task_026": "2019-03-04T14:51:21.013589+00:00"
+          }
+        },
+        "alns": {
+          "now": "2019-03-04T09:34:29.662550-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_005",
+            "task_018"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_17",
+              "task_ids": [
+                "task_005"
+              ]
+            },
+            {
+              "location_id": "shop_15",
+              "task_ids": [
+                "task_018"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            10996.432358326896
+          ],
+          "predicted_pickup_completions": {
+            "task_005": "2019-03-04T14:43:59+00:00",
+            "task_018": "2019-03-04T14:52:14.313938+00:00"
+          }
+        }
+      },
+      "scope": "Observed planning/forecast/execution differences, not isolated causal attribution to one operator"
+    },
+    {
+      "case_id": "n60_d60_g11002_t7302",
+      "U_L_T": {
+        "greedy": [
+          0,
+          0.0,
+          49889.387376
+        ],
+        "alns": [
+          0,
+          0.0,
+          49915.32313899999
+        ]
+      },
+      "delta": {
+        "total_tasks": 0,
+        "released_tasks": 0,
+        "completed_tasks": 0,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 0,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": -69.36823606886901,
+        "total_simulated_actual_travel_seconds": 25.93576299999404,
+        "total_travel_distance_m": 803.0584486364678,
+        "committed_predicted_leg_seconds": -69.36823606886901,
+        "number_of_trips": 0,
+        "completed_trips": 0,
+        "unfinished_trips": 0,
+        "waiting_seconds": 463.5863930000032,
+        "picked_quantity": 0,
+        "delivered_quantity": 0,
+        "onboard_quantity": 0
+      },
+      "unserved_only_alns": [],
+      "predicted_and_actual_costs": {
+        "greedy": {
+          "total_predicted_travel_seconds": 38915.542956721256,
+          "total_simulated_actual_travel_seconds": 49889.387376,
+          "total_travel_distance_m": 198609.60574639656,
+          "number_of_trips": 46
+        },
+        "alns": {
+          "total_predicted_travel_seconds": 38846.17472065239,
+          "total_simulated_actual_travel_seconds": 49915.32313899999,
+          "total_travel_distance_m": 199412.66419503302,
+          "number_of_trips": 46
+        }
+      },
+      "first_three_estimated_search_improvements": [
+        {
+          "now": "2019-03-04T09:30:10.793821-05:00",
+          "initial": [
+            0,
+            0.0,
+            11007.975252561266
+          ],
+          "best": [
+            0,
+            0.0,
+            10971.304905022333
+          ]
+        },
+        {
+          "now": "2019-03-04T13:44:08.696365-05:00",
+          "initial": [
+            0,
+            0.0,
+            39108.80800352596
+          ],
+          "best": [
+            0,
+            0.0,
+            38831.864527378166
+          ]
+        }
+      ],
+      "top_worsened_tasks": [],
+      "first_divergence": {
+        "greedy": {
+          "now": "2019-03-04T09:30:10.793821-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_026",
+            "task_018"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_18",
+              "task_ids": [
+                "task_026"
+              ]
+            },
+            {
+              "location_id": "shop_15",
+              "task_ids": [
+                "task_018"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            11007.975252561266
+          ],
+          "predicted_pickup_completions": {
+            "task_026": "2019-03-04T14:36:05.712152+00:00",
+            "task_018": "2019-03-04T14:42:56.003282+00:00"
+          }
+        },
+        "alns": {
+          "now": "2019-03-04T09:30:10.793821-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_005",
+            "task_018"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_17",
+              "task_ids": [
+                "task_005"
+              ]
+            },
+            {
+              "location_id": "shop_15",
+              "task_ids": [
+                "task_018"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            10971.304905022333
+          ],
+          "predicted_pickup_completions": {
+            "task_005": "2019-03-04T14:43:59+00:00",
+            "task_018": "2019-03-04T14:52:16.894007+00:00"
+          }
+        }
+      },
+      "scope": "Observed planning/forecast/execution differences, not isolated causal attribution to one operator"
+    },
+    {
+      "case_id": "n100_d30_g11002_t7301",
+      "U_L_T": {
+        "greedy": [
+          0,
+          1383.842245,
+          66989.532471
+        ],
+        "alns": [
+          0,
+          1549.923333,
+          66768.35159399999
+        ]
+      },
+      "delta": {
+        "total_tasks": 0,
+        "released_tasks": 0,
+        "completed_tasks": 0,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 2,
+        "late_completed_tasks": -2,
+        "total_lateness_seconds": 166.0810879999999,
+        "total_predicted_travel_seconds": 219.63521549344296,
+        "total_simulated_actual_travel_seconds": -221.18087700000615,
+        "total_travel_distance_m": 3364.3776624159655,
+        "committed_predicted_leg_seconds": 219.63521549346478,
+        "number_of_trips": 1,
+        "completed_trips": 1,
+        "unfinished_trips": 0,
+        "waiting_seconds": 128.55026000000544,
+        "picked_quantity": 0,
+        "delivered_quantity": 0,
+        "onboard_quantity": 0
+      },
+      "unserved_only_alns": [],
+      "predicted_and_actual_costs": {
+        "greedy": {
+          "total_predicted_travel_seconds": 53209.47205993048,
+          "total_simulated_actual_travel_seconds": 66989.532471,
+          "total_travel_distance_m": 279565.3565756869,
+          "number_of_trips": 47
+        },
+        "alns": {
+          "total_predicted_travel_seconds": 53429.10727542392,
+          "total_simulated_actual_travel_seconds": 66768.35159399999,
+          "total_travel_distance_m": 282929.73423810286,
+          "number_of_trips": 48
+        }
+      },
+      "first_three_estimated_search_improvements": [
+        {
+          "now": "2019-03-04T08:22:29.996870-05:00",
+          "initial": [
+            0,
+            0.0,
+            7371.3382447782105
+          ],
+          "best": [
+            0,
+            0.0,
+            7165.611310619543
+          ]
+        },
+        {
+          "now": "2019-03-04T09:19:55.026515-05:00",
+          "initial": [
+            0,
+            784.033396,
+            15500.595039248561
+          ],
+          "best": [
+            0,
+            784.033396,
+            15464.737366658002
+          ]
+        },
+        {
+          "now": "2019-03-04T09:34:12.045427-05:00",
+          "initial": [
+            0,
+            399.77330500000005,
+            17928.761653655776
+          ],
+          "best": [
+            0,
+            399.77330500000005,
+            17878.129226520825
+          ]
+        }
+      ],
+      "top_worsened_tasks": [
+        {
+          "task_id": "task_027",
+          "greedy": {
+            "status": "COMPLETED",
+            "quantity": 1,
+            "release": "2019-03-04T12:42:57-05:00",
+            "ready": "2019-03-04T12:53:54-05:00",
+            "deadline": "2019-03-04T13:23:54-05:00",
+            "actual_pickup": "2019-03-04T12:58:24.206491-05:00",
+            "predicted_pickup": "2019-03-04T17:55:09+00:00",
+            "assignment_time": "2019-03-04T12:42:57-05:00",
+            "trip_tasks": [
+              "task_027"
+            ],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": 195.206491
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 1,
+            "release": "2019-03-04T12:42:57-05:00",
+            "ready": "2019-03-04T12:53:54-05:00",
+            "deadline": "2019-03-04T13:23:54-05:00",
+            "actual_pickup": "2019-03-04T13:34:06.913864-05:00",
+            "predicted_pickup": "2019-03-04T18:22:42.335846+00:00",
+            "assignment_time": "2019-03-04T12:50:45.089030-05:00",
+            "trip_tasks": [
+              "task_037",
+              "task_034",
+              "task_051",
+              "task_027"
+            ],
+            "lateness_seconds": 612.913864,
+            "prediction_error_seconds": 684.578018
+          }
+        },
+        {
+          "task_id": "task_081",
+          "greedy": {
+            "status": "COMPLETED",
+            "quantity": 2,
+            "release": "2019-03-04T08:20:53-05:00",
+            "ready": "2019-03-04T08:37:20-05:00",
+            "deadline": "2019-03-04T09:07:20-05:00",
+            "actual_pickup": "2019-03-04T08:38:50-05:00",
+            "predicted_pickup": "2019-03-04T13:38:50+00:00",
+            "assignment_time": "2019-03-04T08:22:29.996870-05:00",
+            "trip_tasks": [
+              "task_081",
+              "task_031"
+            ],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": 0.0
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 2,
+            "release": "2019-03-04T08:20:53-05:00",
+            "ready": "2019-03-04T08:37:20-05:00",
+            "deadline": "2019-03-04T09:07:20-05:00",
+            "actual_pickup": "2019-03-04T09:12:27.150457-05:00",
+            "predicted_pickup": "2019-03-04T14:05:12.041917+00:00",
+            "assignment_time": "2019-03-04T08:22:29.996870-05:00",
+            "trip_tasks": [
+              "task_069",
+              "task_031",
+              "task_087",
+              "task_081"
+            ],
+            "lateness_seconds": 307.150457,
+            "prediction_error_seconds": 435.10854
+          }
+        },
+        {
+          "task_id": "task_044",
+          "greedy": {
+            "status": "COMPLETED",
+            "quantity": 1,
+            "release": "2019-03-04T12:09:28-05:00",
+            "ready": "2019-03-04T12:20:29-05:00",
+            "deadline": "2019-03-04T12:50:29-05:00",
+            "actual_pickup": "2019-03-04T12:23:32.215700-05:00",
+            "predicted_pickup": "2019-03-04T17:25:57.324391+00:00",
+            "assignment_time": "2019-03-04T12:17:11.490002-05:00",
+            "trip_tasks": [
+              "task_044",
+              "task_073",
+              "task_011",
+              "task_036"
+            ],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": -145.108691
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 1,
+            "release": "2019-03-04T12:09:28-05:00",
+            "ready": "2019-03-04T12:20:29-05:00",
+            "deadline": "2019-03-04T12:50:29-05:00",
+            "actual_pickup": "2019-03-04T12:53:55.420910-05:00",
+            "predicted_pickup": "2019-03-04T17:41:18.462038+00:00",
+            "assignment_time": "2019-03-04T12:11:16.463041-05:00",
+            "trip_tasks": [
+              "task_088",
+              "task_011",
+              "task_073",
+              "task_044"
+            ],
+            "lateness_seconds": 206.42091,
+            "prediction_error_seconds": 756.958872
+          }
+        }
+      ],
+      "first_divergence": {
+        "greedy": {
+          "now": "2019-03-04T08:22:29.996870-05:00",
+          "shipper_id": "shipper_3",
+          "task_ids": [
+            "task_081",
+            "task_031"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_04",
+              "task_ids": [
+                "task_081"
+              ]
+            },
+            {
+              "location_id": "shop_01",
+              "task_ids": [
+                "task_031"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            7371.3382447782105
+          ],
+          "predicted_pickup_completions": {
+            "task_081": "2019-03-04T13:38:50+00:00",
+            "task_031": "2019-03-04T13:56:16.393633+00:00"
+          }
+        },
+        "alns": {
+          "now": "2019-03-04T08:22:29.996870-05:00",
+          "shipper_id": "shipper_3",
+          "task_ids": [
+            "task_069",
+            "task_031",
+            "task_087",
+            "task_081"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_20",
+              "task_ids": [
+                "task_069"
+              ]
+            },
+            {
+              "location_id": "shop_01",
+              "task_ids": [
+                "task_031"
+              ]
+            },
+            {
+              "location_id": "shop_03",
+              "task_ids": [
+                "task_087"
+              ]
+            },
+            {
+              "location_id": "shop_04",
+              "task_ids": [
+                "task_081"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            7165.611310619543
+          ],
+          "predicted_pickup_completions": {
+            "task_069": "2019-03-04T13:27:21.388167+00:00",
+            "task_031": "2019-03-04T13:40:08.305406+00:00",
+            "task_087": "2019-03-04T13:52:33.335210+00:00",
+            "task_081": "2019-03-04T14:05:12.041917+00:00"
+          }
+        }
+      },
+      "scope": "Observed planning/forecast/execution differences, not isolated causal attribution to one operator"
+    },
+    {
+      "case_id": "n100_d60_g11001_t7301",
+      "U_L_T": {
+        "greedy": [
+          0,
+          0.0,
+          58624.763025
+        ],
+        "alns": [
+          0,
+          708.351007,
+          59245.600009
+        ]
+      },
+      "delta": {
+        "total_tasks": 0,
+        "released_tasks": 0,
+        "completed_tasks": 0,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": -1,
+        "late_completed_tasks": 1,
+        "total_lateness_seconds": 708.351007,
+        "total_predicted_travel_seconds": -1589.3220793453802,
+        "total_simulated_actual_travel_seconds": 620.8369840000014,
+        "total_travel_distance_m": -5151.748264765047,
+        "committed_predicted_leg_seconds": -1589.3220793453656,
+        "number_of_trips": 0,
+        "completed_trips": 0,
+        "unfinished_trips": 0,
+        "waiting_seconds": -699.7857500000046,
+        "picked_quantity": 0,
+        "delivered_quantity": 0,
+        "onboard_quantity": 0
+      },
+      "unserved_only_alns": [],
+      "predicted_and_actual_costs": {
+        "greedy": {
+          "total_predicted_travel_seconds": 50496.65472286965,
+          "total_simulated_actual_travel_seconds": 58624.763025,
+          "total_travel_distance_m": 264730.50951739034,
+          "number_of_trips": 52
+        },
+        "alns": {
+          "total_predicted_travel_seconds": 48907.33264352427,
+          "total_simulated_actual_travel_seconds": 59245.600009,
+          "total_travel_distance_m": 259578.7612526253,
+          "number_of_trips": 52
+        }
+      },
+      "first_three_estimated_search_improvements": [
+        {
+          "now": "2019-03-04T09:14:27.172347-05:00",
+          "initial": [
+            0,
+            0.0,
+            11023.883832671469
+          ],
+          "best": [
+            0,
+            0.0,
+            10713.27088332855
+          ]
+        },
+        {
+          "now": "2019-03-04T09:15:12.684448-05:00",
+          "initial": [
+            0,
+            0.0,
+            10713.968149063068
+          ],
+          "best": [
+            0,
+            0.0,
+            10713.270883328552
+          ]
+        },
+        {
+          "now": "2019-03-04T10:20:32.256069-05:00",
+          "initial": [
+            0,
+            0.0,
+            20676.868601779996
+          ],
+          "best": [
+            0,
+            0.0,
+            20352.18876834936
+          ]
+        }
+      ],
+      "top_worsened_tasks": [
+        {
+          "task_id": "task_096",
+          "greedy": {
+            "status": "COMPLETED",
+            "quantity": 4,
+            "release": "2019-03-04T11:30:41-05:00",
+            "ready": "2019-03-04T11:45:29-05:00",
+            "deadline": "2019-03-04T12:45:29-05:00",
+            "actual_pickup": "2019-03-04T11:59:22.097902-05:00",
+            "predicted_pickup": "2019-03-04T16:58:57.293755+00:00",
+            "assignment_time": "2019-03-04T11:53:26.492509-05:00",
+            "trip_tasks": [
+              "task_096",
+              "task_048"
+            ],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": 24.804147
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 4,
+            "release": "2019-03-04T11:30:41-05:00",
+            "ready": "2019-03-04T11:45:29-05:00",
+            "deadline": "2019-03-04T12:45:29-05:00",
+            "actual_pickup": "2019-03-04T12:57:17.351007-05:00",
+            "predicted_pickup": "2019-03-04T17:42:57.991787+00:00",
+            "assignment_time": "2019-03-04T12:23:02.697451-05:00",
+            "trip_tasks": [
+              "task_024",
+              "task_045",
+              "task_096"
+            ],
+            "lateness_seconds": 708.351007,
+            "prediction_error_seconds": 859.35922
+          }
+        }
+      ],
+      "first_divergence": {
+        "greedy": {
+          "now": "2019-03-04T09:14:27.172347-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_027",
+            "task_065",
+            "task_069"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_17",
+              "task_ids": [
+                "task_027"
+              ]
+            },
+            {
+              "location_id": "shop_04",
+              "task_ids": [
+                "task_065"
+              ]
+            },
+            {
+              "location_id": "shop_12",
+              "task_ids": [
+                "task_069"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            11023.883832671469
+          ],
+          "predicted_pickup_completions": {
+            "task_027": "2019-03-04T14:19:31.040514+00:00",
+            "task_065": "2019-03-04T14:30:08.787727+00:00",
+            "task_069": "2019-03-04T14:40:51.862591+00:00"
+          }
+        },
+        "alns": {
+          "now": "2019-03-04T09:14:27.172347-05:00",
+          "shipper_id": "shipper_2",
+          "task_ids": [
+            "task_065",
+            "task_069"
+          ],
+          "stops": [
+            {
+              "location_id": "shop_04",
+              "task_ids": [
+                "task_065"
+              ]
+            },
+            {
+              "location_id": "shop_12",
+              "task_ids": [
+                "task_069"
+              ]
+            }
+          ],
+          "selected_solution_score_U_L_T": [
+            0,
+            0.0,
+            10713.27088332855
+          ],
+          "predicted_pickup_completions": {
+            "task_065": "2019-03-04T14:23:04.074291+00:00",
+            "task_069": "2019-03-04T14:33:47.149155+00:00"
+          }
+        }
+      },
+      "scope": "Observed planning/forecast/execution differences, not isolated causal attribution to one operator"
+    }
+  ],
+  "primary_U_different_cases": [
+    {
+      "case_id": "n180_d30_g11001_t7302",
+      "greedy_U_L_T": [
+        1,
+        522787.026978,
+        99534.036607
+      ],
+      "alns_U_L_T": [
+        0,
+        303910.320511,
+        88093.307812
+      ],
+      "changed_completion_ids": [
+        "task_114"
+      ],
+      "examples": [
+        {
+          "task_id": "task_114",
+          "greedy": {
+            "status": "PENDING",
+            "quantity": 5,
+            "release": "2019-03-04T13:51:55-05:00",
+            "ready": "2019-03-04T14:11:29-05:00",
+            "deadline": "2019-03-04T14:41:29-05:00",
+            "actual_pickup": null,
+            "predicted_pickup": null,
+            "assignment_time": null,
+            "trip_tasks": [],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": null
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 5,
+            "release": "2019-03-04T13:51:55-05:00",
+            "ready": "2019-03-04T14:11:29-05:00",
+            "deadline": "2019-03-04T14:41:29-05:00",
+            "actual_pickup": "2019-03-04T16:01:59.275077-05:00",
+            "predicted_pickup": "2019-03-04T21:04:53.746010+00:00",
+            "assignment_time": "2019-03-04T15:55:07.936808-05:00",
+            "trip_tasks": [
+              "task_114"
+            ],
+            "lateness_seconds": 4830.275077,
+            "prediction_error_seconds": -174.470933
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "n180_d30_g11002_t7302",
+      "greedy_U_L_T": [
+        1,
+        594182.192011,
+        97759.45079100001
+      ],
+      "alns_U_L_T": [
+        0,
+        368726.962794,
+        88586.2075
+      ],
+      "changed_completion_ids": [
+        "task_046"
+      ],
+      "examples": [
+        {
+          "task_id": "task_046",
+          "greedy": {
+            "status": "PENDING",
+            "quantity": 5,
+            "release": "2019-03-04T13:42:40-05:00",
+            "ready": "2019-03-04T13:57:57-05:00",
+            "deadline": "2019-03-04T14:27:57-05:00",
+            "actual_pickup": null,
+            "predicted_pickup": null,
+            "assignment_time": null,
+            "trip_tasks": [],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": null
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 5,
+            "release": "2019-03-04T13:42:40-05:00",
+            "ready": "2019-03-04T13:57:57-05:00",
+            "deadline": "2019-03-04T14:27:57-05:00",
+            "actual_pickup": "2019-03-04T15:37:17.713228-05:00",
+            "predicted_pickup": "2019-03-04T20:37:22.071998+00:00",
+            "assignment_time": "2019-03-04T15:25:13.515503-05:00",
+            "trip_tasks": [
+              "task_017",
+              "task_046"
+            ],
+            "lateness_seconds": 4160.713228,
+            "prediction_error_seconds": -4.35877
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "n180_d60_g11002_t7302",
+      "greedy_U_L_T": [
+        2,
+        423236.397456,
+        97445.94024
+      ],
+      "alns_U_L_T": [
+        0,
+        250982.302034,
+        92579.243827
+      ],
+      "changed_completion_ids": [
+        "task_046",
+        "task_166"
+      ],
+      "examples": [
+        {
+          "task_id": "task_046",
+          "greedy": {
+            "status": "PENDING",
+            "quantity": 5,
+            "release": "2019-03-04T13:42:40-05:00",
+            "ready": "2019-03-04T13:57:57-05:00",
+            "deadline": "2019-03-04T14:57:57-05:00",
+            "actual_pickup": null,
+            "predicted_pickup": null,
+            "assignment_time": null,
+            "trip_tasks": [],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": null
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 5,
+            "release": "2019-03-04T13:42:40-05:00",
+            "ready": "2019-03-04T13:57:57-05:00",
+            "deadline": "2019-03-04T14:57:57-05:00",
+            "actual_pickup": "2019-03-04T16:16:09.551515-05:00",
+            "predicted_pickup": "2019-03-04T21:17:21.149025+00:00",
+            "assignment_time": "2019-03-04T16:07:34.859295-05:00",
+            "trip_tasks": [
+              "task_046",
+              "task_065"
+            ],
+            "lateness_seconds": 4692.551515,
+            "prediction_error_seconds": -71.59751
+          }
+        },
+        {
+          "task_id": "task_166",
+          "greedy": {
+            "status": "PENDING",
+            "quantity": 5,
+            "release": "2019-03-04T13:35:21-05:00",
+            "ready": "2019-03-04T13:44:32-05:00",
+            "deadline": "2019-03-04T14:44:32-05:00",
+            "actual_pickup": null,
+            "predicted_pickup": null,
+            "assignment_time": null,
+            "trip_tasks": [],
+            "lateness_seconds": 0.0,
+            "prediction_error_seconds": null
+          },
+          "alns": {
+            "status": "COMPLETED",
+            "quantity": 5,
+            "release": "2019-03-04T13:35:21-05:00",
+            "ready": "2019-03-04T13:44:32-05:00",
+            "deadline": "2019-03-04T14:44:32-05:00",
+            "actual_pickup": "2019-03-04T15:59:54.061029-05:00",
+            "predicted_pickup": "2019-03-04T20:55:40.538147+00:00",
+            "assignment_time": "2019-03-04T15:43:13.900762-05:00",
+            "trip_tasks": [
+              "task_039",
+              "task_166"
+            ],
+            "lateness_seconds": 4522.061029,
+            "prediction_error_seconds": 253.522882
+          }
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "cell": [
+        60,
+        30,
+        11002,
+        7302
+      ],
+      "replay_match": true,
+      "protocol": "Serial controls after primary worker pool exits; fresh service/cold snapshot cache at each order start; shared service within order; fixed GA then AG, not randomized, one replicate per order",
+      "greedy": {
+        "first_planner_seconds": 11.174480898771435,
+        "second_planner_seconds": 10.34063299978152,
+        "second_minus_first_planner_seconds": -0.8338478989899158,
+        "first_total_seconds": 26.364644299726933,
+        "second_total_seconds": 24.554379200097173,
+        "first_decision_latency": {
+          "p50": 0.21657345001585782,
+          "p95": 0.29054890025872737,
+          "max": 0.3916505998931825
+        },
+        "second_decision_latency": {
+          "p50": 0.20812195003964007,
+          "p95": 0.2812181249028072,
+          "max": 0.3272569002583623
+        }
+      },
+      "alns": {
+        "first_planner_seconds": 11.319688802119344,
+        "second_planner_seconds": 10.582739301025867,
+        "second_minus_first_planner_seconds": -0.736949501093477,
+        "first_total_seconds": 25.208026399835944,
+        "second_total_seconds": 24.160961099900305,
+        "first_decision_latency": {
+          "p50": 0.20810609962791204,
+          "p95": 0.32080624015070486,
+          "max": 0.6384904002770782
+        },
+        "second_decision_latency": {
+          "p50": 0.20227960008196533,
+          "p95": 0.30802952004596584,
+          "max": 0.35312689980491996
+        }
+      }
+    },
+    {
+      "cell": [
+        100,
+        60,
+        11001,
+        7301
+      ],
+      "replay_match": true,
+      "protocol": "Serial controls after primary worker pool exits; fresh service/cold snapshot cache at each order start; shared service within order; fixed GA then AG, not randomized, one replicate per order",
+      "greedy": {
+        "first_planner_seconds": 11.916938400827348,
+        "second_planner_seconds": 12.145264599472284,
+        "second_minus_first_planner_seconds": 0.22832619864493608,
+        "first_total_seconds": 33.367784700356424,
+        "second_total_seconds": 33.501681100111455,
+        "first_decision_latency": {
+          "p50": 0.21677884995006025,
+          "p95": 0.3357950795907527,
+          "max": 0.5102708996273577
+        },
+        "second_decision_latency": {
+          "p50": 0.2199449499603361,
+          "p95": 0.34315137504599985,
+          "max": 0.4128570999018848
+        }
+      },
+      "alns": {
+        "first_planner_seconds": 14.90989599796012,
+        "second_planner_seconds": 14.408745502587408,
+        "second_minus_first_planner_seconds": -0.5011504953727126,
+        "first_total_seconds": 36.150097500067204,
+        "second_total_seconds": 34.713593299966305,
+        "first_decision_latency": {
+          "p50": 0.21656804997473955,
+          "p95": 0.4885988098802045,
+          "max": 0.7359248995780945
+        },
+        "second_decision_latency": {
+          "p50": 0.20951425028033555,
+          "p95": 0.4856518749380484,
+          "max": 0.6882206997834146
+        }
+      }
+    },
+    {
+      "cell": [
+        180,
+        30,
+        11002,
+        7302
+      ],
+      "replay_match": true,
+      "protocol": "Serial controls after primary worker pool exits; fresh service/cold snapshot cache at each order start; shared service within order; fixed GA then AG, not randomized, one replicate per order",
+      "greedy": {
+        "first_planner_seconds": 41.8613257962279,
+        "second_planner_seconds": 39.53083319962025,
+        "second_minus_first_planner_seconds": -2.3304925966076553,
+        "first_total_seconds": 77.94909780006856,
+        "second_total_seconds": 73.84519329993054,
+        "first_decision_latency": {
+          "p50": 0.6483508003875613,
+          "p95": 1.1460194997489452,
+          "max": 1.276873900089413
+        },
+        "second_decision_latency": {
+          "p50": 0.6077072997577488,
+          "p95": 1.0812355200760067,
+          "max": 1.1778021999634802
+        }
+      },
+      "alns": {
+        "first_planner_seconds": 87.59261509869248,
+        "second_planner_seconds": 90.15929259778932,
+        "second_minus_first_planner_seconds": 2.5666774990968406,
+        "first_total_seconds": 119.28128300001845,
+        "second_total_seconds": 122.82060510013252,
+        "first_decision_latency": {
+          "p50": 1.3014162499457598,
+          "p95": 2.515509350108914,
+          "max": 2.736815500073135
+        },
+        "second_decision_latency": {
+          "p50": 1.3442273498512805,
+          "p95": 2.5346846501342952,
+          "max": 2.8469619997777045
+        }
+      }
+    }
+  ],
+  "budgets": {
+    "max_attempted_iterations": 40,
+    "max_evaluation_requests": 4000,
+    "best_not_worse_violations": 0
+  },
+  "stop_reasons": {
+    "trivial_neighborhood": 1471,
+    "no_improvement_limit": 1531,
+    "iteration_limit": 38,
+    "evaluation_request_limit": 222
+  },
+  "best_differs_final_current_decisions": 158,
+  "same_demand_across_deadlines_and_traffic_seeds": true,
+  "initial_plan_invariant_to_future_traffic_seed": true,
+  "input_artifact_sha256": {
+    "data/simulation/phase7_validation/n60_d15.json": "1418ad0b333a256629ef3994afe554205fa13c596cf1ab154ad740ef6c29612b",
+    "data/simulation/phase7_multiseed/pairs/n60_d15_g11001_t7302.json": "d85556985d0227e96ded5246cddb5bf0b119766b3f521962c1e1863cca814dfc",
+    "data/simulation/phase7_multiseed/pairs/n60_d15_g11002_t7301.json": "563bc39b4364fc633c81ced697d25e7355c80222af480adbc5db36e4e42b084c",
+    "data/simulation/phase7_multiseed/pairs/n60_d15_g11002_t7302.json": "e0f151a4df6c850e3f95157485e7f30a0815e22cedb2fc08533d2020e91bd695",
+    "data/simulation/phase7_validation/n60_d30.json": "b303fc89c53d59326dd6557613f105b558e9e18ce20ad464a37d33b90f33502e",
+    "data/simulation/phase7_multiseed/pairs/n60_d30_g11001_t7302.json": "8c7c4c3efb75525c7e49bc179d84c80a76221111c2cfb82eee36595e3fe2aab2",
+    "data/simulation/phase7_multiseed/pairs/n60_d30_g11002_t7301.json": "97de566400ca60682cbbd652f11c2215767698fc4a025cfdf2b9599e723a6877",
+    "data/simulation/phase7_multiseed/pairs/n60_d30_g11002_t7302.json": "0b924195c30a179669c4632d3796047da7ac9509dd1805a22ffc16f558e80610",
+    "data/simulation/phase7_validation/n60_d60.json": "0cb82779827d2be7054989781377d461c897d94f86e773b5b3e4450f31807a5f",
+    "data/simulation/phase7_multiseed/pairs/n60_d60_g11001_t7302.json": "79a07730991bdd2b36207cce88510a88fc3bb49782a027293ec9c427d0ee39f8",
+    "data/simulation/phase7_multiseed/pairs/n60_d60_g11002_t7301.json": "7bc6dedec6d3533ab793c1672c3142a5670de67bd2109d0d6e6193f3b399aff6",
+    "data/simulation/phase7_multiseed/pairs/n60_d60_g11002_t7302.json": "cca68f78fafaee68d35634a35780dbbd8789909287bf6b7fb96fe5735a60b721",
+    "data/simulation/phase7_validation/n100_d15.json": "ac9484d7d6a77ec41be4b479d26631f07c068cb77cb09903c76316709a9946bb",
+    "data/simulation/phase7_multiseed/pairs/n100_d15_g11001_t7302.json": "2838a4b8a00fc247621a1b403923231fe07904d80e25b87af1f722bab33f8ae2",
+    "data/simulation/phase7_multiseed/pairs/n100_d15_g11002_t7301.json": "7f0c22be5138ef5bee3cf49d9ce174f9b37f1cc6b6857f56eb7ef4207c279df4",
+    "data/simulation/phase7_multiseed/pairs/n100_d15_g11002_t7302.json": "f4fa288a82d1b6c1f63470482f273d1d204634566df9ff2009566d04e2985905",
+    "data/simulation/phase7_validation/n100_d30.json": "0cf3565e3b8020c6c4b3fa7ad021e3e66bc4400a01adaa41388383cd6aed8b21",
+    "data/simulation/phase7_multiseed/pairs/n100_d30_g11001_t7302.json": "408cfb98aaf2c6ab540fde1d6cf559bb5564d06a024533e5af179e24af084eed",
+    "data/simulation/phase7_multiseed/pairs/n100_d30_g11002_t7301.json": "84b3db81c424f6c011a2ccb9e931726e29debb88462779e149674c810f8f7539",
+    "data/simulation/phase7_multiseed/pairs/n100_d30_g11002_t7302.json": "f3e9072a5ee0535b18e8fd2ea8395c211c8348fbe47d9702ed391e292a3fd1a1",
+    "data/simulation/phase7_validation/n100_d60.json": "d51ac522bae20fb235a9e92ddaadbc1509e552448877fac1dcd5438e2d4477ca",
+    "data/simulation/phase7_multiseed/pairs/n100_d60_g11001_t7302.json": "b3ca3ea182732abb3ddc5580f586d62dca3c0f57fd9391e3dac2e15b2caa47ba",
+    "data/simulation/phase7_multiseed/pairs/n100_d60_g11002_t7301.json": "c827627476c6e5ec8ccb7ee5d6db590de7625b67a652e4788d979808363b52db",
+    "data/simulation/phase7_multiseed/pairs/n100_d60_g11002_t7302.json": "5fddd9af5d3231698e790a69d2b2f33eec57c1605019f91b7d1019fecd880abf",
+    "data/simulation/phase7_validation/n140_d15.json": "3a0d7ee1d652d6ba99ef2ccfb434deb1f019ed38f02c5e6b8556401eeb0f6e34",
+    "data/simulation/phase7_multiseed/pairs/n140_d15_g11001_t7302.json": "8d8a8a4bb12e01bb5b0125019f701e10c1d9f888cc1aef020d8101c20884d182",
+    "data/simulation/phase7_multiseed/pairs/n140_d15_g11002_t7301.json": "9a7cbc30a8f0a809f791d21205b42e1444a888b2e83d3cdceacda50aef4c1a36",
+    "data/simulation/phase7_multiseed/pairs/n140_d15_g11002_t7302.json": "e2c1d4dda6e6da5369ccfd2ad60012195d637e040280660ecd15c0acc2ce18cd",
+    "data/simulation/phase7_validation/n140_d30.json": "7a2c5cca9a2aa54c25d2e87f5b0cfd2fc4f539909afec25a6ec503bc2e6ee454",
+    "data/simulation/phase7_multiseed/pairs/n140_d30_g11001_t7302.json": "d38cf2b7fb18eaaca6ceff95d0fa81f8e89317879ea16bd717ca0cc79f8d1844",
+    "data/simulation/phase7_multiseed/pairs/n140_d30_g11002_t7301.json": "6ffe0fc7e8b393b4fc7c2853477e60439d0eaf4678899c955a3b7b36f476d680",
+    "data/simulation/phase7_multiseed/pairs/n140_d30_g11002_t7302.json": "48790e9caac8916adb3f8cdfcda06eff40d4da0dc6b65188e81ec2a63b0cace8",
+    "data/simulation/phase7_validation/n140_d60.json": "654a338eb0815b0dd3efa30fa1c02348abf586b6f043af1abf45fe711d86d3b9",
+    "data/simulation/phase7_multiseed/pairs/n140_d60_g11001_t7302.json": "f5bf72330f5b6895ac9ffd0b298b67a59086d1c8f9b6df995ba8dad812a75ec6",
+    "data/simulation/phase7_multiseed/pairs/n140_d60_g11002_t7301.json": "15f6a915b2922159b643954bfdc2cf886aca59cb714ff88e784d06f699391940",
+    "data/simulation/phase7_multiseed/pairs/n140_d60_g11002_t7302.json": "87bd25947c2bb311ab59cae7b4455d615e7cfe8121098af58c2457b5a10a9c96",
+    "data/simulation/phase7_validation/n180_d15.json": "a63cb9fd9338699571e8bdda04fe6704858187567f09f2bb4f9ca749a93d3116",
+    "data/simulation/phase7_multiseed/pairs/n180_d15_g11001_t7302.json": "31c4abe81d486560c9828c849726436af170d03b186c48edb6d00ab767645ad7",
+    "data/simulation/phase7_multiseed/pairs/n180_d15_g11002_t7301.json": "c4090afc97f7d0a4ce11b239efb073483f21fe8efda228315cdf3386169a8e39",
+    "data/simulation/phase7_multiseed/pairs/n180_d15_g11002_t7302.json": "5bc744be4db2209981459c1a90301873631f2533445d431bc4e00c904e6e59c1",
+    "data/simulation/phase7_validation/n180_d30.json": "7675cdb63b289a001eb07a0d757cf5e1583425f991390b175cbb7fb6821373b1",
+    "data/simulation/phase7_multiseed/pairs/n180_d30_g11001_t7302.json": "586e76294ca2700a7b258ee06a976d8428f39f3129c55ca3c5af0778ba225e37",
+    "data/simulation/phase7_multiseed/pairs/n180_d30_g11002_t7301.json": "3cf659091b44fbad751d7925ebd118b45ab9225f63b971f8f98ba48b980150cd",
+    "data/simulation/phase7_multiseed/pairs/n180_d30_g11002_t7302.json": "dc9da9ad182fe32c9733c5977977c65bb8731e9454afd84390e92ddaeb8324fa",
+    "data/simulation/phase7_validation/n180_d60.json": "9666f972fedb7f331610d7f5ae1a18b65d486497faa571e04544566712d7c462",
+    "data/simulation/phase7_multiseed/pairs/n180_d60_g11001_t7302.json": "3f12c1aac5c7dfd74f8247a3862789bf053086b6aa493472bce189c58fec7255",
+    "data/simulation/phase7_multiseed/pairs/n180_d60_g11002_t7301.json": "4ad227a9621a106db712bbaa5b0fdb145cc96610c926af94333f9701d3dc2bb7",
+    "data/simulation/phase7_multiseed/pairs/n180_d60_g11002_t7302.json": "c02c101137639795e33dd0c25f11c36962c4ad4fca8e3a073fc8094cd300f92e"
+  }
+}

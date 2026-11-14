@@ -1,0 +1,43 @@
+{
+  "production": {
+    "url": "http://127.0.0.1:4173/",
+    "catalogCount": 300,
+    "stats": "Paired cases\n300\nFixed experimental subset\nALNS wins\n242\nLexicographic U → L → T\nTies\n31\nEqual realized objective\nGreedy wins\n27\nRetained without filtering",
+    "accounting": "Unpicked tasks\n249 / 29\nOnboard parcels\n549 / 105\nUnfinished trips\n67 / 13"
+  },
+  "horizon": {
+    "events": "e Arrived\nshipper_1\n16:49:11\nEdge Arrived\nshipper_3\n16:49:08\nEdge Arrived\nshipper_4\n16:48:53\nEdge Arrived\nshipper_4\n16:48:44\nEdge Arrived\nshipper_1\n16:48:36\nEdge Arrived\nshipper_4\n16:48:33\nShipper Departed\nshipper_1\n16:48:33\nPickup Completed\nshipper_1\n16:48:15\nEdge Arrived\nshipper_3\n16:48:15\nShipper Departed\nshipper_2\n16:48:15\nPickup Completed\nshipper_2\n16:48:02\nEdge Arrived\nshipper_4\n16:48:01\nEdge Arrived\nshipper_3\n16:47:52\nEdge Arrived\nshipper_4\n16:47:44\nEdge Arrived\nshipper_3\n16:47:40\nEdge Arrived\nshipper_3\n16:47:27\nEdge Arrived\nshipper_3\n16:47:20\nEdge Arrived\nshipper_4\n16:47:16\nEdge Arrived\nshipper_3\n16:47:07\nEdge Arrived\nshipper_4\n16:47:03\nShipper Departed\nshipper_3\n16:47:03\nPickup Completed\nshipper_3\n16:46:52\nEdge Arrived\nshipper_4\n16:46:41\nEdge Arrived\nshipper_4\n16:46:23\nEdge Arrived\nshipper_4\n16:46:18\nPickup Started\nshipper_1\n16:46:18\nShipper Arrived\nshipper_1\n16:46:18\nEdge Arrived\nshipper_1\n16:46:07\nEdge Arrived\nshipper_4\n16:46:05\nEdge Arrived\nshipper_4\n16:46:05\nEdge Arrived\nshipper_1\n16:46:00\nPickup Started\nshipper_2\n16:46:00\nShipper Arrived\nshipper_2\n16:46:00\nEdge Arrived\nshipper_2\n16:45:53\nEdge Arrived\nshipper_4\n16:45:51\nEdge Arrived\nshipper_4\n16:45:48\nEdge Arrived\nshipper_2\n16:45:40\nEdge Arrived\nshipper_4\n16:45:28\nEdge Arrived\nshipper_2\n16:45:27\nEdge Arrived\nshipper_4\nReleased-only view · 17:00:00\nFinal results\nHistorical · 17:00 horizon\n\nFinal historical analytics. These values are separate from the operational metrics at the playhead.\n\nRealized U\n6\nunpicked tasks\nPickup lateness L\n155 h\nseconds summed over pickups\nActual travel T\n27.2 h\nexecuted to horizon\nPredicted travel\n20.4 h\nexecuted-edge forecast aggregate\nDistance\n401.9 km\nexecuted distance\nTrips / unfinished\n69 / 3\nstarted / not unloaded\nOn time / late\n49 / 125\npickup completion\nUnloaded / onboard\n519 / 30\nparcels\nPlanner runtime\n2.1 min\nrecorded wall-clock time\nModel, traffic and scenario provenance\nSmartLogistics NYC · Independent Traffic V2\nHistorical replay · modelled positions · no GPS\n0k",
+    "graphEdges": 1068,
+    "locations": 21,
+    "horizonMetricsMatchWithinTolerance": true,
+    "tolerance": {
+      "relative": 1e-10,
+      "absolute": 0.00001
+    },
+    "pickedEqualsUnloadedPlusOnboard": true,
+    "cutoff": "2019-03-04T22:00:00Z",
+    "metrics": {
+      "released_tasks": 180,
+      "pickup_completed_tasks": 174,
+      "unpicked_released_tasks": 6,
+      "realized_objective_U_L_T": [
+        6,
+        558010.931298,
+        97953.85610400025
+      ],
+      "on_time_pickup_tasks": 49,
+      "late_pickup_tasks": 125,
+      "pickup_lateness_seconds": 558010.931298,
+      "executed_travel_seconds": 97953.85610400025,
+      "executed_distance_meters": 401879.7199167587,
+      "picked_parcels": 549,
+      "depot_unloaded_parcels": 519,
+      "onboard_parcels": 30,
+      "started_trips": 69,
+      "completed_trips": 66,
+      "unfinished_trips": 3,
+      "committed_predicted_leg_seconds": 73611.50849814907,
+      "predicted_executed_travel_seconds": 73367.2052412049
+    }
+  }
+}

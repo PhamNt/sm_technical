@@ -1,0 +1,708 @@
+{
+  "status": "PREPARED_WITH_LIMITATIONS",
+  "architecture": "One shared LightGBM edge-speed model for all directed edges; no routing speed fallback",
+  "one_model_all_edges": true,
+  "routing_speed_fallback": false,
+  "trained": false,
+  "readiness": {
+    "observed_training_data_available": true,
+    "complete_features_for_single_model_deployment": true,
+    "full_graph_accuracy_established": false,
+    "holdout_limitation": "Unseen-edge evaluation on labeled classes cannot establish accuracy on classes with no observed Uber labels."
+  },
+  "features": {
+    "start_latitude": "float64",
+    "start_longitude": "float64",
+    "end_latitude": "float64",
+    "end_longitude": "float64",
+    "centroid_x_m": "float64",
+    "centroid_y_m": "float64",
+    "length_m": "float64",
+    "sinuosity": "float64",
+    "bearing_sin": "float64",
+    "bearing_cos": "float64",
+    "oneway": "float64",
+    "bridge": "float64",
+    "tunnel": "float64",
+    "start_out_degree": "float64",
+    "end_in_degree": "float64",
+    "road_class_living_street": "float64",
+    "road_class_motorway": "float64",
+    "road_class_motorway_link": "float64",
+    "road_class_primary": "float64",
+    "road_class_primary_link": "float64",
+    "road_class_residential": "float64",
+    "road_class_secondary": "float64",
+    "road_class_secondary_link": "float64",
+    "road_class_tertiary": "float64",
+    "road_class_tertiary_link": "float64",
+    "road_class_trunk": "float64",
+    "road_class_trunk_link": "float64",
+    "road_class_unclassified": "float64",
+    "hour_sin": "float64",
+    "hour_cos": "float64",
+    "weekday_sin": "float64",
+    "weekday_cos": "float64",
+    "is_weekend": "float64"
+  },
+  "non_feature_columns": [
+    "column",
+    "departure_local",
+    "edge_holdout_split",
+    "edge_id",
+    "has_observed_label",
+    "key",
+    "label_source",
+    "observed_label_count",
+    "observed_speed_mps",
+    "ood_location",
+    "ood_road_class",
+    "outside_labeled_feature_range",
+    "physical_group",
+    "spatial_cell",
+    "temporal_split",
+    "u",
+    "uber_row",
+    "v"
+  ],
+  "target": {
+    "name": "observed_speed_mps",
+    "source": "Real positive Uber hourly mean mph * 0.44704; zeros never used as labels"
+  },
+  "all_edges_have_complete_inference_features": true,
+  "directed_edges": 1068,
+  "physical_holdout_groups": 778,
+  "largest_group_edges": 6,
+  "grouping_policy": "Conservative connected groups: shared OSM ways OR unordered endpoints OR near-parallel geometries within 30m with >=80% overlap of both lines. Groups may span several physical segments to prevent leakage.",
+  "config": {
+    "seed": 42,
+    "architecture": "One shared LightGBM edge-speed model for all directed edges; no routing speed fallback",
+    "target": "observed_speed_mps",
+    "mph_to_mps": 0.44704,
+    "historical_window": [
+      "2019-03-01T00:00:00Z",
+      "2019-03-12T00:00:00Z"
+    ],
+    "mapping_max_hausdorff_m": 8.0,
+    "mapping_max_endpoint_drift_m": 5.0,
+    "mapping_length_ratio": [
+      0.9,
+      1.1
+    ],
+    "temporal_validation_start": "2019-03-08",
+    "temporal_test_start": "2019-03-10",
+    "edge_holdout_fractions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "physical_grouping": "Conservative connected groups: shared OSM ways OR unordered endpoints OR near-parallel geometries within 30m with >=80% overlap of both lines. Groups may span several physical segments to prevent leakage.",
+    "group_parallel_buffer_m": 30.0,
+    "group_parallel_min_overlap": 0.8,
+    "group_parallel_max_angle_degrees": 15.0,
+    "road_class_min_train_groups_for_support": 3,
+    "road_class_min_train_edges_for_support": 10
+  },
+  "mapping_candidates": 694,
+  "mapping_approved_edges": 539,
+  "labeled_edges": 538,
+  "observations": 122122,
+  "mapping_rejection_counts": {
+    "road_class_changed_since_2019": 76,
+    "geometry_or_length_mismatch": 70,
+    "missing_way_history": 5,
+    "geometry_changed_within_window": 2,
+    "segment_topology_changed_within_window": 2
+  },
+  "observed_slot_fraction_on_approved_edges": 0.8747931605074463,
+  "splits": {
+    "temporal_split": {
+      "train": {
+        "observations": 78749,
+        "edges": 536,
+        "groups": 429,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-07 23:00:00"
+      },
+      "val": {
+        "observations": 23099,
+        "edges": 536,
+        "groups": 429,
+        "departure_min_local": "2019-03-08 00:00:00",
+        "departure_max_local": "2019-03-09 23:00:00"
+      },
+      "test": {
+        "observations": 20274,
+        "edges": 535,
+        "groups": 428,
+        "departure_min_local": "2019-03-10 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      }
+    },
+    "edge_holdout_split": {
+      "train": {
+        "observations": 80564,
+        "edges": 356,
+        "groups": 291,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      },
+      "val": {
+        "observations": 21341,
+        "edges": 93,
+        "groups": 74,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      },
+      "test": {
+        "observations": 20217,
+        "edges": 89,
+        "groups": 66,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      }
+    }
+  },
+  "calendar_slots": {
+    "source_columns": 264,
+    "valid_local_hours": 263,
+    "inside_history_proof_window": 259,
+    "excluded_columns_outside_history": [
+      260,
+      261,
+      262,
+      263
+    ]
+  },
+  "evaluation_contract": {
+    "temporal": "Train March 1-7; validation March 8-9; test March 10-11. Same segment may occur at different times. Future-time evaluation.",
+    "edge_holdout": "All times for a conservative physical group stay in one partition. Separate experiment for unseen segments; same calendar window across partitions, not future-time evaluation.",
+    "model_scope": "Separate experimental fits for the two protocols; one shared model family and one eventual deployment model, never a per-edge or hybrid routing ensemble. Protocols reuse observations and are not independent datasets.",
+    "training_gate": "Only approved mapping with genuine positive observed speeds. No pseudo labels or class-speed fallback. No accuracy results until both experiments are trained/evaluated separately."
+  },
+  "road_class_support": {
+    "road_class_living_street": {
+      "all_edges": 16,
+      "labeled_edges": 0,
+      "label_coverage_fraction": 0.0,
+      "all_fraction": 0.0149812734082397,
+      "labeled_fraction": 0.0,
+      "holdout_train_edges": 0,
+      "holdout_train_groups": 0,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_motorway": {
+      "all_edges": 13,
+      "labeled_edges": 0,
+      "label_coverage_fraction": 0.0,
+      "all_fraction": 0.012172284644194757,
+      "labeled_fraction": 0.0,
+      "holdout_train_edges": 0,
+      "holdout_train_groups": 0,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_motorway_link": {
+      "all_edges": 13,
+      "labeled_edges": 2,
+      "label_coverage_fraction": 0.15384615384615385,
+      "all_fraction": 0.012172284644194757,
+      "labeled_fraction": 0.0037174721189591076,
+      "holdout_train_edges": 1,
+      "holdout_train_groups": 1,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_primary": {
+      "all_edges": 223,
+      "labeled_edges": 100,
+      "label_coverage_fraction": 0.4484304932735426,
+      "all_fraction": 0.20880149812734083,
+      "labeled_fraction": 0.18587360594795538,
+      "holdout_train_edges": 70,
+      "holdout_train_groups": 55,
+      "support": "limited_observed_support"
+    },
+    "road_class_primary_link": {
+      "all_edges": 2,
+      "labeled_edges": 0,
+      "label_coverage_fraction": 0.0,
+      "all_fraction": 0.0018726591760299626,
+      "labeled_fraction": 0.0,
+      "holdout_train_edges": 0,
+      "holdout_train_groups": 0,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_residential": {
+      "all_edges": 291,
+      "labeled_edges": 153,
+      "label_coverage_fraction": 0.5257731958762887,
+      "all_fraction": 0.27247191011235955,
+      "labeled_fraction": 0.2843866171003718,
+      "holdout_train_edges": 110,
+      "holdout_train_groups": 91,
+      "support": "limited_observed_support"
+    },
+    "road_class_secondary": {
+      "all_edges": 377,
+      "labeled_edges": 248,
+      "label_coverage_fraction": 0.6578249336870027,
+      "all_fraction": 0.3529962546816479,
+      "labeled_fraction": 0.46096654275092935,
+      "holdout_train_edges": 151,
+      "holdout_train_groups": 122,
+      "support": "limited_observed_support"
+    },
+    "road_class_secondary_link": {
+      "all_edges": 3,
+      "labeled_edges": 0,
+      "label_coverage_fraction": 0.0,
+      "all_fraction": 0.0028089887640449437,
+      "labeled_fraction": 0.0,
+      "holdout_train_edges": 0,
+      "holdout_train_groups": 0,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_tertiary": {
+      "all_edges": 31,
+      "labeled_edges": 12,
+      "label_coverage_fraction": 0.3870967741935484,
+      "all_fraction": 0.02902621722846442,
+      "labeled_fraction": 0.022304832713754646,
+      "holdout_train_edges": 9,
+      "holdout_train_groups": 8,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_tertiary_link": {
+      "all_edges": 1,
+      "labeled_edges": 0,
+      "label_coverage_fraction": 0.0,
+      "all_fraction": 0.0009363295880149813,
+      "labeled_fraction": 0.0,
+      "holdout_train_edges": 0,
+      "holdout_train_groups": 0,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_trunk": {
+      "all_edges": 47,
+      "labeled_edges": 10,
+      "label_coverage_fraction": 0.2127659574468085,
+      "all_fraction": 0.04400749063670412,
+      "labeled_fraction": 0.01858736059479554,
+      "holdout_train_edges": 6,
+      "holdout_train_groups": 5,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_trunk_link": {
+      "all_edges": 6,
+      "labeled_edges": 0,
+      "label_coverage_fraction": 0.0,
+      "all_fraction": 0.0056179775280898875,
+      "labeled_fraction": 0.0,
+      "holdout_train_edges": 0,
+      "holdout_train_groups": 0,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "road_class_unclassified": {
+      "all_edges": 47,
+      "labeled_edges": 13,
+      "label_coverage_fraction": 0.2765957446808511,
+      "all_fraction": 0.04400749063670412,
+      "labeled_fraction": 0.024163568773234202,
+      "holdout_train_edges": 9,
+      "holdout_train_groups": 9,
+      "support": "OOD_or_insufficient_evidence"
+    }
+  },
+  "continuous_feature_distributions": {
+    "length_m": {
+      "all": {
+        "count": 1068,
+        "min": 4.8376867846794775,
+        "median": 84.67820142069988,
+        "mean": 132.90188489070925,
+        "p95": 277.44093294017796,
+        "max": 1243.6417266153326
+      },
+      "labeled": {
+        "count": 538,
+        "min": 7.5731921870652705,
+        "median": 84.14884242484462,
+        "mean": 132.915202491059,
+        "p95": 277.15802189365684,
+        "max": 312.018208469071
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": 7.5731921870652705,
+        "median": 84.43255103705091,
+        "mean": 135.3434322901673,
+        "p95": 277.18663401690367,
+        "max": 312.018208469071
+      }
+    },
+    "centroid_x_m": {
+      "all": {
+        "count": 1068,
+        "min": 583608.6551401244,
+        "median": 585165.9179421812,
+        "mean": 585115.1929656111,
+        "p95": 586299.5336247777,
+        "max": 586481.6814373388
+      },
+      "labeled": {
+        "count": 538,
+        "min": 583683.1521807485,
+        "median": 585342.2181637598,
+        "mean": 585260.5928761614,
+        "p95": 586288.8031649184,
+        "max": 586460.3532106008
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": 583683.1521807485,
+        "median": 585392.2607464071,
+        "mean": 585296.931858299,
+        "p95": 586293.061352258,
+        "max": 586460.3532106008
+      }
+    },
+    "centroid_y_m": {
+      "all": {
+        "count": 1068,
+        "min": 4510231.927331736,
+        "median": 4511564.8519054,
+        "mean": 4511572.78545158,
+        "p95": 4512918.699020347,
+        "max": 4513200.179663956
+      },
+      "labeled": {
+        "count": 538,
+        "min": 4510231.927331736,
+        "median": 4511502.528947449,
+        "mean": 4511550.425461672,
+        "p95": 4512890.557240022,
+        "max": 4513138.341698883
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": 4510265.558332918,
+        "median": 4511493.342890719,
+        "mean": 4511543.488625546,
+        "p95": 4512891.5646696575,
+        "max": 4513103.716729239
+      }
+    },
+    "sinuosity": {
+      "all": {
+        "count": 1068,
+        "min": 1.0,
+        "median": 1.000008170618373,
+        "mean": 1.0040337412347493,
+        "p95": 1.0072239827552987,
+        "max": 1.680641013290754
+      },
+      "labeled": {
+        "count": 538,
+        "min": 1.0,
+        "median": 1.000002896470122,
+        "mean": 1.0002976411497124,
+        "p95": 1.0003104838694243,
+        "max": 1.0614026835202723
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": 1.0,
+        "median": 1.0000028599434962,
+        "mean": 1.000315341538288,
+        "p95": 1.0002275008402997,
+        "max": 1.0614026835202723
+      }
+    },
+    "bearing_sin": {
+      "all": {
+        "count": 1068,
+        "min": -0.9997436172549641,
+        "median": -0.14097615094248306,
+        "mean": -0.011656959655817645,
+        "p95": 0.8818905963386542,
+        "max": 0.9999876792605471
+      },
+      "labeled": {
+        "count": 538,
+        "min": -0.9939602947171016,
+        "median": 0.3362259570295601,
+        "mean": 0.010241021662368847,
+        "p95": 0.8817491894110326,
+        "max": 0.9999564614329509
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": -0.9243959466728692,
+        "median": -0.1267920678771086,
+        "mean": 0.0009095495573009283,
+        "p95": 0.8815887010223594,
+        "max": 0.9873172494130671
+      }
+    },
+    "bearing_cos": {
+      "all": {
+        "count": 1068,
+        "min": -0.9981427227365561,
+        "median": -0.3188517667693262,
+        "mean": -0.018300295636751156,
+        "p95": 0.8830832368958592,
+        "max": 0.999996771870079
+      },
+      "labeled": {
+        "count": 538,
+        "min": -0.9981427227365561,
+        "median": 0.41530797394060914,
+        "mean": 0.0072836258960616755,
+        "p95": 0.8815325019733657,
+        "max": 0.9917899976893728
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": -0.9981427227365561,
+        "median": -0.46166968592728913,
+        "mean": -0.014449629009164114,
+        "p95": 0.8817971199946538,
+        "max": 0.9648841835022678
+      }
+    },
+    "start_out_degree": {
+      "all": {
+        "count": 1068,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.0730337078651684,
+        "p95": 3.0,
+        "max": 4.0
+      },
+      "labeled": {
+        "count": 538,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.070631970260223,
+        "p95": 3.0,
+        "max": 4.0
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.0702247191011236,
+        "p95": 3.0,
+        "max": 4.0
+      }
+    },
+    "end_in_degree": {
+      "all": {
+        "count": 1068,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.0692883895131087,
+        "p95": 3.0,
+        "max": 3.0
+      },
+      "labeled": {
+        "count": 538,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.057620817843866,
+        "p95": 3.0,
+        "max": 3.0
+      },
+      "edge_holdout_train": {
+        "count": 356,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.053370786516854,
+        "p95": 3.0,
+        "max": 3.0
+      }
+    }
+  },
+  "location_support_4x4": {
+    "0": {
+      "all_edges": 95,
+      "labeled_edges": 27,
+      "holdout_train_edges": 17,
+      "holdout_train_groups": 16,
+      "support": "limited_observed_support"
+    },
+    "1": {
+      "all_edges": 52,
+      "labeled_edges": 44,
+      "holdout_train_edges": 32,
+      "holdout_train_groups": 24,
+      "support": "limited_observed_support"
+    },
+    "2": {
+      "all_edges": 88,
+      "labeled_edges": 52,
+      "holdout_train_edges": 26,
+      "holdout_train_groups": 22,
+      "support": "limited_observed_support"
+    },
+    "3": {
+      "all_edges": 78,
+      "labeled_edges": 36,
+      "holdout_train_edges": 28,
+      "holdout_train_groups": 25,
+      "support": "limited_observed_support"
+    },
+    "4": {
+      "all_edges": 53,
+      "labeled_edges": 25,
+      "holdout_train_edges": 17,
+      "holdout_train_groups": 15,
+      "support": "limited_observed_support"
+    },
+    "5": {
+      "all_edges": 57,
+      "labeled_edges": 26,
+      "holdout_train_edges": 17,
+      "holdout_train_groups": 17,
+      "support": "limited_observed_support"
+    },
+    "6": {
+      "all_edges": 65,
+      "labeled_edges": 37,
+      "holdout_train_edges": 27,
+      "holdout_train_groups": 23,
+      "support": "limited_observed_support"
+    },
+    "7": {
+      "all_edges": 114,
+      "labeled_edges": 62,
+      "holdout_train_edges": 45,
+      "holdout_train_groups": 34,
+      "support": "limited_observed_support"
+    },
+    "8": {
+      "all_edges": 30,
+      "labeled_edges": 11,
+      "holdout_train_edges": 4,
+      "holdout_train_groups": 4,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "9": {
+      "all_edges": 123,
+      "labeled_edges": 34,
+      "holdout_train_edges": 17,
+      "holdout_train_groups": 16,
+      "support": "limited_observed_support"
+    },
+    "10": {
+      "all_edges": 63,
+      "labeled_edges": 47,
+      "holdout_train_edges": 37,
+      "holdout_train_groups": 32,
+      "support": "limited_observed_support"
+    },
+    "11": {
+      "all_edges": 65,
+      "labeled_edges": 50,
+      "holdout_train_edges": 34,
+      "holdout_train_groups": 27,
+      "support": "limited_observed_support"
+    },
+    "12": {
+      "all_edges": 6,
+      "labeled_edges": 0,
+      "holdout_train_edges": 0,
+      "holdout_train_groups": 0,
+      "support": "OOD_or_insufficient_evidence"
+    },
+    "13": {
+      "all_edges": 75,
+      "labeled_edges": 30,
+      "holdout_train_edges": 18,
+      "holdout_train_groups": 16,
+      "support": "limited_observed_support"
+    },
+    "14": {
+      "all_edges": 59,
+      "labeled_edges": 32,
+      "holdout_train_edges": 22,
+      "holdout_train_groups": 21,
+      "support": "limited_observed_support"
+    },
+    "15": {
+      "all_edges": 45,
+      "labeled_edges": 25,
+      "holdout_train_edges": 15,
+      "holdout_train_groups": 12,
+      "support": "limited_observed_support"
+    }
+  },
+  "location_grid_definition": "Diagnostic-only 4x4 equal lon/lat cells; cell=y*4+x, origin southwest. All cells include water if present.",
+  "length_bin_support": {
+    "le50m": {
+      "all_edges": 122,
+      "labeled_edges": 30,
+      "holdout_train_edges": 17
+    },
+    "gt50_le150m": {
+      "all_edges": 600,
+      "labeled_edges": 345,
+      "holdout_train_edges": 223
+    },
+    "gt150_le300m": {
+      "all_edges": 306,
+      "labeled_edges": 143,
+      "holdout_train_edges": 104
+    },
+    "gt300m": {
+      "all_edges": 40,
+      "labeled_edges": 20,
+      "holdout_train_edges": 12
+    }
+  },
+  "ood_location_edges": 36,
+  "ood_road_class_edges": 178,
+  "outside_labeled_feature_range_edges": 96,
+  "ood_policy": "A single model still predicts every fully featured edge, accompanied by support flags. Flags are not calibrated uncertainty; they never substitute another speed.",
+  "time_policy": "Source day/hour interpreted as NYC local civil time; 2019-03-10 02:00 is nonexistent and excluded. Final four local hours of March 11 fall outside the acquired UTC history window and are quarantined. NPZ has no epochs; confirm upstream timezone before production training.",
+  "limitations": [
+    "2019 observed speeds with present OSM features are a historical experiment, not proof of current traffic accuracy. Taxi 2016 labels are not pooled.",
+    "Conservative corridor grouping reduces leakage but can produce imbalanced holdouts and fewer independent groups.",
+    "Unlabeled groups with poor class/location/length support remain OOD regardless of model being able to output a speed.",
+    "Only 11 days: insufficient evidence for seasonality, holidays or long-term deployment. License remains upstream CC BY-NC / OSM ODbL.",
+    "Observed hourly mean speed is not an instantaneous traversal speed. length/predicted_speed yields estimated edge seconds, not directly observed simulator actual time."
+  ],
+  "immutable_input_hashes": {
+    "data\\taxi\\train.parquet": "6a264996c02094eef53a73fc3c95a71970ef43a131e27b837d4e57f27d532f03",
+    "data\\taxi\\val.parquet": "adfc1d7a9fc0aeb4d430005d2e911e5623b5a539bc1e0d4cdfb5eecf8f113fb8",
+    "data\\taxi\\test.parquet": "5c3577f2c8038d8918e173e1574e956fea485c1becc2686d699044f3052dacb8",
+    "config\\road.json": "5bd1a9ab45c86092589d80d5f6fc9346c40a564792c0c7a3b64a70ed56c028bb",
+    "config\\taxi.json": "3948afb858107ef2e4ec02d5a4e124cccd6a12ec333afd5e6aacaf191818ea8d",
+    "data\\road\\manhattan_working.graphml": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "data\\road\\manhattan.graphml": "7d01e77c9829d925653c8778b2d4ec3f984a31d1fc62bb5d3a82ef54af5ffd67",
+    "data\\road\\metadata.json": "4885e917815390c1b69cd43c8c00518c43e01e300fb95fe5ec064e23b3a790dd",
+    "ml/preprocess.py": "56a5ec55f63dea3b05d88e4469cd10ddb94aa26edb9f0fcad09108459aa3156e",
+    "requirements.lock.txt": "2987ea9d5f0db7304959b8da42b88ba329c778317492f924699f46433e20e39f",
+    "data/taxi/metadata.json": "976d359ec2fbe3dcd80ecf9e104c2304f207f987540f16f7657e0e99e1ffc67f",
+    "data\\taxi\\raw\\train.csv": "fc8c777a4ab99a362d8b6b6f2038ff8a2c4625b9593248a47352d0d26fa99927",
+    "ml/train_eta.py": "35dd3ec809d2488fd1b7553e543d56600b3a157a8fe2d381cf73889d25dcf04f",
+    "ml/eta.py": "ef51fd97bdb2fa2ba461ad1f894e629ec5671111aac6cf3fc4919ff4cb8c5e5d",
+    "config/eta.json": "6559fdf299221523b15d24a37e22c41b50d3e9b3eaaf2c4470ffec514b15fd5c",
+    "requirements-eta.txt": "97dfad88c104ab744e5258aeb67ebc60a4b719a69b4743fd8612c4ea053c8c9c",
+    "ml/artifacts/eta_lightgbm.txt": "2cf9384ca282e799a799f9419ac894cf2004f0dd75ec3d40f981ce80e4144880",
+    "ml/artifacts/eta_metrics.json": "1e0b86a8a557f863165da38f20759f99b5acaed2fdbed4f27caf9a56fea7c4d9"
+  },
+  "source_sha256": {
+    "data\\uber_movement\\feasibility\\road.csv": "c37b6ddedb05cf094490e8216c90c91c66708083652063566de461aaa7f9a853",
+    "data\\uber_movement\\feasibility\\hourly_speed_mat_2019_3.npz": "f11736f09e57cdfb541db07d8a1f582f0815d0cef96b99daec53d3e91f220d51",
+    "config\\edge_speed.json": "9db9c49b1ed27b8e3d48eef6b702d4dcdc615bcd21af334f877338c241009532",
+    "ml\\prepare_edge_speed.py": "a33aa50981d28fffbef4305689439008dc01d7a58384be506214c67c1abfc0d7",
+    "ml\\fetch_edge_history.py": "bf6bdc61681786bd56bd83bdebba6a680c7f0b413e361a1cdccce3f701219d91"
+  },
+  "history_manifest_sha256": "d2772d477ea4a97bf3e76da58f6bf8a038aae964c0767a4b37484ec094ef0288",
+  "output_sha256": {
+    "edge_features.parquet": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "mapping.parquet": "163118a26c93e41e2870ea05fe1d69a81081b50141fbd77e95813e2940fd572e",
+    "observations.parquet": "e1493f21f1dfaad91dfaa714cd2431f32599464146487ae47a8ee81814b7b745",
+    "temporal_slots.parquet": "4e73c9661541c4c5e7bb08bf4ae1d2021f57b6254378a993f192b442a10d9aea"
+  }
+}

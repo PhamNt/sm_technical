@@ -1,0 +1,2207 @@
+{
+  "demo": {
+    "scenario_id": "scripted_demo",
+    "clock": "2019-03-04T12:00:00-05:00",
+    "kpi": {
+      "total_tasks": 5,
+      "released_tasks": 4,
+      "completed_tasks": 4,
+      "unreleased_tasks": 1,
+      "released_uncompleted_tasks": 0,
+      "unserved_tasks": 0,
+      "on_time_completed_tasks": 3,
+      "late_completed_tasks": 1,
+      "total_lateness_seconds": 577.723503,
+      "total_predicted_travel_seconds": 3014.283219847621,
+      "total_simulated_actual_travel_seconds": 3088.843770999999,
+      "total_travel_distance_m": 15212.525653781177,
+      "committed_predicted_leg_seconds": 3014.2832198476212,
+      "number_of_trips": 3,
+      "completed_trips": 3,
+      "unfinished_trips": 0,
+      "waiting_seconds": 854.7289670000002,
+      "picked_quantity": 14,
+      "delivered_quantity": 14,
+      "onboard_quantity": 0,
+      "planner_runtime_seconds": null,
+      "objective_lex_U_L_T": [
+        0,
+        577.723503,
+        3088.843770999999
+      ],
+      "comparison_horizon": "2019-03-04T12:00:00-05:00",
+      "finished": true,
+      "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+    },
+    "events": [
+      {
+        "index": 0,
+        "time": "2019-03-04T08:00:00-05:00",
+        "elapsed_seconds": 0.0,
+        "event": "TASK_RELEASED",
+        "task_id": "demo_1",
+        "shop_id": "shop_01",
+        "quantity": 3
+      },
+      {
+        "index": 1,
+        "time": "2019-03-04T08:00:00-05:00",
+        "elapsed_seconds": 0.0,
+        "event": "TASK_RELEASED",
+        "task_id": "demo_2",
+        "shop_id": "shop_01",
+        "quantity": 4
+      },
+      {
+        "index": 2,
+        "time": "2019-03-04T08:00:00-05:00",
+        "elapsed_seconds": 0.0,
+        "event": "SHIPPER_DEPARTED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "destination": "shop_01",
+        "predicted_travel_time_seconds": 561.5833585247559,
+        "snapshot_id": "a98f9dcfe817486203bbcf220a7e184b9fc467da809fb0d73f563f9a5fa3e3d7"
+      },
+      {
+        "index": 3,
+        "time": "2019-03-04T08:00:17.376480-05:00",
+        "elapsed_seconds": 17.37648,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42435642,
+          42435644,
+          0
+        ],
+        "actual_travel_seconds": 17.37648
+      },
+      {
+        "index": 4,
+        "time": "2019-03-04T08:01:04.579631-05:00",
+        "elapsed_seconds": 64.579631,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42435644,
+          42437654,
+          0
+        ],
+        "actual_travel_seconds": 47.203151000000005
+      },
+      {
+        "index": 5,
+        "time": "2019-03-04T08:01:26.076889-05:00",
+        "elapsed_seconds": 86.076889,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42437654,
+          4461990857,
+          0
+        ],
+        "actual_travel_seconds": 21.497257999999988
+      },
+      {
+        "index": 6,
+        "time": "2019-03-04T08:01:43.220877-05:00",
+        "elapsed_seconds": 103.220877,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4461990857,
+          42439440,
+          0
+        ],
+        "actual_travel_seconds": 17.143988000000007
+      },
+      {
+        "index": 7,
+        "time": "2019-03-04T08:02:58.463893-05:00",
+        "elapsed_seconds": 178.463893,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42439440,
+          42430295,
+          0
+        ],
+        "actual_travel_seconds": 75.24301600000001
+      },
+      {
+        "index": 8,
+        "time": "2019-03-04T08:03:15.104492-05:00",
+        "elapsed_seconds": 195.104492,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42430295,
+          6223969260,
+          0
+        ],
+        "actual_travel_seconds": 16.64059899999998
+      },
+      {
+        "index": 9,
+        "time": "2019-03-04T08:04:04.403703-05:00",
+        "elapsed_seconds": 244.403703,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          6223969260,
+          42428232,
+          0
+        ],
+        "actual_travel_seconds": 49.299211000000014
+      },
+      {
+        "index": 10,
+        "time": "2019-03-04T08:04:48.396013-05:00",
+        "elapsed_seconds": 288.396013,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42428232,
+          42428227,
+          0
+        ],
+        "actual_travel_seconds": 43.992309999999975
+      },
+      {
+        "index": 11,
+        "time": "2019-03-04T08:05:38.341171-05:00",
+        "elapsed_seconds": 338.341171,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42428227,
+          42427787,
+          0
+        ],
+        "actual_travel_seconds": 49.94515799999999
+      },
+      {
+        "index": 12,
+        "time": "2019-03-04T08:06:28.057455-05:00",
+        "elapsed_seconds": 388.057455,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42427787,
+          42428223,
+          0
+        ],
+        "actual_travel_seconds": 49.71628400000003
+      },
+      {
+        "index": 13,
+        "time": "2019-03-04T08:07:05.654653-05:00",
+        "elapsed_seconds": 425.654653,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42428223,
+          42438544,
+          0
+        ],
+        "actual_travel_seconds": 37.59719799999999
+      },
+      {
+        "index": 14,
+        "time": "2019-03-04T08:07:50.388251-05:00",
+        "elapsed_seconds": 470.388251,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42438544,
+          42445888,
+          0
+        ],
+        "actual_travel_seconds": 44.73359800000003
+      },
+      {
+        "index": 15,
+        "time": "2019-03-04T08:08:34.237389-05:00",
+        "elapsed_seconds": 514.237389,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42445888,
+          4597668030,
+          0
+        ],
+        "actual_travel_seconds": 43.84913799999998
+      },
+      {
+        "index": 16,
+        "time": "2019-03-04T08:08:48.403159-05:00",
+        "elapsed_seconds": 528.403159,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4597668030,
+          4597668031,
+          0
+        ],
+        "actual_travel_seconds": 14.165769999999952
+      },
+      {
+        "index": 17,
+        "time": "2019-03-04T08:09:04.005950-05:00",
+        "elapsed_seconds": 544.00595,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4597668031,
+          4597668032,
+          0
+        ],
+        "actual_travel_seconds": 15.602791000000025
+      },
+      {
+        "index": 18,
+        "time": "2019-03-04T08:09:07.386204-05:00",
+        "elapsed_seconds": 547.386204,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4597668032,
+          42429888,
+          0
+        ],
+        "actual_travel_seconds": 3.3802540000000363
+      },
+      {
+        "index": 19,
+        "time": "2019-03-04T08:09:48.597758-05:00",
+        "elapsed_seconds": 588.597758,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429888,
+          42429890,
+          0
+        ],
+        "actual_travel_seconds": 41.21155399999998
+      },
+      {
+        "index": 20,
+        "time": "2019-03-04T08:10:23.936093-05:00",
+        "elapsed_seconds": 623.936093,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429890,
+          42429896,
+          0
+        ],
+        "actual_travel_seconds": 35.33833500000003
+      },
+      {
+        "index": 21,
+        "time": "2019-03-04T08:11:25.266098-05:00",
+        "elapsed_seconds": 685.266098,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429896,
+          42429900,
+          0
+        ],
+        "actual_travel_seconds": 61.33000500000003
+      },
+      {
+        "index": 22,
+        "time": "2019-03-04T08:11:56.587540-05:00",
+        "elapsed_seconds": 716.58754,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429900,
+          42429910,
+          0
+        ],
+        "actual_travel_seconds": 31.321441999999934
+      },
+      {
+        "index": 23,
+        "time": "2019-03-04T08:12:22.711607-05:00",
+        "elapsed_seconds": 742.711607,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429910,
+          42429918,
+          0
+        ],
+        "actual_travel_seconds": 26.124066999999968
+      },
+      {
+        "index": 24,
+        "time": "2019-03-04T08:12:22.711607-05:00",
+        "elapsed_seconds": 742.711607,
+        "event": "SHIPPER_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "location_id": "shop_01"
+      },
+      {
+        "index": 25,
+        "time": "2019-03-04T08:20:00-05:00",
+        "elapsed_seconds": 1200.0,
+        "event": "PICKUP_STARTED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "task_ids": [
+          "demo_1",
+          "demo_2"
+        ],
+        "waiting_seconds": 457.28839300000004
+      },
+      {
+        "index": 26,
+        "time": "2019-03-04T08:22:45-05:00",
+        "elapsed_seconds": 1365.0,
+        "event": "PICKUP_COMPLETED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "task_ids": [
+          "demo_1",
+          "demo_2"
+        ],
+        "quantity": 7
+      },
+      {
+        "index": 27,
+        "time": "2019-03-04T08:22:45-05:00",
+        "elapsed_seconds": 1365.0,
+        "event": "SHIPPER_DEPARTED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "destination": "depot",
+        "predicted_travel_time_seconds": 584.0394393976512,
+        "snapshot_id": "eef41f46f94814c49c872ac8912f36d5b9e82982641243c6f784a04b63aec024"
+      },
+      {
+        "index": 28,
+        "time": "2019-03-04T08:23:09.062279-05:00",
+        "elapsed_seconds": 1389.062279,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429918,
+          42429910,
+          0
+        ],
+        "actual_travel_seconds": 24.06227899999999
+      },
+      {
+        "index": 29,
+        "time": "2019-03-04T08:23:45.729291-05:00",
+        "elapsed_seconds": 1425.729291,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429910,
+          42429900,
+          0
+        ],
+        "actual_travel_seconds": 36.66701200000011
+      },
+      {
+        "index": 30,
+        "time": "2019-03-04T08:23:57.498986-05:00",
+        "elapsed_seconds": 1437.498986,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429900,
+          42442891,
+          0
+        ],
+        "actual_travel_seconds": 11.769694999999956
+      },
+      {
+        "index": 31,
+        "time": "2019-03-04T08:25:01.586859-05:00",
+        "elapsed_seconds": 1501.586859,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42442891,
+          4138911201,
+          0
+        ],
+        "actual_travel_seconds": 64.08787299999995
+      },
+      {
+        "index": 32,
+        "time": "2019-03-04T08:25:14.116833-05:00",
+        "elapsed_seconds": 1514.116833,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4138911201,
+          42429896,
+          0
+        ],
+        "actual_travel_seconds": 12.529974000000038
+      },
+      {
+        "index": 33,
+        "time": "2019-03-04T08:25:25.374087-05:00",
+        "elapsed_seconds": 1525.374087,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42429896,
+          42449918,
+          0
+        ],
+        "actual_travel_seconds": 11.257253999999875
+      },
+      {
+        "index": 34,
+        "time": "2019-03-04T08:26:09.543735-05:00",
+        "elapsed_seconds": 1569.543735,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42449918,
+          42446932,
+          0
+        ],
+        "actual_travel_seconds": 44.16964800000005
+      },
+      {
+        "index": 35,
+        "time": "2019-03-04T08:26:51.729868-05:00",
+        "elapsed_seconds": 1611.729868,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42446932,
+          42454522,
+          0
+        ],
+        "actual_travel_seconds": 42.18613299999993
+      },
+      {
+        "index": 36,
+        "time": "2019-03-04T08:26:55.282432-05:00",
+        "elapsed_seconds": 1615.282432,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42454522,
+          4597668031,
+          0
+        ],
+        "actual_travel_seconds": 3.552564000000075
+      },
+      {
+        "index": 37,
+        "time": "2019-03-04T08:27:41.159822-05:00",
+        "elapsed_seconds": 1661.159822,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4597668031,
+          42445885,
+          0
+        ],
+        "actual_travel_seconds": 45.877390000000105
+      },
+      {
+        "index": 38,
+        "time": "2019-03-04T08:28:21.233788-05:00",
+        "elapsed_seconds": 1701.233788,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42445885,
+          42434800,
+          0
+        ],
+        "actual_travel_seconds": 40.07396599999993
+      },
+      {
+        "index": 39,
+        "time": "2019-03-04T08:28:48.746431-05:00",
+        "elapsed_seconds": 1728.746431,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42434800,
+          42428220,
+          0
+        ],
+        "actual_travel_seconds": 27.512643000000025
+      },
+      {
+        "index": 40,
+        "time": "2019-03-04T08:29:38.110244-05:00",
+        "elapsed_seconds": 1778.110244,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42428220,
+          42430279,
+          0
+        ],
+        "actual_travel_seconds": 49.363812999999936
+      },
+      {
+        "index": 41,
+        "time": "2019-03-04T08:31:14.089259-05:00",
+        "elapsed_seconds": 1874.089259,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42430279,
+          42434807,
+          0
+        ],
+        "actual_travel_seconds": 95.97901500000012
+      },
+      {
+        "index": 42,
+        "time": "2019-03-04T08:32:53.212046-05:00",
+        "elapsed_seconds": 1973.212046,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42434807,
+          42434810,
+          0
+        ],
+        "actual_travel_seconds": 99.12278700000002
+      },
+      {
+        "index": 43,
+        "time": "2019-03-04T08:33:10.089271-05:00",
+        "elapsed_seconds": 1990.089271,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42434810,
+          42435633,
+          0
+        ],
+        "actual_travel_seconds": 16.877224999999953
+      },
+      {
+        "index": 44,
+        "time": "2019-03-04T08:33:29.043074-05:00",
+        "elapsed_seconds": 2009.043074,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42435633,
+          42427812,
+          0
+        ],
+        "actual_travel_seconds": 18.95380299999988
+      },
+      {
+        "index": 45,
+        "time": "2019-03-04T08:33:49.423961-05:00",
+        "elapsed_seconds": 2029.423961,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          42427812,
+          4443775464,
+          0
+        ],
+        "actual_travel_seconds": 20.38088700000003
+      },
+      {
+        "index": 46,
+        "time": "2019-03-04T08:34:09.887517-05:00",
+        "elapsed_seconds": 2049.887517,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4443775464,
+          4443775465,
+          0
+        ],
+        "actual_travel_seconds": 20.463556000000153
+      },
+      {
+        "index": 47,
+        "time": "2019-03-04T08:34:44.375945-05:00",
+        "elapsed_seconds": 2084.375945,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "edge": [
+          4443775465,
+          42435642,
+          0
+        ],
+        "actual_travel_seconds": 34.48842799999966
+      },
+      {
+        "index": 48,
+        "time": "2019-03-04T08:34:44.375945-05:00",
+        "elapsed_seconds": 2084.375945,
+        "event": "DEPOT_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "current_load": 7
+      },
+      {
+        "index": 49,
+        "time": "2019-03-04T08:37:19.375945-05:00",
+        "elapsed_seconds": 2239.375945,
+        "event": "UNLOAD_COMPLETED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0001",
+        "quantity": 7
+      },
+      {
+        "index": 50,
+        "time": "2019-03-04T09:00:00-05:00",
+        "elapsed_seconds": 3600.0,
+        "event": "TASK_RELEASED",
+        "task_id": "demo_3",
+        "shop_id": "shop_03",
+        "quantity": 5
+      },
+      {
+        "index": 51,
+        "time": "2019-03-04T09:30:00-05:00",
+        "elapsed_seconds": 5400.0,
+        "event": "SHIPPER_DEPARTED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "destination": "shop_03",
+        "predicted_travel_time_seconds": 444.64932309902235,
+        "snapshot_id": "d63146106708ba15e370f1542c0fb8c156bde38ec2e3c10368727f3d3d407b0a"
+      },
+      {
+        "index": 52,
+        "time": "2019-03-04T09:30:20.988335-05:00",
+        "elapsed_seconds": 5420.988335,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435642,
+          42435644,
+          0
+        ],
+        "actual_travel_seconds": 20.988335000000006
+      },
+      {
+        "index": 53,
+        "time": "2019-03-04T09:30:35.043617-05:00",
+        "elapsed_seconds": 5435.043617,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435644,
+          42435645,
+          0
+        ],
+        "actual_travel_seconds": 14.055282000000261
+      },
+      {
+        "index": 54,
+        "time": "2019-03-04T09:30:50.721429-05:00",
+        "elapsed_seconds": 5450.721429,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435645,
+          42435646,
+          0
+        ],
+        "actual_travel_seconds": 15.677811999999903
+      },
+      {
+        "index": 55,
+        "time": "2019-03-04T09:31:07.813618-05:00",
+        "elapsed_seconds": 5467.813618,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435646,
+          42435650,
+          0
+        ],
+        "actual_travel_seconds": 17.092188999999962
+      },
+      {
+        "index": 56,
+        "time": "2019-03-04T09:31:22.172051-05:00",
+        "elapsed_seconds": 5482.172051,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435650,
+          42433620,
+          0
+        ],
+        "actual_travel_seconds": 14.358432999999422
+      },
+      {
+        "index": 57,
+        "time": "2019-03-04T09:31:35.512612-05:00",
+        "elapsed_seconds": 5495.512612,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42433620,
+          42435654,
+          0
+        ],
+        "actual_travel_seconds": 13.34056100000089
+      },
+      {
+        "index": 58,
+        "time": "2019-03-04T09:31:49.599190-05:00",
+        "elapsed_seconds": 5509.59919,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435654,
+          42435657,
+          0
+        ],
+        "actual_travel_seconds": 14.086577999999463
+      },
+      {
+        "index": 59,
+        "time": "2019-03-04T09:32:05.632889-05:00",
+        "elapsed_seconds": 5525.632889,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435657,
+          42435660,
+          0
+        ],
+        "actual_travel_seconds": 16.033699000000524
+      },
+      {
+        "index": 60,
+        "time": "2019-03-04T09:32:22.225567-05:00",
+        "elapsed_seconds": 5542.225567,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435660,
+          42435663,
+          0
+        ],
+        "actual_travel_seconds": 16.592677999999978
+      },
+      {
+        "index": 61,
+        "time": "2019-03-04T09:32:39.958068-05:00",
+        "elapsed_seconds": 5559.958068,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435663,
+          5849918504,
+          0
+        ],
+        "actual_travel_seconds": 17.732500999999502
+      },
+      {
+        "index": 62,
+        "time": "2019-03-04T09:32:53.008168-05:00",
+        "elapsed_seconds": 5573.008168,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          5849918504,
+          42435671,
+          0
+        ],
+        "actual_travel_seconds": 13.050100000000384
+      },
+      {
+        "index": 63,
+        "time": "2019-03-04T09:33:08.775258-05:00",
+        "elapsed_seconds": 5588.775258,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435671,
+          42432700,
+          0
+        ],
+        "actual_travel_seconds": 15.76708999999937
+      },
+      {
+        "index": 64,
+        "time": "2019-03-04T09:33:27.375704-05:00",
+        "elapsed_seconds": 5607.375704,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42432700,
+          42435675,
+          0
+        ],
+        "actual_travel_seconds": 18.600446000000375
+      },
+      {
+        "index": 65,
+        "time": "2019-03-04T09:34:37.674583-05:00",
+        "elapsed_seconds": 5677.674583,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435675,
+          42439990,
+          0
+        ],
+        "actual_travel_seconds": 70.29887899999994
+      },
+      {
+        "index": 66,
+        "time": "2019-03-04T09:35:54.549207-05:00",
+        "elapsed_seconds": 5754.549207,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439990,
+          42430347,
+          0
+        ],
+        "actual_travel_seconds": 76.87462400000004
+      },
+      {
+        "index": 67,
+        "time": "2019-03-04T09:36:15.680025-05:00",
+        "elapsed_seconds": 5775.680025,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430347,
+          42430350,
+          0
+        ],
+        "actual_travel_seconds": 21.130817999999636
+      },
+      {
+        "index": 68,
+        "time": "2019-03-04T09:36:32.676315-05:00",
+        "elapsed_seconds": 5792.676315,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430350,
+          42430352,
+          0
+        ],
+        "actual_travel_seconds": 16.996290000000045
+      },
+      {
+        "index": 69,
+        "time": "2019-03-04T09:36:48.947967-05:00",
+        "elapsed_seconds": 5808.947967,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430352,
+          42430356,
+          0
+        ],
+        "actual_travel_seconds": 16.27165200000036
+      },
+      {
+        "index": 70,
+        "time": "2019-03-04T09:37:04.801076-05:00",
+        "elapsed_seconds": 5824.801076,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430356,
+          42430358,
+          0
+        ],
+        "actual_travel_seconds": 15.853108999999677
+      },
+      {
+        "index": 71,
+        "time": "2019-03-04T09:37:19.287206-05:00",
+        "elapsed_seconds": 5839.287206,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430358,
+          42430361,
+          0
+        ],
+        "actual_travel_seconds": 14.48613000000023
+      },
+      {
+        "index": 72,
+        "time": "2019-03-04T09:37:33.507454-05:00",
+        "elapsed_seconds": 5853.507454,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430361,
+          42430363,
+          0
+        ],
+        "actual_travel_seconds": 14.220247999999629
+      },
+      {
+        "index": 73,
+        "time": "2019-03-04T09:37:51.059897-05:00",
+        "elapsed_seconds": 5871.059897,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430363,
+          42430367,
+          0
+        ],
+        "actual_travel_seconds": 17.552443000000494
+      },
+      {
+        "index": 74,
+        "time": "2019-03-04T09:38:08.014623-05:00",
+        "elapsed_seconds": 5888.014623,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430367,
+          42430371,
+          0
+        ],
+        "actual_travel_seconds": 16.954725999999937
+      },
+      {
+        "index": 75,
+        "time": "2019-03-04T09:38:22.559426-05:00",
+        "elapsed_seconds": 5902.559426,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430371,
+          42430375,
+          0
+        ],
+        "actual_travel_seconds": 14.544802999999774
+      },
+      {
+        "index": 76,
+        "time": "2019-03-04T09:38:22.559426-05:00",
+        "elapsed_seconds": 5902.559426,
+        "event": "SHIPPER_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "location_id": "shop_03"
+      },
+      {
+        "index": 77,
+        "time": "2019-03-04T09:45:00-05:00",
+        "elapsed_seconds": 6300.0,
+        "event": "PICKUP_STARTED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "task_ids": [
+          "demo_3"
+        ],
+        "waiting_seconds": 397.4405740000002
+      },
+      {
+        "index": 78,
+        "time": "2019-03-04T09:47:15-05:00",
+        "elapsed_seconds": 6435.0,
+        "event": "PICKUP_COMPLETED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "task_ids": [
+          "demo_3"
+        ],
+        "quantity": 5
+      },
+      {
+        "index": 79,
+        "time": "2019-03-04T09:47:15-05:00",
+        "elapsed_seconds": 6435.0,
+        "event": "SHIPPER_DEPARTED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "destination": "depot",
+        "predicted_travel_time_seconds": 518.7670442456076,
+        "snapshot_id": "3318c8f9c741cf6ed1f75a6a1295c4f5924d03c2a06a0df2a8e769223fa31584"
+      },
+      {
+        "index": 80,
+        "time": "2019-03-04T09:48:42.645397-05:00",
+        "elapsed_seconds": 6522.645397,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42430375,
+          42440020,
+          0
+        ],
+        "actual_travel_seconds": 87.64539700000023
+      },
+      {
+        "index": 81,
+        "time": "2019-03-04T09:49:01.127140-05:00",
+        "elapsed_seconds": 6541.12714,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42440020,
+          42440015,
+          0
+        ],
+        "actual_travel_seconds": 18.48174299999937
+      },
+      {
+        "index": 82,
+        "time": "2019-03-04T09:49:22.267150-05:00",
+        "elapsed_seconds": 6562.26715,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42440015,
+          42440012,
+          0
+        ],
+        "actual_travel_seconds": 21.140010000000075
+      },
+      {
+        "index": 83,
+        "time": "2019-03-04T09:49:40.374179-05:00",
+        "elapsed_seconds": 6580.374179,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42440012,
+          42440009,
+          0
+        ],
+        "actual_travel_seconds": 18.107029000000693
+      },
+      {
+        "index": 84,
+        "time": "2019-03-04T09:50:00.053146-05:00",
+        "elapsed_seconds": 6600.053146,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42440009,
+          42440004,
+          0
+        ],
+        "actual_travel_seconds": 19.67896699999983
+      },
+      {
+        "index": 85,
+        "time": "2019-03-04T09:50:20.801790-05:00",
+        "elapsed_seconds": 6620.80179,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42440004,
+          42440001,
+          0
+        ],
+        "actual_travel_seconds": 20.74864400000024
+      },
+      {
+        "index": 86,
+        "time": "2019-03-04T09:50:41.843054-05:00",
+        "elapsed_seconds": 6641.843054,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42440001,
+          42432585,
+          0
+        ],
+        "actual_travel_seconds": 21.0412639999995
+      },
+      {
+        "index": 87,
+        "time": "2019-03-04T09:51:01.125795-05:00",
+        "elapsed_seconds": 6661.125795,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42432585,
+          42439996,
+          0
+        ],
+        "actual_travel_seconds": 19.282740999999987
+      },
+      {
+        "index": 88,
+        "time": "2019-03-04T09:51:18.260412-05:00",
+        "elapsed_seconds": 6678.260412,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439996,
+          42439994,
+          0
+        ],
+        "actual_travel_seconds": 17.134616999999707
+      },
+      {
+        "index": 89,
+        "time": "2019-03-04T09:51:37.245706-05:00",
+        "elapsed_seconds": 6697.245706,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439994,
+          42439990,
+          0
+        ],
+        "actual_travel_seconds": 18.985294000000067
+      },
+      {
+        "index": 90,
+        "time": "2019-03-04T09:51:56.314827-05:00",
+        "elapsed_seconds": 6716.314827,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439990,
+          42428297,
+          0
+        ],
+        "actual_travel_seconds": 19.06912100000045
+      },
+      {
+        "index": 91,
+        "time": "2019-03-04T09:52:16.401309-05:00",
+        "elapsed_seconds": 6736.401309,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42428297,
+          42439984,
+          0
+        ],
+        "actual_travel_seconds": 20.086481999999705
+      },
+      {
+        "index": 92,
+        "time": "2019-03-04T09:52:38.946646-05:00",
+        "elapsed_seconds": 6758.946646,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439984,
+          42439981,
+          0
+        ],
+        "actual_travel_seconds": 22.545337000000472
+      },
+      {
+        "index": 93,
+        "time": "2019-03-04T09:52:57.877757-05:00",
+        "elapsed_seconds": 6777.877757,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439981,
+          42437363,
+          0
+        ],
+        "actual_travel_seconds": 18.931110999999873
+      },
+      {
+        "index": 94,
+        "time": "2019-03-04T09:53:18.223899-05:00",
+        "elapsed_seconds": 6798.223899,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42437363,
+          42439972,
+          0
+        ],
+        "actual_travel_seconds": 20.346141999999418
+      },
+      {
+        "index": 95,
+        "time": "2019-03-04T09:53:38.215722-05:00",
+        "elapsed_seconds": 6818.215722,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439972,
+          42439968,
+          0
+        ],
+        "actual_travel_seconds": 19.991823000000295
+      },
+      {
+        "index": 96,
+        "time": "2019-03-04T09:53:55.125961-05:00",
+        "elapsed_seconds": 6835.125961,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439968,
+          42439964,
+          0
+        ],
+        "actual_travel_seconds": 16.91023899999982
+      },
+      {
+        "index": 97,
+        "time": "2019-03-04T09:54:13.307472-05:00",
+        "elapsed_seconds": 6853.307472,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439964,
+          42433611,
+          0
+        ],
+        "actual_travel_seconds": 18.181511000000683
+      },
+      {
+        "index": 98,
+        "time": "2019-03-04T09:54:30.017638-05:00",
+        "elapsed_seconds": 6870.017638,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42433611,
+          42439960,
+          0
+        ],
+        "actual_travel_seconds": 16.710165999999845
+      },
+      {
+        "index": 99,
+        "time": "2019-03-04T09:54:49.625017-05:00",
+        "elapsed_seconds": 6889.625017,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439960,
+          42439955,
+          0
+        ],
+        "actual_travel_seconds": 19.607379000000037
+      },
+      {
+        "index": 100,
+        "time": "2019-03-04T09:55:10.919974-05:00",
+        "elapsed_seconds": 6910.919974,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439955,
+          42439952,
+          0
+        ],
+        "actual_travel_seconds": 21.294957000000068
+      },
+      {
+        "index": 101,
+        "time": "2019-03-04T09:55:36.709523-05:00",
+        "elapsed_seconds": 6936.709523,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439952,
+          42437654,
+          0
+        ],
+        "actual_travel_seconds": 25.78954900000008
+      },
+      {
+        "index": 102,
+        "time": "2019-03-04T09:56:05.887800-05:00",
+        "elapsed_seconds": 6965.8878,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42437654,
+          4461990857,
+          0
+        ],
+        "actual_travel_seconds": 29.17827699999998
+      },
+      {
+        "index": 103,
+        "time": "2019-03-04T09:56:29.157374-05:00",
+        "elapsed_seconds": 6989.157374,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          4461990857,
+          42439440,
+          0
+        ],
+        "actual_travel_seconds": 23.26957399999992
+      },
+      {
+        "index": 104,
+        "time": "2019-03-04T09:56:52.823323-05:00",
+        "elapsed_seconds": 7012.823323,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42439440,
+          42435422,
+          0
+        ],
+        "actual_travel_seconds": 23.665948999999273
+      },
+      {
+        "index": 105,
+        "time": "2019-03-04T09:58:13.165636-05:00",
+        "elapsed_seconds": 7093.165636,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          42435422,
+          4443775465,
+          0
+        ],
+        "actual_travel_seconds": 80.3423130000001
+      },
+      {
+        "index": 106,
+        "time": "2019-03-04T09:58:50.414401-05:00",
+        "elapsed_seconds": 7130.414401,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "edge": [
+          4443775465,
+          42435642,
+          0
+        ],
+        "actual_travel_seconds": 37.248765000000276
+      },
+      {
+        "index": 107,
+        "time": "2019-03-04T09:58:50.414401-05:00",
+        "elapsed_seconds": 7130.414401,
+        "event": "DEPOT_ARRIVED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "current_load": 5
+      },
+      {
+        "index": 108,
+        "time": "2019-03-04T10:01:15.414401-05:00",
+        "elapsed_seconds": 7275.414401,
+        "event": "UNLOAD_COMPLETED",
+        "shipper_id": "shipper_1",
+        "trip_id": "trip_0002",
+        "quantity": 5
+      },
+      {
+        "index": 109,
+        "time": "2019-03-04T10:15:00-05:00",
+        "elapsed_seconds": 8100.0,
+        "event": "TASK_RELEASED",
+        "task_id": "demo_4",
+        "shop_id": "shop_04",
+        "quantity": 2
+      },
+      {
+        "index": 110,
+        "time": "2019-03-04T10:30:00-05:00",
+        "elapsed_seconds": 9000.0,
+        "event": "SHIPPER_DEPARTED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "destination": "shop_04",
+        "predicted_travel_time_seconds": 399.59321532761317,
+        "snapshot_id": "ddd99f6d5940a92e816020c4c2c151d54f32f9f1c42bd2cd7af800c872de25b4"
+      },
+      {
+        "index": 111,
+        "time": "2019-03-04T10:30:10.888754-05:00",
+        "elapsed_seconds": 9010.888754,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          42435642,
+          42435644,
+          0
+        ],
+        "actual_travel_seconds": 10.888753999999608
+      },
+      {
+        "index": 112,
+        "time": "2019-03-04T10:30:42.017112-05:00",
+        "elapsed_seconds": 9042.017112,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          42435644,
+          42437663,
+          0
+        ],
+        "actual_travel_seconds": 31.128357999999935
+      },
+      {
+        "index": 113,
+        "time": "2019-03-04T10:30:55.889527-05:00",
+        "elapsed_seconds": 9055.889527,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          42437663,
+          42434427,
+          0
+        ],
+        "actual_travel_seconds": 13.872414999999819
+      },
+      {
+        "index": 114,
+        "time": "2019-03-04T10:31:00.327108-05:00",
+        "elapsed_seconds": 9060.327108,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          42434427,
+          9971300853,
+          0
+        ],
+        "actual_travel_seconds": 4.4375810000001366
+      },
+      {
+        "index": 115,
+        "time": "2019-03-04T10:31:04.982894-05:00",
+        "elapsed_seconds": 9064.982894,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          9971300853,
+          7037071175,
+          0
+        ],
+        "actual_travel_seconds": 4.6557860000011715
+      },
+      {
+        "index": 116,
+        "time": "2019-03-04T10:31:13.771398-05:00",
+        "elapsed_seconds": 9073.771398,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          7037071175,
+          427842070,
+          0
+        ],
+        "actual_travel_seconds": 8.788504000000103
+      },
+      {
+        "index": 117,
+        "time": "2019-03-04T10:31:18.093628-05:00",
+        "elapsed_seconds": 9078.093628,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427842070,
+          427842069,
+          0
+        ],
+        "actual_travel_seconds": 4.322229999999763
+      },
+      {
+        "index": 118,
+        "time": "2019-03-04T10:31:29.203178-05:00",
+        "elapsed_seconds": 9089.203178,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427842069,
+          427840967,
+          0
+        ],
+        "actual_travel_seconds": 11.109549999999217
+      },
+      {
+        "index": 119,
+        "time": "2019-03-04T10:31:30.940383-05:00",
+        "elapsed_seconds": 9090.940383,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427840967,
+          427840965,
+          0
+        ],
+        "actual_travel_seconds": 1.7372049999994488
+      },
+      {
+        "index": 120,
+        "time": "2019-03-04T10:31:33.034430-05:00",
+        "elapsed_seconds": 9093.03443,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427840965,
+          427841023,
+          0
+        ],
+        "actual_travel_seconds": 2.0940470000005007
+      },
+      {
+        "index": 121,
+        "time": "2019-03-04T10:31:43.367691-05:00",
+        "elapsed_seconds": 9103.367691,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841023,
+          427841011,
+          0
+        ],
+        "actual_travel_seconds": 10.333260999999766
+      },
+      {
+        "index": 122,
+        "time": "2019-03-04T10:33:07.723503-05:00",
+        "elapsed_seconds": 9187.723503,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841011,
+          3276524464,
+          0
+        ],
+        "actual_travel_seconds": 84.35581199999979
+      },
+      {
+        "index": 123,
+        "time": "2019-03-04T10:33:07.723503-05:00",
+        "elapsed_seconds": 9187.723503,
+        "event": "SHIPPER_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "location_id": "shop_04"
+      },
+      {
+        "index": 124,
+        "time": "2019-03-04T10:33:07.723503-05:00",
+        "elapsed_seconds": 9187.723503,
+        "event": "PICKUP_STARTED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "task_ids": [
+          "demo_4"
+        ],
+        "waiting_seconds": 0.0
+      },
+      {
+        "index": 125,
+        "time": "2019-03-04T10:34:37.723503-05:00",
+        "elapsed_seconds": 9277.723503,
+        "event": "PICKUP_COMPLETED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "task_ids": [
+          "demo_4"
+        ],
+        "quantity": 2
+      },
+      {
+        "index": 126,
+        "time": "2019-03-04T10:34:37.723503-05:00",
+        "elapsed_seconds": 9277.723503,
+        "event": "SHIPPER_DEPARTED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "destination": "depot",
+        "predicted_travel_time_seconds": 505.65083925297085,
+        "snapshot_id": "4a176c136797e5a0fad6208ad6e9924adea5277bff68899999eb57d0d7a329d9"
+      },
+      {
+        "index": 127,
+        "time": "2019-03-04T10:36:02.344941-05:00",
+        "elapsed_seconds": 9362.344941,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          3276524464,
+          427841011,
+          0
+        ],
+        "actual_travel_seconds": 84.62143800000013
+      },
+      {
+        "index": 128,
+        "time": "2019-03-04T10:36:11.091462-05:00",
+        "elapsed_seconds": 9371.091462,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841011,
+          427841023,
+          0
+        ],
+        "actual_travel_seconds": 8.74652100000094
+      },
+      {
+        "index": 129,
+        "time": "2019-03-04T10:36:15.107932-05:00",
+        "elapsed_seconds": 9375.107932,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841023,
+          427841034,
+          0
+        ],
+        "actual_travel_seconds": 4.016470000000481
+      },
+      {
+        "index": 130,
+        "time": "2019-03-04T10:36:26.754844-05:00",
+        "elapsed_seconds": 9386.754844,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841034,
+          427841050,
+          0
+        ],
+        "actual_travel_seconds": 11.646911999998338
+      },
+      {
+        "index": 131,
+        "time": "2019-03-04T10:36:29.156070-05:00",
+        "elapsed_seconds": 9389.15607,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841050,
+          427841052,
+          0
+        ],
+        "actual_travel_seconds": 2.4012260000017704
+      },
+      {
+        "index": 132,
+        "time": "2019-03-04T10:36:41.854447-05:00",
+        "elapsed_seconds": 9401.854447,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841052,
+          427841062,
+          0
+        ],
+        "actual_travel_seconds": 12.6983769999988
+      },
+      {
+        "index": 133,
+        "time": "2019-03-04T10:36:48.853962-05:00",
+        "elapsed_seconds": 9408.853962,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841062,
+          427841071,
+          0
+        ],
+        "actual_travel_seconds": 6.999514999999519
+      },
+      {
+        "index": 134,
+        "time": "2019-03-04T10:36:55.078187-05:00",
+        "elapsed_seconds": 9415.078187,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          427841071,
+          61274116,
+          1
+        ],
+        "actual_travel_seconds": 6.224224999999933
+      },
+      {
+        "index": 135,
+        "time": "2019-03-04T10:37:02.862200-05:00",
+        "elapsed_seconds": 9422.8622,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          61274116,
+          42434465,
+          0
+        ],
+        "actual_travel_seconds": 7.784013000000414
+      },
+      {
+        "index": 136,
+        "time": "2019-03-04T10:37:14.239456-05:00",
+        "elapsed_seconds": 9434.239456,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          42434465,
+          42437688,
+          0
+        ],
+        "actual_travel_seconds": 11.377255999999761
+      },
+      {
+        "index": 137,
+        "time": "2019-03-04T10:38:04.549141-05:00",
+        "elapsed_seconds": 9484.549141,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          42437688,
+          4443775464,
+          0
+        ],
+        "actual_travel_seconds": 50.30968500000017
+      },
+      {
+        "index": 138,
+        "time": "2019-03-04T10:38:17.297253-05:00",
+        "elapsed_seconds": 9497.297253,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          4443775464,
+          4443775465,
+          0
+        ],
+        "actual_travel_seconds": 12.748112000001129
+      },
+      {
+        "index": 139,
+        "time": "2019-03-04T10:38:38.782392-05:00",
+        "elapsed_seconds": 9518.782392,
+        "event": "EDGE_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "edge": [
+          4443775465,
+          42435642,
+          0
+        ],
+        "actual_travel_seconds": 21.485138999998526
+      },
+      {
+        "index": 140,
+        "time": "2019-03-04T10:38:38.782392-05:00",
+        "elapsed_seconds": 9518.782392,
+        "event": "DEPOT_ARRIVED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "current_load": 2
+      },
+      {
+        "index": 141,
+        "time": "2019-03-04T10:40:48.782392-05:00",
+        "elapsed_seconds": 9648.782392,
+        "event": "UNLOAD_COMPLETED",
+        "shipper_id": "shipper_2",
+        "trip_id": "trip_0003",
+        "quantity": 2
+      },
+      {
+        "index": 142,
+        "time": "2019-03-04T12:00:00-05:00",
+        "elapsed_seconds": 14400.0,
+        "event": "SIMULATION_FINISHED"
+      }
+    ],
+    "state": {
+      "now": "2019-03-04T12:00:00-05:00",
+      "horizon": "2019-03-04T12:00:00-05:00",
+      "tasks": [
+        {
+          "task_id": "demo_1",
+          "shop_id": "shop_01",
+          "quantity": 3,
+          "release_time": "2019-03-04T08:00:00-05:00",
+          "ready_time": "2019-03-04T08:20:00-05:00",
+          "deadline": "2019-03-04T08:35:00-05:00",
+          "status": "COMPLETED",
+          "assigned_trip": "trip_0001",
+          "picked_quantity": 3,
+          "pickup_completed_at": "2019-03-04T08:22:45-05:00",
+          "serviceable_by_capacity": true
+        },
+        {
+          "task_id": "demo_2",
+          "shop_id": "shop_01",
+          "quantity": 4,
+          "release_time": "2019-03-04T08:00:00-05:00",
+          "ready_time": "2019-03-04T08:10:00-05:00",
+          "deadline": "2019-03-04T08:35:00-05:00",
+          "status": "COMPLETED",
+          "assigned_trip": "trip_0001",
+          "picked_quantity": 4,
+          "pickup_completed_at": "2019-03-04T08:22:45-05:00",
+          "serviceable_by_capacity": true
+        },
+        {
+          "task_id": "demo_3",
+          "shop_id": "shop_03",
+          "quantity": 5,
+          "release_time": "2019-03-04T09:00:00-05:00",
+          "ready_time": "2019-03-04T09:45:00-05:00",
+          "deadline": "2019-03-04T10:15:00-05:00",
+          "status": "COMPLETED",
+          "assigned_trip": "trip_0002",
+          "picked_quantity": 5,
+          "pickup_completed_at": "2019-03-04T09:47:15-05:00",
+          "serviceable_by_capacity": true
+        },
+        {
+          "task_id": "demo_4",
+          "shop_id": "shop_04",
+          "quantity": 2,
+          "release_time": "2019-03-04T10:15:00-05:00",
+          "ready_time": "2019-03-04T10:15:00-05:00",
+          "deadline": "2019-03-04T10:25:00-05:00",
+          "status": "COMPLETED",
+          "assigned_trip": "trip_0003",
+          "picked_quantity": 2,
+          "pickup_completed_at": "2019-03-04T10:34:37.723503-05:00",
+          "serviceable_by_capacity": true
+        }
+      ],
+      "shippers": [
+        {
+          "shipper_id": "shipper_1",
+          "capacity": 10,
+          "current_load": 0,
+          "current_location": "depot",
+          "road_node_id": 42435642,
+          "state": "IDLE",
+          "active_trip": null,
+          "completed_trips": [
+            "trip_0001",
+            "trip_0002"
+          ]
+        },
+        {
+          "shipper_id": "shipper_2",
+          "capacity": 10,
+          "current_load": 0,
+          "current_location": "depot",
+          "road_node_id": 42435642,
+          "state": "IDLE",
+          "active_trip": null,
+          "completed_trips": [
+            "trip_0003"
+          ]
+        },
+        {
+          "shipper_id": "shipper_3",
+          "capacity": 10,
+          "current_load": 0,
+          "current_location": "depot",
+          "road_node_id": 42435642,
+          "state": "IDLE",
+          "active_trip": null,
+          "completed_trips": []
+        },
+        {
+          "shipper_id": "shipper_4",
+          "capacity": 10,
+          "current_load": 0,
+          "current_location": "depot",
+          "road_node_id": 42435642,
+          "state": "IDLE",
+          "active_trip": null,
+          "completed_trips": []
+        }
+      ],
+      "finished": true
+    },
+    "trips": [
+      {
+        "trip_id": "trip_0001",
+        "shipper_id": "shipper_1",
+        "status": "COMPLETED",
+        "return_to_depot": true,
+        "started_at": "2019-03-04T08:00:00-05:00",
+        "completed_at": "2019-03-04T08:37:19.375945-05:00",
+        "committed_predicted_travel_seconds": 1145.6227979224072,
+        "predicted_completed_edges_seconds": 1145.6227979224072,
+        "actual_completed_edges_seconds": 1462.0875519999997,
+        "completed_edges_distance_m": 5177.715671086035,
+        "unloaded_quantity": 7,
+        "stops": [
+          {
+            "location_id": "shop_01",
+            "task_ids": [
+              "demo_1",
+              "demo_2"
+            ],
+            "arrival_time": "2019-03-04T08:12:22.711607-05:00",
+            "service_start_time": "2019-03-04T08:20:00-05:00",
+            "service_end_time": "2019-03-04T08:22:45-05:00"
+          }
+        ]
+      },
+      {
+        "trip_id": "trip_0002",
+        "shipper_id": "shipper_1",
+        "status": "COMPLETED",
+        "return_to_depot": true,
+        "started_at": "2019-03-04T09:30:00-05:00",
+        "completed_at": "2019-03-04T10:01:15.414401-05:00",
+        "committed_predicted_travel_seconds": 963.41636734463,
+        "predicted_completed_edges_seconds": 963.41636734463,
+        "actual_completed_edges_seconds": 1197.9738269999998,
+        "completed_edges_distance_m": 4938.305385927416,
+        "unloaded_quantity": 5,
+        "stops": [
+          {
+            "location_id": "shop_03",
+            "task_ids": [
+              "demo_3"
+            ],
+            "arrival_time": "2019-03-04T09:38:22.559426-05:00",
+            "service_start_time": "2019-03-04T09:45:00-05:00",
+            "service_end_time": "2019-03-04T09:47:15-05:00"
+          }
+        ]
+      },
+      {
+        "trip_id": "trip_0003",
+        "shipper_id": "shipper_2",
+        "status": "COMPLETED",
+        "return_to_depot": true,
+        "started_at": "2019-03-04T10:30:00-05:00",
+        "completed_at": "2019-03-04T10:40:48.782392-05:00",
+        "committed_predicted_travel_seconds": 905.244054580584,
+        "predicted_completed_edges_seconds": 905.2440545805841,
+        "actual_completed_edges_seconds": 428.78239199999916,
+        "completed_edges_distance_m": 5096.504596767724,
+        "unloaded_quantity": 2,
+        "stops": [
+          {
+            "location_id": "shop_04",
+            "task_ids": [
+              "demo_4"
+            ],
+            "arrival_time": "2019-03-04T10:33:07.723503-05:00",
+            "service_start_time": "2019-03-04T10:33:07.723503-05:00",
+            "service_end_time": "2019-03-04T10:34:37.723503-05:00"
+          }
+        ]
+      }
+    ],
+    "traffic_realization_id": "6ac309cf398c8f42e5f5c4925f1b702ae34d00d8e5d39738c04cb0808a83c5da",
+    "traffic_source": "Independent synthetic edge/time field, not observed Manhattan traffic or LightGBM ground truth"
+  },
+  "deterministic_replay_sha256": [
+    "8b9482681aa3639e12383598fd06e56a6f48d4e24a1e468d5a2831e7d3fed65f",
+    "8b9482681aa3639e12383598fd06e56a6f48d4e24a1e468d5a2831e7d3fed65f"
+  ],
+  "identical_replays": true,
+  "generated_scenarios": [
+    {
+      "scenario_id": "load_30",
+      "tasks": 30,
+      "shippers": 4,
+      "traffic_seed": 7301
+    },
+    {
+      "scenario_id": "load_60",
+      "tasks": 60,
+      "shippers": 4,
+      "traffic_seed": 7301
+    },
+    {
+      "scenario_id": "load_100",
+      "tasks": 100,
+      "shippers": 4,
+      "traffic_seed": 7301
+    }
+  ],
+  "traffic_assumptions": {
+    "source": "Explicit synthetic simulation assumptions; no observed traffic claims, no LightGBM outputs and no Uber VAL/TEST calibration",
+    "rationale": "Transparent reference speeds: arterial roads faster than local roads, with independent spatial and temporal variation. Values are illustrative, not legal speed limits or measured Manhattan speeds.",
+    "reference_speed_kmh": {
+      "motorway": 55,
+      "motorway_link": 30,
+      "trunk": 45,
+      "trunk_link": 28,
+      "primary": 28,
+      "primary_link": 22,
+      "secondary": 25,
+      "secondary_link": 20,
+      "tertiary": 22,
+      "tertiary_link": 18,
+      "residential": 18,
+      "unclassified": 18,
+      "living_street": 10
+    },
+    "bucket_seconds": 900,
+    "zone_multiplier": [
+      0.9,
+      1.1
+    ],
+    "edge_multiplier": [
+      0.85,
+      1.15
+    ],
+    "bucket_multiplier": [
+      0.8,
+      1.2
+    ],
+    "weekday_peak_hours": [
+      7,
+      8,
+      9,
+      16,
+      17,
+      18
+    ],
+    "peak_multiplier": 0.65,
+    "overnight_multiplier": 1.1,
+    "minimum_speed_mps": 0.5,
+    "maximum_speed_mps": 30
+  },
+  "objective_policy": "At the same fixed horizon: U=released-not-picked tasks; L=sum positive pickup-completion lateness for completed tasks only; T=elapsed simulated actual travel seconds (including partial active edge). Unreleased tasks excluded. Planner runtime is unmeasured/null.",
+  "provenance": {
+    "graph_sha256": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "model_sha256": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+    "locations_sha256": "3d34b533a93c1f03800bd6e50391ba3e23bf7ea0dd43612bd9e420cecc2a98b6",
+    "scenarios_sha256": "e09620e3517c8de438944f33a823c475d279496c7e836b37c5046c2e5fa42646",
+    "config_sha256": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe"
+  },
+  "code_sha256": {
+    "simulation/domain.py": "3dca5af7eeafd015fe9f3d08fd6cf66e96bda285268b5f7a76ea26e5e3c7569c",
+    "simulation/traffic.py": "dd90bea023f5c3a1a5738c893a928e45da33f5b92af0fd0a1833a8d730f11c31",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "simulation/scenarios.py": "a00b311102809c2efecc82cce893b9a5446fd663da734dc6958c8c124617d596",
+    "simulation/checks.py": "8e39486cbe1f870f12f72add05659202785397cdb4f5ed7adbe067832c3c7732"
+  }
+}

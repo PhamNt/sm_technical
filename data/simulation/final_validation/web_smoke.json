@@ -1,0 +1,90 @@
+{
+  "status": "PASS_WITH_EXTERNAL_BASEMAP_LIMITATION",
+  "observed_at_utc": "2026-11-12T06:58:02.999Z",
+  "url": "http://127.0.0.1:5173",
+  "replay": {
+    "catalogCount": 300,
+    "initial": [
+      "Released tasks\n0\n0 pending · 0 assigned",
+      "Pickup completed\n0\n0 on time · 0 late",
+      "Onboard parcels\n0\nCurrent load across the fleet",
+      "Depot unloaded\n0\nParcels with unload completed",
+      "Pickup lateness\n0 s\nCumulative · completed pickups",
+      "Actual travel\n0 s\n0 km executed"
+    ],
+    "kpi": [
+      "Released tasks\n180\n6 pending · 0 assigned",
+      "Pickup completed\n174\n49 on time · 125 late",
+      "Onboard parcels\n30\nCurrent load across the fleet",
+      "Depot unloaded\n519\nParcels with unload completed",
+      "Pickup lateness\n155 h\nCumulative · completed pickups",
+      "Actual travel\n27.2 h\n401.9 km executed"
+    ],
+    "inspector": "SELECTION\nShipper 1\nIn transit\nCurrent load\n10 / 10 parcels\nRemaining capacity\n0 parcels\nCurrent location / destination\ndepot\nPosition basis\nSimulated edge interpolation\nTruncated\nTrip 0066\n\n6.8 km · 30 min travel\n\nPredicted unload 16:55:47\n\nRELEASED TASKS 2\nTask 094\nPickup complete\n\n5 parcels · Shop 03\n\nReady 13:11:34 · deadline 13:26:34\n\nPickup 16:35:23 · not depot unloaded\n\nTask 100\nPickup complete\n\n5 parcels · Shop 05\n\nReady 12:26:18 · deadline 12:41:18\n\nPickup 16:48:33 · not depot unloaded",
+    "result": {
+      "released_tasks": 180,
+      "pickup_completed_tasks": 174,
+      "unpicked_released_tasks": 6,
+      "realized_objective_U_L_T": [
+        6,
+        558010.931298,
+        97953.85610399998
+      ],
+      "on_time_pickup_tasks": 49,
+      "late_pickup_tasks": 125,
+      "pickup_lateness_seconds": 558010.931298,
+      "executed_travel_seconds": 97953.85610399998,
+      "executed_distance_meters": 401879.7199167592,
+      "picked_parcels": 549,
+      "depot_unloaded_parcels": 519,
+      "onboard_parcels": 30,
+      "started_trips": 69,
+      "completed_trips": 66,
+      "unfinished_trips": 3,
+      "committed_predicted_leg_seconds": 73611.50849814911,
+      "predicted_executed_travel_seconds": 73367.2052412049
+    },
+    "canvas": 1,
+    "pageErrors": [],
+    "slider": null
+  },
+  "analysis": {
+    "comparisonCards": 2,
+    "comparison": "Greedy Fleet V2\nBaseline\nRealized U\n14\nunpicked tasks\nPickup lateness L\n206 h\nseconds summed over pickups\nActual travel T\n27.5 h\nexecuted to horizon\nPredicted travel\n20.5 h\nexecuted-edge forecast aggregate\nDistance\n402.1 km\nexecuted distance\nTrips / unfinished\n63 / 1\nstarted / not unloaded\nOn time / late\n30 / 136\npickup completion\nUnloaded / onboard\n509 / 10\nparcels\nPlanner runtime\n49.3 s\nrecorded wall-clock time\nALNS Online V1\nOptimizer\nRealized U\n6\nunpicked tasks\nPickup lateness L\n155 h\nseconds summed over pickups\nActual travel T\n27.2 h\nexecuted to horizon\nPredicted travel\n20.4 h\nexecuted-edge forecast aggregate\nDistance\n401.9 km\nexecuted distance\nTrips / unfinished\n69 / 3\nstarted / not unloaded\nOn time / late\n49 / 125\npickup completion\nUnloaded / onboard\n519 / 30\nparcels\nPlanner runtime\n2.1 min\nrecorded wall-clock time",
+    "stats": "Paired cases\n300\nFixed experimental subset\nALNS wins\n242\nLexicographic U → L → T\nTies\n31\nEqual realized objective\nGreedy wins\n27\nRetained without filtering",
+    "accounting": "Outcomes & horizon accounting\n\nCounts over paired records · G / A\n\n● ALNS 242\n● Tie 31\n● Greedy 27\nUnpicked tasks\n249 / 29\nOnboard parcels\n549 / 105\nUnfinished trips\n67 / 13\nReview 27 Greedy wins\n\nU measures pickup, not depot delivery. Runtimes mix historical serial and two-worker runs.",
+    "lossRows": 27,
+    "allLossRowsGreedy": true,
+    "barCount": 8,
+    "caseCount": 300,
+    "wtl": [
+      242,
+      31,
+      27
+    ],
+    "seedBadge": 1
+  },
+  "resilience": {
+    "sizes": [
+      {
+        "width": 390,
+        "documentWidth": 375
+      },
+      {
+        "width": 768,
+        "documentWidth": 753
+      },
+      {
+        "width": 1366,
+        "documentWidth": 1351
+      }
+    ],
+    "unavailable": "SmartLogistics\nNEW YORK CITY\nOPERATIONS WORKSPACE\nOperations replay\nStrategy comparison\nExperiments\nManhattan network\n— directed edges\nVerified historical runs\nRead-only simulation workspace\nCollapse sidebar\nWorkspace\nOperations replay\nAPI needs attention\nLOCAL WORKSPACE\nNY\nSMARTLOGISTICS NYC\nFleet operations\n\nFollow every pickup, route and return across Midtown Manhattan.\n\nTraffic V2 · synthetic\nData unavailable\n\nBackend unavailable. Start the API on 127.0.0.1:8000, then retry.\n\nRetry\nSmartLogistics NYC · Independent Traffic V2\nHistorical replay · modelled positions · no GPS",
+    "recoveredCatalog": 300,
+    "usedMockData": false
+  },
+  "limitations": [
+    "External tile.openstreetmap.org requests refused; local graph/locations/positions/replay rendered. Basemap not fully verified.",
+    "Backend fault test aborted requests only; no fabricated API responses or experiment data."
+  ]
+}

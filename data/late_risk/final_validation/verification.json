@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "conclusion": "MIXED",
+  "seed_novelty": {
+    "status": "PASS",
+    "scanned_json_files": 675,
+    "scanned_paths_sha256": "f200ecf20d04bb7b042b9c93982c319d9c104311731e4cb4fb58440542db5924",
+    "observed_seed_fields": {
+      "demand": [
+        0,
+        11001,
+        11002,
+        11003,
+        11004,
+        11005
+      ],
+      "traffic": [
+        0,
+        7301,
+        7302,
+        7303,
+        7304,
+        7305
+      ],
+      "scenario_generator": [
+        5100
+      ]
+    },
+    "generic_seed_fields": {
+      "unique_count": 15733,
+      "values_sha256": "ef65acd0569e451b52b6015862849aa0a270c010512b38677c19b6dd8e499d18"
+    },
+    "original_effective_demand_rng_seeds": [
+      5130,
+      5160,
+      5200
+    ],
+    "collisions": [],
+    "scope": "Workspace persisted configuration/scenario/experiment/research artifacts. Registered future-plan references excluded; no claim about unrecorded external executions.",
+    "seed_selection": "Exact pre-existing plan, not selected from observed new outcomes"
+  },
+  "primary_pairs": 8,
+  "primary_policy_runs": 16,
+  "additional_integrity_engine_replays": 2,
+  "replay_checks": [
+    {
+      "algorithm": "greedy",
+      "all_result_fields_equal": true,
+      "result_sha256": "6a81e2c6fc21c08f58b67ac2a9324cb06c97fbe6cb6eec414b3c3c64d6bd74e5",
+      "scope": "Decision-log replay integrity only; not a new optimizer or metric sample"
+    },
+    {
+      "algorithm": "alns",
+      "all_result_fields_equal": true,
+      "result_sha256": "5504e8585186f5e9b9a53eaefa578b8bc46ad3a1774a3dfd2c72f59f3ca0b845",
+      "scope": "Decision-log replay integrity only; not a new optimizer or metric sample"
+    }
+  ],
+  "early_warning_rows": 1280,
+  "api_supported_rows": 1280,
+  "checks": {
+    "registered_eight_cases_only": true,
+    "new_seed_axes_disjoint_from_development": true,
+    "no_historical_scenario_or_task_sequence_reuse": true,
+    "observed_commit_only_feature_contract": true,
+    "original_label_event_trip_joins": true,
+    "no_outcome_or_future_traffic_features": true,
+    "parquet_exact_roundtrip": true,
+    "model_and_baselines_frozen": true,
+    "dashboard_api_predictions_match_supported_rows": true,
+    "paired_world_identity": true,
+    "no_new_acceptance_thresholds": true,
+    "all_previous_artifacts_and_sources_unchanged": true
+  },
+  "output_sha256": {
+    "configuration.json": "be745dd7e304e8f057149a8eea740bd311f8b96091899a0fc9aecd48182f4f37",
+    "metrics.json": "13fe48ae9014b46fbceb81b2119772ef14c9d85a8e5ce3b2cd55b312d8d1d56d",
+    "predictions.parquet": "9b4ac3a38645de3cacc6b2620f59344b74c21644023e079009df7f16665caa1e",
+    "provenance.json": "0705336fcdf03991d68bbb7a110d2122a74c75335e7002c33083583c72d174aa",
+    "risk_confirm_n100_d30_g21001_t8301.json": "9d302c63ce970402cca3bead39c795b4998f5fdf5e59a6652f30b05344b736e3",
+    "risk_confirm_n100_d30_g21001_t8302.json": "cdaa3cde3cbced2dba6f4f21af19a5fd10a81f9fc04af53e361a06f1a6ed8637",
+    "risk_confirm_n100_d30_g21002_t8301.json": "e140a5b359d24fd5081d8ea1ba16ff03e91efd78e5953231ecb1e85a73ab6a57",
+    "risk_confirm_n100_d30_g21002_t8302.json": "dd8a197e3128d77ae7ffdc585d49d50a7cb8d1ca28bc2a9942179492662d50c0",
+    "risk_confirm_n60_d30_g21001_t8301.json": "c675c63dc1095ddaaeff249eeb56bff062166d6ece22b7417d28d207b1cdf056",
+    "risk_confirm_n60_d30_g21001_t8302.json": "a786382eef86ca045d2b6fad41158728b660cc0fa501fce898ba23ca2419de68",
+    "risk_confirm_n60_d30_g21002_t8301.json": "0d907fc7b99bbc80b06dc991b797511f2755e6bf6930b78d963dcc3551e550f8",
+    "risk_confirm_n60_d30_g21002_t8302.json": "ebd22b137981d863505081646d31662ec3c14f874973a17b5d26c02a15729f62"
+  }
+}

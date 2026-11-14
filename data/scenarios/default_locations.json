@@ -1,0 +1,181 @@
+{
+  "seed": 42,
+  "shops": 20,
+  "algorithm": "UTM 18N farthest-point sampling from a seeded central depot",
+  "semantics": "Scenario depot/shop roles on real OSM nodes; not verified real businesses or addresses",
+  "provenance": {
+    "graph_sha256": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "model_sha256": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+    "feature_sha256": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc"
+  },
+  "locations": [
+    {
+      "id": "depot",
+      "name": "Scenario Depot",
+      "type": "depot",
+      "latitude": 40.751532,
+      "longitude": -73.9939428,
+      "road_node_id": 42435642
+    },
+    {
+      "id": "shop_01",
+      "name": "Scenario Shop 01",
+      "type": "shop",
+      "latitude": 40.738796,
+      "longitude": -73.977148,
+      "road_node_id": 42429918
+    },
+    {
+      "id": "shop_02",
+      "name": "Scenario Shop 02",
+      "type": "shop",
+      "latitude": 40.7387804,
+      "longitude": -74.0099368,
+      "road_node_id": 246649429
+    },
+    {
+      "id": "shop_03",
+      "name": "Scenario Shop 03",
+      "type": "shop",
+      "latitude": 40.7630416,
+      "longitude": -73.978141,
+      "road_node_id": 42430375
+    },
+    {
+      "id": "shop_04",
+      "name": "Scenario Shop 04",
+      "type": "shop",
+      "latitude": 40.7629248,
+      "longitude": -74.0096744,
+      "road_node_id": 3276524464
+    },
+    {
+      "id": "shop_05",
+      "name": "Scenario Shop 05",
+      "type": "shop",
+      "latitude": 40.7507849,
+      "longitude": -73.9765398,
+      "road_node_id": 42432444
+    },
+    {
+      "id": "shop_06",
+      "name": "Scenario Shop 06",
+      "type": "shop",
+      "latitude": 40.73986,
+      "longitude": -73.995018,
+      "road_node_id": 42429659
+    },
+    {
+      "id": "shop_07",
+      "name": "Scenario Shop 07",
+      "type": "shop",
+      "latitude": 40.7652498,
+      "longitude": -73.995066,
+      "road_node_id": 42430698
+    },
+    {
+      "id": "shop_08",
+      "name": "Scenario Shop 08",
+      "type": "shop",
+      "latitude": 40.7503356,
+      "longitude": -74.0084887,
+      "road_node_id": 246580797
+    },
+    {
+      "id": "shop_09",
+      "name": "Scenario Shop 09",
+      "type": "shop",
+      "latitude": 40.7446313,
+      "longitude": -73.9852432,
+      "road_node_id": 42436746
+    },
+    {
+      "id": "shop_10",
+      "name": "Scenario Shop 10",
+      "type": "shop",
+      "latitude": 40.7573424,
+      "longitude": -73.9860116,
+      "road_node_id": 42439984
+    },
+    {
+      "id": "shop_11",
+      "name": "Scenario Shop 11",
+      "type": "shop",
+      "latitude": 40.7576744,
+      "longitude": -74.0005846,
+      "road_node_id": 42430646
+    },
+    {
+      "id": "shop_12",
+      "name": "Scenario Shop 12",
+      "type": "shop",
+      "latitude": 40.7440561,
+      "longitude": -74.0031552,
+      "road_node_id": 42444916
+    },
+    {
+      "id": "shop_13",
+      "name": "Scenario Shop 13",
+      "type": "shop",
+      "latitude": 40.7572359,
+      "longitude": -73.9760484,
+      "road_node_id": 42438881
+    },
+    {
+      "id": "shop_14",
+      "name": "Scenario Shop 14",
+      "type": "shop",
+      "latitude": 40.7447916,
+      "longitude": -73.9758876,
+      "road_node_id": 5131026388
+    },
+    {
+      "id": "shop_15",
+      "name": "Scenario Shop 15",
+      "type": "shop",
+      "latitude": 40.7389341,
+      "longitude": -73.9873431,
+      "road_node_id": 4597668039
+    },
+    {
+      "id": "shop_16",
+      "name": "Scenario Shop 16",
+      "type": "shop",
+      "latitude": 40.7653658,
+      "longitude": -73.9875752,
+      "road_node_id": 1815133244
+    },
+    {
+      "id": "shop_17",
+      "name": "Scenario Shop 17",
+      "type": "shop",
+      "latitude": 40.7517,
+      "longitude": -73.986399,
+      "road_node_id": 42430314
+    },
+    {
+      "id": "shop_18",
+      "name": "Scenario Shop 18",
+      "type": "shop",
+      "latitude": 40.745383,
+      "longitude": -73.994709,
+      "road_node_id": 42439840
+    },
+    {
+      "id": "shop_19",
+      "name": "Scenario Shop 19",
+      "type": "shop",
+      "latitude": 40.7514585,
+      "longitude": -74.0014183,
+      "road_node_id": 42427821
+    },
+    {
+      "id": "shop_20",
+      "name": "Scenario Shop 20",
+      "type": "shop",
+      "latitude": 40.75784,
+      "longitude": -73.9930728,
+      "road_node_id": 42445001
+    }
+  ]
+}

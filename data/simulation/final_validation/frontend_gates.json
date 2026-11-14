@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "tests_passed": 26,
+  "commands": {
+    "npm run typecheck": {
+      "exit_code": 0,
+      "wall_seconds": 4.5157125,
+      "output": "\n> smartlogistics-nyc-dashboard@1.0.0 typecheck\n> tsc -b --pretty false\n\n"
+    },
+    "npm run lint": {
+      "exit_code": 0,
+      "wall_seconds": 4.9435827,
+      "output": "\n> smartlogistics-nyc-dashboard@1.0.0 lint\n> eslint .\n\n"
+    },
+    "npm test": {
+      "exit_code": 0,
+      "wall_seconds": 6.5091236,
+      "output": "\n> smartlogistics-nyc-dashboard@1.0.0 test\n> vitest run\n\n\n RUN  v5.1.0 D:/SmartLogistics-NYC/frontend\n\n\n Test Files  4 passed (4)\n      Tests  26 passed (26)\n   Start at  21:45:55\n   Duration  5.00s (environment 69%, setup 13%, import 10%, tests 6%, transform 1%)\n\n"
+    },
+    "npm run check:api": {
+      "exit_code": 0,
+      "wall_seconds": 5.5521366,
+      "output": "\n> smartlogistics-nyc-dashboard@1.0.0 check:api\n> node scripts/check-api.mjs\n\nChecked-in OpenAPI matches the backend.\n"
+    },
+    "npm run build": {
+      "exit_code": 0,
+      "wall_seconds": 4.298891,
+      "output": "\n> smartlogistics-nyc-dashboard@1.0.0 build\n> tsc -b && vite build\n\nvite v8.3.8 building client environment for production...\ntransforming...\n✓ 2580 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                0.48 kB │ gzip:   0.33 kB\ndist/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2       10.25 kB\ndist/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2        11.23 kB\ndist/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2         18.74 kB\ndist/assets/inter-greek-wght-normal-CkhJZR-_.woff2            18.99 kB\ndist/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2     25.96 kB\ndist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2            48.25 kB\ndist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2        85.06 kB\ndist/assets/maplibre-gl-worker-DTh23QKw.js                   519.75 kB\ndist/assets/index-C99lYIO-.css                               117.84 kB │ gzip:  20.89 kB\ndist/assets/index-DWQIWWZC.js                                291.17 kB │ gzip:  94.57 kB\ndist/assets/AnalysisViews-DUyhDwbC.js                        394.40 kB │ gzip: 112.90 kB\ndist/assets/OperationsMap-CQDjVnaM.js                      1,085.40 kB │ gzip: 295.45 kB\n\n[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\n✓ built in 830ms\n"
+    }
+  }
+}

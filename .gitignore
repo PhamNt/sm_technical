@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+cache/
+*.pyc
+/data/taxi/raw/
+/data/taxi/*.parquet
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/*.tsbuildinfo

@@ -1,0 +1,5551 @@
+{
+  "status": "final_tests_evaluated",
+  "feature_names": [
+    "start_latitude",
+    "start_longitude",
+    "end_latitude",
+    "end_longitude",
+    "centroid_x_m",
+    "centroid_y_m",
+    "length_m",
+    "sinuosity",
+    "bearing_sin",
+    "bearing_cos",
+    "oneway",
+    "bridge",
+    "tunnel",
+    "start_out_degree",
+    "end_in_degree",
+    "road_class_living_street",
+    "road_class_motorway",
+    "road_class_motorway_link",
+    "road_class_primary",
+    "road_class_primary_link",
+    "road_class_residential",
+    "road_class_secondary",
+    "road_class_secondary_link",
+    "road_class_tertiary",
+    "road_class_tertiary_link",
+    "road_class_trunk",
+    "road_class_trunk_link",
+    "road_class_unclassified",
+    "hour_sin",
+    "hour_cos",
+    "weekday_sin",
+    "weekday_cos",
+    "is_weekend"
+  ],
+  "feature_types": {
+    "start_latitude": "float64",
+    "start_longitude": "float64",
+    "end_latitude": "float64",
+    "end_longitude": "float64",
+    "centroid_x_m": "float64",
+    "centroid_y_m": "float64",
+    "length_m": "float64",
+    "sinuosity": "float64",
+    "bearing_sin": "float64",
+    "bearing_cos": "float64",
+    "oneway": "float64",
+    "bridge": "float64",
+    "tunnel": "float64",
+    "start_out_degree": "float64",
+    "end_in_degree": "float64",
+    "road_class_living_street": "float64",
+    "road_class_motorway": "float64",
+    "road_class_motorway_link": "float64",
+    "road_class_primary": "float64",
+    "road_class_primary_link": "float64",
+    "road_class_residential": "float64",
+    "road_class_secondary": "float64",
+    "road_class_secondary_link": "float64",
+    "road_class_tertiary": "float64",
+    "road_class_tertiary_link": "float64",
+    "road_class_trunk": "float64",
+    "road_class_trunk_link": "float64",
+    "road_class_unclassified": "float64",
+    "hour_sin": "float64",
+    "hour_cos": "float64",
+    "weekday_sin": "float64",
+    "weekday_cos": "float64",
+    "is_weekend": "float64"
+  },
+  "target": {
+    "name": "observed_speed_mph",
+    "unit": "mph",
+    "conversion_from_phase3d": "observed_speed_mps / 0.44704"
+  },
+  "mph_to_mps": 0.44704,
+  "derived_edge_seconds": "length_m/(predicted_speed_mph*0.44704)",
+  "product_protocol": "temporal",
+  "edge_holdout_model_is_evaluation_only": true,
+  "one_shared_model_for_all_edges": true,
+  "routing_fallback": false,
+  "protocols": {
+    "temporal": {
+      "chosen": {
+        "candidate": 1,
+        "parameters": {
+          "objective": "regression_l1",
+          "metric": "None",
+          "n_estimators": 1200,
+          "learning_rate": 0.04,
+          "verbosity": -1,
+          "deterministic": true,
+          "force_col_wise": true,
+          "num_leaves": 63,
+          "min_child_samples": 100,
+          "reg_lambda": 5.0,
+          "random_state": 42,
+          "n_jobs": 4
+        },
+        "best_iteration": 1200,
+        "validation_mae_speed_mph": 2.0283359867036177,
+        "validation_floor_applied_count": 0
+      },
+      "trials": [
+        {
+          "candidate": 0,
+          "parameters": {
+            "objective": "regression_l1",
+            "metric": "None",
+            "n_estimators": 1200,
+            "learning_rate": 0.04,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "num_leaves": 31,
+            "min_child_samples": 50,
+            "reg_lambda": 1.0,
+            "random_state": 42,
+            "n_jobs": 4
+          },
+          "best_iteration": 1200,
+          "validation_mae_speed_mph": 2.1061440756671046,
+          "validation_floor_applied_count": 0
+        },
+        {
+          "candidate": 1,
+          "parameters": {
+            "objective": "regression_l1",
+            "metric": "None",
+            "n_estimators": 1200,
+            "learning_rate": 0.04,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "num_leaves": 63,
+            "min_child_samples": 100,
+            "reg_lambda": 5.0,
+            "random_state": 42,
+            "n_jobs": 4
+          },
+          "best_iteration": 1200,
+          "validation_mae_speed_mph": 2.0283359867036177,
+          "validation_floor_applied_count": 0
+        },
+        {
+          "candidate": 2,
+          "parameters": {
+            "objective": "regression_l1",
+            "metric": "None",
+            "n_estimators": 1200,
+            "learning_rate": 0.025,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "num_leaves": 31,
+            "min_child_samples": 100,
+            "reg_lambda": 10.0,
+            "random_state": 42,
+            "n_jobs": 4
+          },
+          "best_iteration": 1200,
+          "validation_mae_speed_mph": 2.1828038394618545,
+          "validation_floor_applied_count": 0
+        }
+      ],
+      "floor_mph": 0.453,
+      "baseline_mph": 14.253,
+      "test_used_for_selection": false,
+      "train_support": {
+        "bounds": {
+          "start_latitude": [
+            40.738686,
+            40.7647981
+          ],
+          "start_longitude": [
+            -74.00896,
+            -73.9758876
+          ],
+          "end_latitude": [
+            40.7385578,
+            40.7653658
+          ],
+          "end_longitude": [
+            -74.00896,
+            -73.9757944
+          ],
+          "centroid_x_m": [
+            583683.1521807485,
+            586460.3532106008
+          ],
+          "centroid_y_m": [
+            4510231.927331736,
+            4513138.341698883
+          ],
+          "length_m": [
+            7.5731921870652705,
+            312.018208469071
+          ],
+          "sinuosity": [
+            1.0,
+            1.0614026835202723
+          ],
+          "bearing_sin": [
+            -0.9939602947171016,
+            0.9999564614329509
+          ],
+          "bearing_cos": [
+            -0.9981427227365561,
+            0.9917899976893728
+          ],
+          "oneway": [
+            0.0,
+            1.0
+          ],
+          "bridge": [
+            0.0,
+            0.0
+          ],
+          "tunnel": [
+            0.0,
+            0.0
+          ],
+          "start_out_degree": [
+            1.0,
+            4.0
+          ],
+          "end_in_degree": [
+            1.0,
+            3.0
+          ],
+          "road_class_living_street": [
+            0.0,
+            0.0
+          ],
+          "road_class_motorway": [
+            0.0,
+            0.0
+          ],
+          "road_class_motorway_link": [
+            0.0,
+            1.0
+          ],
+          "road_class_primary": [
+            0.0,
+            1.0
+          ],
+          "road_class_primary_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_residential": [
+            0.0,
+            1.0
+          ],
+          "road_class_secondary": [
+            0.0,
+            1.0
+          ],
+          "road_class_secondary_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_tertiary": [
+            0.0,
+            1.0
+          ],
+          "road_class_tertiary_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_trunk": [
+            0.0,
+            1.0
+          ],
+          "road_class_trunk_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_unclassified": [
+            0.0,
+            1.0
+          ]
+        },
+        "classes": {
+          "road_class_living_street": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_motorway": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_motorway_link": {
+            "edges": 2,
+            "groups": 2,
+            "seen": true,
+            "sufficient": false
+          },
+          "road_class_primary": {
+            "edges": 99,
+            "groups": 76,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_primary_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_residential": {
+            "edges": 153,
+            "groups": 129,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_secondary": {
+            "edges": 248,
+            "groups": 191,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_secondary_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_tertiary": {
+            "edges": 12,
+            "groups": 10,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_tertiary_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_trunk": {
+            "edges": 10,
+            "groups": 9,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_trunk_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_unclassified": {
+            "edges": 12,
+            "groups": 12,
+            "seen": true,
+            "sufficient": true
+          }
+        },
+        "cells": {
+          "0": {
+            "edges": 27,
+            "groups": 24,
+            "sufficient": true
+          },
+          "1": {
+            "edges": 44,
+            "groups": 32,
+            "sufficient": true
+          },
+          "2": {
+            "edges": 52,
+            "groups": 40,
+            "sufficient": true
+          },
+          "3": {
+            "edges": 36,
+            "groups": 32,
+            "sufficient": true
+          },
+          "4": {
+            "edges": 24,
+            "groups": 21,
+            "sufficient": true
+          },
+          "5": {
+            "edges": 26,
+            "groups": 24,
+            "sufficient": true
+          },
+          "6": {
+            "edges": 37,
+            "groups": 33,
+            "sufficient": true
+          },
+          "7": {
+            "edges": 62,
+            "groups": 50,
+            "sufficient": true
+          },
+          "8": {
+            "edges": 11,
+            "groups": 11,
+            "sufficient": true
+          },
+          "9": {
+            "edges": 33,
+            "groups": 27,
+            "sufficient": true
+          },
+          "10": {
+            "edges": 47,
+            "groups": 42,
+            "sufficient": true
+          },
+          "11": {
+            "edges": 50,
+            "groups": 40,
+            "sufficient": true
+          },
+          "12": {
+            "edges": 0,
+            "groups": 0,
+            "sufficient": false
+          },
+          "13": {
+            "edges": 30,
+            "groups": 26,
+            "sufficient": true
+          },
+          "14": {
+            "edges": 32,
+            "groups": 31,
+            "sufficient": true
+          },
+          "15": {
+            "edges": 25,
+            "groups": 18,
+            "sufficient": true
+          }
+        },
+        "training_edges": 536,
+        "definition": "TRAIN static-feature marginal min/max ranges plus class/cell availability; diagnostics are not calibrated uncertainty or proof of joint support."
+      },
+      "split_column": "temporal_split",
+      "train_observations": 78749,
+      "validation_observations": 23099,
+      "training_edges": 536,
+      "training_groups": 429
+    },
+    "edge_holdout": {
+      "chosen": {
+        "candidate": 1,
+        "parameters": {
+          "objective": "regression_l1",
+          "metric": "None",
+          "n_estimators": 1200,
+          "learning_rate": 0.04,
+          "verbosity": -1,
+          "deterministic": true,
+          "force_col_wise": true,
+          "num_leaves": 63,
+          "min_child_samples": 100,
+          "reg_lambda": 5.0,
+          "random_state": 42,
+          "n_jobs": 4
+        },
+        "best_iteration": 898,
+        "validation_mae_speed_mph": 2.968599989737732,
+        "validation_floor_applied_count": 0
+      },
+      "trials": [
+        {
+          "candidate": 0,
+          "parameters": {
+            "objective": "regression_l1",
+            "metric": "None",
+            "n_estimators": 1200,
+            "learning_rate": 0.04,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "num_leaves": 31,
+            "min_child_samples": 50,
+            "reg_lambda": 1.0,
+            "random_state": 42,
+            "n_jobs": 4
+          },
+          "best_iteration": 357,
+          "validation_mae_speed_mph": 3.001709048260482,
+          "validation_floor_applied_count": 0
+        },
+        {
+          "candidate": 1,
+          "parameters": {
+            "objective": "regression_l1",
+            "metric": "None",
+            "n_estimators": 1200,
+            "learning_rate": 0.04,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "num_leaves": 63,
+            "min_child_samples": 100,
+            "reg_lambda": 5.0,
+            "random_state": 42,
+            "n_jobs": 4
+          },
+          "best_iteration": 898,
+          "validation_mae_speed_mph": 2.968599989737732,
+          "validation_floor_applied_count": 0
+        },
+        {
+          "candidate": 2,
+          "parameters": {
+            "objective": "regression_l1",
+            "metric": "None",
+            "n_estimators": 1200,
+            "learning_rate": 0.025,
+            "verbosity": -1,
+            "deterministic": true,
+            "force_col_wise": true,
+            "num_leaves": 31,
+            "min_child_samples": 100,
+            "reg_lambda": 10.0,
+            "random_state": 42,
+            "n_jobs": 4
+          },
+          "best_iteration": 395,
+          "validation_mae_speed_mph": 3.0119853278260607,
+          "validation_floor_applied_count": 0
+        }
+      ],
+      "floor_mph": 0.453,
+      "baseline_mph": 14.246,
+      "test_used_for_selection": false,
+      "train_support": {
+        "bounds": {
+          "start_latitude": [
+            40.738686,
+            40.7647981
+          ],
+          "start_longitude": [
+            -74.00896,
+            -73.9758876
+          ],
+          "end_latitude": [
+            40.738686,
+            40.7648743
+          ],
+          "end_longitude": [
+            -74.00896,
+            -73.9757944
+          ],
+          "centroid_x_m": [
+            583683.1521807485,
+            586460.3532106008
+          ],
+          "centroid_y_m": [
+            4510265.558332918,
+            4513103.716729239
+          ],
+          "length_m": [
+            7.5731921870652705,
+            312.018208469071
+          ],
+          "sinuosity": [
+            1.0,
+            1.0614026835202723
+          ],
+          "bearing_sin": [
+            -0.9243959466728692,
+            0.9873172494130671
+          ],
+          "bearing_cos": [
+            -0.9981427227365561,
+            0.9648841835022678
+          ],
+          "oneway": [
+            0.0,
+            1.0
+          ],
+          "bridge": [
+            0.0,
+            0.0
+          ],
+          "tunnel": [
+            0.0,
+            0.0
+          ],
+          "start_out_degree": [
+            1.0,
+            4.0
+          ],
+          "end_in_degree": [
+            1.0,
+            3.0
+          ],
+          "road_class_living_street": [
+            0.0,
+            0.0
+          ],
+          "road_class_motorway": [
+            0.0,
+            0.0
+          ],
+          "road_class_motorway_link": [
+            0.0,
+            1.0
+          ],
+          "road_class_primary": [
+            0.0,
+            1.0
+          ],
+          "road_class_primary_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_residential": [
+            0.0,
+            1.0
+          ],
+          "road_class_secondary": [
+            0.0,
+            1.0
+          ],
+          "road_class_secondary_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_tertiary": [
+            0.0,
+            1.0
+          ],
+          "road_class_tertiary_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_trunk": [
+            0.0,
+            1.0
+          ],
+          "road_class_trunk_link": [
+            0.0,
+            0.0
+          ],
+          "road_class_unclassified": [
+            0.0,
+            1.0
+          ]
+        },
+        "classes": {
+          "road_class_living_street": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_motorway": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_motorway_link": {
+            "edges": 1,
+            "groups": 1,
+            "seen": true,
+            "sufficient": false
+          },
+          "road_class_primary": {
+            "edges": 70,
+            "groups": 55,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_primary_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_residential": {
+            "edges": 110,
+            "groups": 91,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_secondary": {
+            "edges": 151,
+            "groups": 122,
+            "seen": true,
+            "sufficient": true
+          },
+          "road_class_secondary_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_tertiary": {
+            "edges": 9,
+            "groups": 8,
+            "seen": true,
+            "sufficient": false
+          },
+          "road_class_tertiary_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_trunk": {
+            "edges": 6,
+            "groups": 5,
+            "seen": true,
+            "sufficient": false
+          },
+          "road_class_trunk_link": {
+            "edges": 0,
+            "groups": 0,
+            "seen": false,
+            "sufficient": false
+          },
+          "road_class_unclassified": {
+            "edges": 9,
+            "groups": 9,
+            "seen": true,
+            "sufficient": false
+          }
+        },
+        "cells": {
+          "0": {
+            "edges": 17,
+            "groups": 16,
+            "sufficient": true
+          },
+          "1": {
+            "edges": 32,
+            "groups": 24,
+            "sufficient": true
+          },
+          "2": {
+            "edges": 26,
+            "groups": 22,
+            "sufficient": true
+          },
+          "3": {
+            "edges": 28,
+            "groups": 25,
+            "sufficient": true
+          },
+          "4": {
+            "edges": 17,
+            "groups": 15,
+            "sufficient": true
+          },
+          "5": {
+            "edges": 17,
+            "groups": 17,
+            "sufficient": true
+          },
+          "6": {
+            "edges": 27,
+            "groups": 23,
+            "sufficient": true
+          },
+          "7": {
+            "edges": 45,
+            "groups": 34,
+            "sufficient": true
+          },
+          "8": {
+            "edges": 4,
+            "groups": 4,
+            "sufficient": false
+          },
+          "9": {
+            "edges": 17,
+            "groups": 16,
+            "sufficient": true
+          },
+          "10": {
+            "edges": 37,
+            "groups": 32,
+            "sufficient": true
+          },
+          "11": {
+            "edges": 34,
+            "groups": 27,
+            "sufficient": true
+          },
+          "12": {
+            "edges": 0,
+            "groups": 0,
+            "sufficient": false
+          },
+          "13": {
+            "edges": 18,
+            "groups": 16,
+            "sufficient": true
+          },
+          "14": {
+            "edges": 22,
+            "groups": 21,
+            "sufficient": true
+          },
+          "15": {
+            "edges": 15,
+            "groups": 12,
+            "sufficient": true
+          }
+        },
+        "training_edges": 356,
+        "definition": "TRAIN static-feature marginal min/max ranges plus class/cell availability; diagnostics are not calibrated uncertainty or proof of joint support."
+      },
+      "split_column": "edge_holdout_split",
+      "train_observations": 80564,
+      "validation_observations": 21341,
+      "training_edges": 356,
+      "training_groups": 291
+    }
+  },
+  "ood": {
+    "temporal": {
+      "flag_counts": {
+        "outside_train_feature_range": 96,
+        "unseen_train_road_class": 41,
+        "insufficient_train_road_class_support": 54,
+        "insufficient_train_location_support": 6,
+        "outside_study_bbox": 0
+      },
+      "any_support_flag_edges": 109,
+      "edge_flags": {
+        "42422258:42430589:0": [],
+        "42423836:42446506:0": [],
+        "42423836:9019680389:0": [],
+        "42423885:427804211:0": [],
+        "42423885:42446504:0": [],
+        "42424789:42434434:0": [],
+        "42424789:42444991:0": [],
+        "42427369:42454378:0": [],
+        "42427371:42427369:0": [],
+        "42427371:42430265:0": [],
+        "42427374:42427371:0": [],
+        "42427374:42439834:0": [],
+        "42427381:42427374:0": [],
+        "42427381:5849918502:0": [],
+        "42427386:42427381:0": [],
+        "42427386:42444916:0": [],
+        "42427390:42427393:0": [],
+        "42427390:42427386:0": [],
+        "42427390:42443676:0": [],
+        "42427393:42443677:0": [],
+        "42427423:42430274:0": [],
+        "42427423:42428206:0": [],
+        "42427426:42437890:0": [],
+        "42427426:42427423:0": [],
+        "42427427:42427426:0": [],
+        "42427427:42435629:0": [],
+        "42427477:42427427:0": [],
+        "42427477:42437909:0": [],
+        "42427483:42453630:0": [],
+        "42427483:42427477:0": [],
+        "42427494:246580797:0": [],
+        "42427494:42445314:0": [],
+        "42427494:246580466:0": [],
+        "42427786:42427787:0": [],
+        "42427786:42438544:0": [],
+        "42427787:42427797:0": [],
+        "42427787:42428223:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42427797:42430288:0": [],
+        "42427797:42427805:0": [],
+        "42427805:42427812:0": [],
+        "42427805:42438547:0": [],
+        "42427812:5545401594:0": [],
+        "42427812:4443775464:0": [],
+        "42427821:42427824:0": [],
+        "42427821:42437693:0": [],
+        "42427824:42430603:0": [],
+        "42427824:12161224637:0": [],
+        "42428192:42443671:0": [],
+        "42428198:42428192:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428198:4597668040:0": [],
+        "42428201:42437881:0": [],
+        "42428201:42445867:0": [],
+        "42428201:42428198:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428206:42437881:0": [],
+        "42428212:42430274:0": [],
+        "42428220:42430279:0": [],
+        "42428223:42438544:0": [],
+        "42428223:42428220:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428227:42437686:0": [],
+        "42428227:42427787:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428232:42430292:0": [],
+        "42428232:42428227:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428258:42430311:0": [],
+        "42428264:42439960:0": [],
+        "42428264:42428258:0": [],
+        "42428268:42430317:0": [],
+        "42428268:42428264:0": [],
+        "42428272:42428268:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428272:42439964:0": [],
+        "42428277:42430324:0": [],
+        "42428283:42439972:0": [],
+        "42428283:42428277:0": [],
+        "42428287:42428283:0": [],
+        "42428287:42437363:0": [],
+        "42428287:42430333:0": [],
+        "42428297:42439984:0": [],
+        "42428297:42432700:0": [],
+        "42428303:42435677:0": [],
+        "42428305:42439996:0": [],
+        "42428305:42428303:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428305:12989986307:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428307:42432589:0": [],
+        "42428307:42428305:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428308:42440001:0": [],
+        "42428308:42428307:0": [],
+        "42428310:42435687:0": [],
+        "42428310:42428308:0": [],
+        "42428312:12991873791:0": [],
+        "42428312:42428310:0": [],
+        "42428313:42435705:0": [],
+        "42428313:10594155706:0": [],
+        "42428315:42440015:0": [],
+        "42428315:42428313:0": [],
+        "42428321:42428315:0": [],
+        "42429388:42432214:0": [],
+        "42429390:11728146527:0": [],
+        "42429390:6211332483:0": [],
+        "42429394:11728146527:0": [],
+        "42429394:42436431:0": [],
+        "42429412:42431154:0": [],
+        "42429412:42454325:0": [],
+        "42429412:42429431:0": [],
+        "42429431:42431156:0": [],
+        "42429659:42430263:0": [],
+        "42429661:42429659:0": [],
+        "42429661:42439275:0": [],
+        "42429662:42429661:0": [],
+        "42429662:42435610:0": [],
+        "42429663:42429662:0": [],
+        "42429663:42439280:0": [],
+        "42429664:42429663:0": [],
+        "42429664:42454381:0": [],
+        "42429874:42429876:0": [],
+        "42429874:7372860100:0": [],
+        "42429876:42445885:0": [],
+        "42429876:4597668032:0": [],
+        "42429888:42454522:0": [],
+        "42429888:42429890:0": [],
+        "42429890:42429896:0": [],
+        "42429890:2302133933:0": [],
+        "42429896:42429900:0": [],
+        "42429896:42449918:0": [],
+        "42429900:42429910:0": [],
+        "42429900:42442891:0": [],
+        "42429910:42429918:0": [],
+        "42429910:42429900:0": [],
+        "42429918:42429910:0": [],
+        "42429918:42446293:0": [],
+        "42430257:42430259:0": [],
+        "42430259:42439275:0": [],
+        "42430259:42429659:0": [],
+        "42430263:42439834:0": [],
+        "42430263:42427371:0": [],
+        "42430265:42439836:0": [],
+        "42430265:42430269:0": [],
+        "42430269:42430271:0": [],
+        "42430269:42434268:0": [],
+        "42430271:42427423:0": [],
+        "42430271:42437881:0": [],
+        "42430271:42437890:0": [],
+        "42430274:42439840:0": [],
+        "42430274:42430277:0": [],
+        "42430277:42430279:0": [],
+        "42430277:42429874:0": [],
+        "42430279:42434807:0": [],
+        "42430279:42430282:0": [],
+        "42430282:42427797:0": [],
+        "42430282:42428223:0": [],
+        "42430288:42428227:0": [],
+        "42430288:42430292:0": [],
+        "42430292:42430295:0": [],
+        "42430292:42435422:0": [],
+        "42430295:42430298:0": [],
+        "42430295:6223969260:0": [],
+        "42430298:42430304:0": [],
+        "42430298:4461990857:0": [],
+        "42430304:42437644:0": [],
+        "42430304:42437654:0": [],
+        "42430304:42430308:0": [],
+        "42430308:42430311:0": [],
+        "42430308:42439952:0": [],
+        "42430311:42452973:0": [],
+        "42430311:42430314:0": [],
+        "42430314:42428264:0": [],
+        "42430314:42430317:0": [],
+        "42430317:42430320:0": [],
+        "42430317:42433604:0": [],
+        "42430320:42428272:0": [],
+        "42430320:42430324:0": [],
+        "42430324:42446488:0": [],
+        "42430324:42430329:0": [],
+        "42430329:42428283:0": [],
+        "42430329:42430333:0": [],
+        "42430333:42430338:0": [],
+        "42430333:42428287:0": [],
+        "42430333:42437358:0": [],
+        "42430338:42430342:0": [],
+        "42430338:42439981:0": [],
+        "42430342:42443556:0": [],
+        "42430342:42430344:0": [],
+        "42430344:42430347:0": [],
+        "42430344:42428297:0": [],
+        "42430347:42434072:0": [],
+        "42430347:42430350:0": [],
+        "42430350:42439994:0": [],
+        "42430350:42430352:0": [],
+        "42430352:42443528:0": [],
+        "42430352:42430356:0": [],
+        "42430356:42430358:0": [],
+        "42430356:42432585:0": [],
+        "42430358:42440153:0": [],
+        "42430358:42430361:0": [],
+        "42430361:42430363:0": [],
+        "42430361:42440004:0": [],
+        "42430363:42430367:0": [],
+        "42430363:42446353:0": [],
+        "42430367:42440012:0": [],
+        "42430367:42430371:0": [],
+        "42430371:42430375:0": [],
+        "42430375:42440020:0": [],
+        "42430589:42437914:0": [],
+        "42430589:246580466:0": [],
+        "42430589:12161232243:0": [],
+        "42430594:5730369220:0": [],
+        "42430597:42445310:0": [],
+        "42430597:42430594:0": [],
+        "42430600:42434827:0": [],
+        "42430600:42430597:0": [],
+        "42430603:42430600:0": [],
+        "42430603:42438674:0": [],
+        "42430607:42437693:0": [],
+        "42430607:42427824:0": [],
+        "42430629:6656315591:0": [],
+        "42430633:3270031002:0": [],
+        "42430633:42430629:0": [],
+        "42430633:42437678:0": [],
+        "42430633:42430639:0": [],
+        "42430639:42430633:0": [],
+        "42430639:42430643:0": [],
+        "42430643:3270031031:0": [],
+        "42430643:42430639:0": [],
+        "42430643:42430646:0": [],
+        "42430646:42430643:0": [],
+        "42430646:42430651:0": [],
+        "42430651:593839894:0": [],
+        "42430651:42433644:0": [
+          "outside_train_feature_range"
+        ],
+        "42430651:42430646:0": [],
+        "42430664:9019680390:0": [],
+        "42430664:593839894:0": [],
+        "42430664:42448996:0": [],
+        "42430669:42430664:0": [],
+        "42430669:42453545:0": [],
+        "42430673:9019680388:0": [],
+        "42430673:62915549:0": [],
+        "42430673:42430669:0": [],
+        "42430677:7280430895:0": [],
+        "42430677:62915525:0": [],
+        "42430680:42443563:0": [],
+        "42430680:42430677:0": [],
+        "42430685:62915527:0": [],
+        "42430685:42430680:0": [],
+        "42430688:42430685:0": [],
+        "42430688:42455761:0": [],
+        "42430691:62915531:0": [],
+        "42430691:42430688:0": [],
+        "42430694:42443534:0": [],
+        "42430694:42430691:0": [],
+        "42430698:42430694:0": [
+          "outside_train_feature_range"
+        ],
+        "42431151:4557517555:0": [],
+        "42431154:42429412:0": [],
+        "42431154:42455357:0": [],
+        "42431154:42431151:0": [],
+        "42431156:42431154:0": [],
+        "42431156:593816275:0": [
+          "outside_train_feature_range"
+        ],
+        "42431500:42429390:0": [
+          "outside_train_feature_range"
+        ],
+        "42431503:42431500:0": [
+          "outside_train_feature_range"
+        ],
+        "42431505:42431503:0": [],
+        "42431505:12162436970:0": [
+          "outside_train_feature_range"
+        ],
+        "42431508:42431505:0": [],
+        "42432214:42435596:0": [],
+        "42432436:42446488:0": [],
+        "42432436:42432438:0": [],
+        "42432438:42445916:0": [],
+        "42432438:561042200:0": [],
+        "42432444:42446949:0": [],
+        "42432580:42430356:0": [],
+        "42432580:42443528:0": [],
+        "42432585:42439996:0": [],
+        "42432585:42428307:0": [],
+        "42432589:42435684:0": [],
+        "42432589:42432594:0": [],
+        "42432594:42443532:0": [],
+        "42432594:42432598:0": [],
+        "42432598:42440170:0": [],
+        "42432598:42430698:0": [],
+        "42432693:42443556:0": [],
+        "42432693:42430344:0": [],
+        "42432700:42435675:0": [],
+        "42432700:42432703:0": [],
+        "42432703:42432706:0": [],
+        "42432703:42443561:0": [],
+        "42432706:42430685:0": [],
+        "42432706:42455761:0": [],
+        "42433604:42443950:0": [],
+        "42433604:42445910:0": [],
+        "42433611:42428268:0": [],
+        "42433611:42439960:0": [],
+        "42433620:42433611:0": [],
+        "42433620:42435654:0": [],
+        "42433625:42433620:0": [],
+        "42433625:4207913309:0": [],
+        "42433644:42423885:0": [],
+        "42433644:42433625:0": [
+          "outside_train_feature_range"
+        ],
+        "42434072:42434074:0": [],
+        "42434072:42432693:0": [],
+        "42434074:42445924:0": [],
+        "42434074:42434077:0": [],
+        "42434077:42443811:0": [],
+        "42434077:42443810:0": [],
+        "42434077:596775840:0": [],
+        "42434268:42428198:0": [],
+        "42434268:42443671:0": [],
+        "42434270:42439836:0": [],
+        "42434270:42430269:0": [],
+        "42434271:42435624:0": [],
+        "42434271:42434270:0": [],
+        "42434279:42434271:0": [],
+        "42434279:42443674:0": [],
+        "42434285:42422258:0": [],
+        "42434285:42434279:0": [],
+        "42434285:42437914:0": [],
+        "42434427:42437663:0": [],
+        "42434427:9971300853:0": [],
+        "42434427:42437670:0": [
+          "outside_train_feature_range"
+        ],
+        "42434429:427842070:0": [],
+        "42434429:1533280147:0": [],
+        "42434429:427841052:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42434434:42434439:0": [],
+        "42434434:42455751:0": [],
+        "42434439:42437371:0": [],
+        "42434439:42437368:0": [],
+        "42434465:42437688:0": [],
+        "42434800:42428220:0": [],
+        "42434800:42429874:0": [],
+        "42434807:42434810:0": [
+          "outside_train_feature_range"
+        ],
+        "42434807:42439842:0": [],
+        "42434810:42435633:0": [],
+        "42434821:42430600:0": [],
+        "42434821:42438674:0": [],
+        "42434827:42438684:0": [],
+        "42434946:42437644:0": [],
+        "42434946:42430308:0": [],
+        "42434948:42434946:0": [],
+        "42434948:42445908:0": [],
+        "42434951:42458333:0": [],
+        "42434951:561042191:0": [],
+        "42434954:42445374:0": [],
+        "42434954:42434951:0": [],
+        "42434959:42434954:0": [],
+        "42434959:42449932:0": [],
+        "42435420:42430288:0": [],
+        "42435420:42427805:0": [],
+        "42435422:42435420:0": [],
+        "42435422:4443775465:0": [],
+        "42435596:42435598:0": [],
+        "42435596:42436439:0": [],
+        "42435596:42439823:0": [],
+        "42435598:42435599:0": [],
+        "42435598:387180916:0": [],
+        "42435599:42435603:0": [],
+        "42435599:42439830:0": [],
+        "42435603:42429662:0": [],
+        "42435603:42439280:0": [],
+        "42435610:42427381:0": [],
+        "42435610:42444916:0": [],
+        "42435624:42437909:0": [],
+        "42435624:42427427:0": [],
+        "42435624:42437890:0": [],
+        "42435629:42435632:0": [],
+        "42435629:42444928:0": [],
+        "42435632:42439842:0": [],
+        "42435632:42434810:0": [],
+        "42435633:42427812:0": [],
+        "42435633:42438547:0": [],
+        "42435642:42444954:0": [],
+        "42435642:42435644:0": [],
+        "42435644:42437663:0": [],
+        "42435644:42435645:0": [],
+        "42435644:42437654:0": [],
+        "42435645:42444960:0": [],
+        "42435645:42435646:0": [],
+        "42435646:42439955:0": [],
+        "42435646:42435650:0": [],
+        "42435650:4491359481:0": [],
+        "42435650:42433620:0": [],
+        "42435654:42435657:0": [],
+        "42435654:42444985:0": [],
+        "42435657:42435660:0": [],
+        "42435657:42439968:0": [],
+        "42435660:42445001:0": [
+          "outside_train_feature_range"
+        ],
+        "42435660:42435663:0": [],
+        "42435663:5849918504:0": [],
+        "42435663:42437363:0": [],
+        "42435663:42437368:0": [],
+        "42435671:42439984:0": [],
+        "42435671:42432700:0": [],
+        "42435675:42439990:0": [],
+        "42435675:42435677:0": [],
+        "42435677:42445020:0": [],
+        "42435677:42435680:0": [],
+        "42435680:42428305:0": [],
+        "42435680:42432589:0": [],
+        "42435684:42435687:0": [],
+        "42435684:42428308:0": [],
+        "42435687:42445025:0": [],
+        "42435687:42435702:0": [],
+        "42435702:42428312:0": [],
+        "42435702:42435705:0": [],
+        "42435705:42435707:0": [],
+        "42435705:1815133244:0": [],
+        "42435707:42428315:0": [],
+        "42436431:12162436970:0": [
+          "outside_train_feature_range"
+        ],
+        "42436431:42431503:0": [],
+        "42436439:4557517554:0": [],
+        "42436439:42435596:0": [],
+        "42436439:42429394:0": [],
+        "42436575:4597668029:0": [],
+        "42436575:42445879:0": [],
+        "42436578:42436582:0": [],
+        "42436578:42456555:0": [],
+        "42436582:42436586:0": [],
+        "42436582:42446925:0": [],
+        "42436586:4138911201:0": [],
+        "42436586:12183286739:0": [],
+        "42436746:42427786:0": [],
+        "42436746:42445404:0": [],
+        "42436748:4597668043:0": [],
+        "42436748:42445409:0": [],
+        "42436751:42436748:0": [],
+        "42436751:42446270:0": [],
+        "42436753:42436751:0": [],
+        "42436753:42445413:0": [],
+        "42436754:42436753:0": [],
+        "42436754:42442898:0": [],
+        "42436756:6572026580:0": [
+          "outside_train_feature_range"
+        ],
+        "42436756:42436754:0": [
+          "outside_train_feature_range"
+        ],
+        "42437358:42430333:0": [],
+        "42437358:42432436:0": [],
+        "42437358:42445916:0": [],
+        "42437363:42439972:0": [],
+        "42437363:42428287:0": [],
+        "42437363:42435663:0": [],
+        "42437368:42434439:0": [],
+        "42437368:42445001:0": [],
+        "42437368:42435663:0": [],
+        "42437371:9019680388:0": [],
+        "42437371:42434439:0": [],
+        "42437371:42454433:0": [],
+        "42437379:62915549:0": [],
+        "42437379:247085867:0": [],
+        "42437644:42446701:0": [],
+        "42437644:42445365:0": [],
+        "42437644:42430304:0": [],
+        "42437654:4461990857:0": [],
+        "42437654:42435644:0": [],
+        "42437654:42430304:0": [],
+        "42437663:42444954:0": [],
+        "42437663:42434427:0": [],
+        "42437663:42435644:0": [],
+        "42437670:3270031002:0": [],
+        "42437670:42434427:0": [
+          "outside_train_feature_range"
+        ],
+        "42437670:42455735:0": [],
+        "42437678:10858288590:0": [],
+        "42437678:7073877295:0": [],
+        "42437678:42430633:0": [],
+        "42437686:42445404:0": [],
+        "42437686:42427786:0": [],
+        "42437688:5545401594:0": [],
+        "42437688:4443775464:0": [],
+        "42437693:42434465:0": [],
+        "42437693:1701844618:0": [],
+        "42437699:42430607:0": [],
+        "42437699:42437678:0": [
+          "outside_train_feature_range"
+        ],
+        "42437881:42428201:0": [],
+        "42437881:42434268:0": [],
+        "42437881:42430271:0": [],
+        "42437890:42434270:0": [],
+        "42437890:42435624:0": [],
+        "42437890:42430271:0": [],
+        "42437909:42435624:0": [],
+        "42437909:42434279:0": [],
+        "42437909:42437914:0": [],
+        "42437914:42430589:0": [],
+        "42437914:42437909:0": [],
+        "42437914:42427483:0": [],
+        "42438544:42445888:0": [],
+        "42438544:42434800:0": [],
+        "42438547:42434807:0": [],
+        "42438547:42430282:0": [],
+        "42438672:42444933:0": [],
+        "42438672:42435633:0": [],
+        "42438674:42427821:0": [],
+        "42438674:42438672:0": [],
+        "42438684:12161224637:0": [],
+        "42438684:42430603:0": [],
+        "42438881:42432580:0": [],
+        "42439275:42435603:0": [],
+        "42439275:42439830:0": [],
+        "42439280:42444909:0": [],
+        "42439280:42439286:0": [],
+        "42439286:42439295:0": [],
+        "42439286:42429664:0": [],
+        "42439295:11049420899:0": [],
+        "42439295:11027912164:0": [
+          "outside_train_feature_range"
+        ],
+        "42439440:42435422:0": [],
+        "42439440:42430295:0": [],
+        "42439823:42435596:0": [
+          "outside_train_feature_range"
+        ],
+        "42439826:42439823:0": [],
+        "42439826:42435598:0": [],
+        "42439830:42430257:0": [],
+        "42439830:42439826:0": [],
+        "42439834:42435610:0": [],
+        "42439834:42429661:0": [],
+        "42439836:5849918502:0": [],
+        "42439836:42427374:0": [],
+        "42439840:42435629:0": [],
+        "42439840:42427426:0": [],
+        "42439842:42430277:0": [],
+        "42439842:42439840:0": [],
+        "42439952:42435645:0": [],
+        "42439952:42437654:0": [],
+        "42439955:42439952:0": [],
+        "42439955:42428258:0": [],
+        "42439960:42435650:0": [],
+        "42439960:42439955:0": [],
+        "42439964:42435654:0": [],
+        "42439964:42433611:0": [],
+        "42439968:42428277:0": [],
+        "42439968:42439964:0": [],
+        "42439972:42435660:0": [],
+        "42439972:42439968:0": [],
+        "42439981:5849918504:0": [],
+        "42439981:42437363:0": [],
+        "42439984:42439981:0": [],
+        "42439984:42430342:0": [],
+        "42439990:42428297:0": [],
+        "42439990:42430347:0": [],
+        "42439994:12989986305:0": [],
+        "42439994:42439990:0": [],
+        "42439996:42439994:0": [],
+        "42439996:42430352:0": [],
+        "42440001:42430358:0": [],
+        "42440001:42432585:0": [],
+        "42440004:42440001:0": [],
+        "42440004:42428310:0": [],
+        "42440009:42430363:0": [],
+        "42440009:42440004:0": [],
+        "42440012:42428313:0": [],
+        "42440012:42440009:0": [],
+        "42440015:42430371:0": [],
+        "42440015:42440012:0": [],
+        "42440020:42440015:0": [],
+        "42440020:42428321:0": [],
+        "42440153:42432580:0": [],
+        "42440163:42435684:0": [],
+        "42440163:42432594:0": [],
+        "42440170:42440163:0": [],
+        "42440323:42448693:0": [],
+        "42440452:42430361:0": [],
+        "42440452:42440153:0": [],
+        "42442891:4138911201:0": [],
+        "42442895:42449918:0": [],
+        "42442895:42429900:0": [],
+        "42442898:42442895:0": [],
+        "42442902:42436754:0": [],
+        "42442906:42449926:0": [],
+        "42442906:42442902:0": [],
+        "42442910:42442906:0": [],
+        "42442913:42442910:0": [],
+        "42442913:42449928:0": [],
+        "42443528:42445926:0": [],
+        "42443528:42452353:0": [],
+        "42443532:42435680:0": [],
+        "42443532:42445020:0": [],
+        "42443534:42443532:0": [],
+        "42443534:42432598:0": [],
+        "42443556:42445920:0": [],
+        "42443556:42454428:0": [],
+        "42443561:42435671:0": [],
+        "42443561:42445011:0": [],
+        "42443563:42443561:0": [],
+        "42443563:42432706:0": [],
+        "42443570:62915509:0": [],
+        "42443570:42453548:0": [],
+        "42443671:42427369:0": [],
+        "42443671:42430265:0": [],
+        "42443674:42443676:0": [],
+        "42443674:42427386:0": [],
+        "42443676:42434285:0": [],
+        "42443677:42443676:0": [],
+        "42443677:246579597:0": [
+          "outside_train_feature_range"
+        ],
+        "42443680:42445899:0": [],
+        "42443680:42451674:0": [],
+        "42443807:42443810:0": [],
+        "42443807:3639382769:0": [],
+        "42443810:42434077:0": [],
+        "42443810:42443807:0": [],
+        "42443810:42444043:0": [],
+        "42443811:42434077:0": [],
+        "42443811:42445924:0": [],
+        "42443950:42452973:0": [],
+        "42443950:42430314:0": [],
+        "42443975:9421943093:0": [],
+        "42443975:42433644:0": [],
+        "42444043:42434074:0": [],
+        "42444043:42432693:0": [],
+        "42444909:42435599:0": [],
+        "42444909:4557517552:0": [],
+        "42444916:42454381:0": [],
+        "42444916:42429663:0": [],
+        "42444928:42427477:0": [],
+        "42444928:42453630:0": [],
+        "42444933:42444928:0": [],
+        "42444933:42435632:0": [],
+        "42444954:4557517549:0": [],
+        "42444954:427845226:0": [],
+        "42444960:42437663:0": [],
+        "42444960:7037071175:0": [],
+        "42444964:42444960:0": [],
+        "42444964:42435646:0": [],
+        "42444985:42423885:0": [
+          "outside_train_feature_range"
+        ],
+        "42444985:42433625:0": [],
+        "42444991:42435657:0": [],
+        "42444991:42444985:0": [],
+        "42445001:42434434:0": [],
+        "42445001:42444991:0": [],
+        "42445011:42454433:0": [],
+        "42445011:42437368:0": [],
+        "42445018:42432703:0": [],
+        "42445018:42435675:0": [],
+        "42445020:42452365:0": [],
+        "42445020:42445018:0": [],
+        "42445025:42440163:0": [],
+        "42445027:42445025:0": [],
+        "42445027:42435702:0": [],
+        "42445310:42434821:0": [],
+        "42445310:358447541:0": [],
+        "42445314:42434827:0": [],
+        "42445314:42430597:0": [],
+        "42445365:42437644:0": [],
+        "42445365:561042190:0": [],
+        "42445365:42434948:0": [],
+        "42445374:42445378:0": [],
+        "42445374:3786901743:0": [],
+        "42445374:42446935:0": [],
+        "42445378:42434959:0": [],
+        "42445378:42445382:0": [],
+        "42445378:42445374:0": [],
+        "42445382:5131026388:0": [],
+        "42445382:42445378:0": [],
+        "42445404:4597668033:0": [],
+        "42445404:42445896:0": [],
+        "42445409:8482948064:0": [],
+        "42445409:42456568:0": [],
+        "42445413:42442902:0": [],
+        "42445413:42449926:0": [],
+        "42445649:42430320:0": [],
+        "42445649:42433604:0": [],
+        "42445651:42445914:0": [],
+        "42445651:42445649:0": [],
+        "42445653:561042195:0": [],
+        "42445653:561042197:0": [],
+        "42445656:42446945:0": [],
+        "42445656:42445653:0": [],
+        "42445661:42445656:0": [
+          "outside_train_feature_range"
+        ],
+        "42445766:42445769:0": [],
+        "42445766:42449341:0": [
+          "outside_train_feature_range"
+        ],
+        "42445769:246580982:0": [],
+        "42445769:11027912161:0": [],
+        "42445867:4597668041:0": [],
+        "42445867:42428201:0": [],
+        "42445867:42436575:0": [],
+        "42445879:42429876:0": [],
+        "42445885:42434800:0": [],
+        "42445885:42445888:0": [],
+        "42445888:42436746:0": [],
+        "42445888:4597668030:0": [],
+        "42445896:42451674:0": [],
+        "42445896:42445899:0": [],
+        "42445899:4597668020:0": [],
+        "42445899:42445903:0": [],
+        "42445903:42446701:0": [],
+        "42445903:42445365:0": [],
+        "42445908:561042193:0": [],
+        "42445908:42445909:0": [],
+        "42445909:42443950:0": [],
+        "42445909:42445910:0": [],
+        "42445910:561042194:0": [],
+        "42445910:42445651:0": [],
+        "42445914:561042198:0": [],
+        "42445914:42432438:0": [],
+        "42445916:11337295604:0": [
+          "outside_train_feature_range"
+        ],
+        "42445916:42437358:0": [],
+        "42445916:42445917:0": [],
+        "42445917:42454428:0": [],
+        "42445917:42445920:0": [],
+        "42445920:42443807:0": [],
+        "42445920:42444043:0": [],
+        "42445924:42445926:0": [],
+        "42445924:42452353:0": [],
+        "42445926:42438881:0": [],
+        "42446266:42446270:0": [],
+        "42446266:42436748:0": [],
+        "42446270:42446932:0": [],
+        "42446270:42446275:0": [],
+        "42446275:42442898:0": [],
+        "42446275:42436753:0": [],
+        "42446293:42429910:0": [
+          "outside_train_feature_range"
+        ],
+        "42446293:1632878994:0": [],
+        "42446353:42440452:0": [],
+        "42446488:42445914:0": [],
+        "42446488:42445649:0": [],
+        "42446504:42424789:0": [],
+        "42446504:42455751:0": [],
+        "42446506:42446504:0": [],
+        "42446668:6636032331:0": [],
+        "42446668:42437670:0": [],
+        "42446701:42430298:0": [],
+        "42446701:42443680:0": [],
+        "42446925:12183286739:0": [],
+        "42446925:42448693:0": [],
+        "42446932:42429890:0": [],
+        "42446932:42454522:0": [],
+        "42446933:42456568:0": [],
+        "42446933:8482948064:0": [],
+        "42446934:42446933:0": [],
+        "42446934:42449314:0": [],
+        "42446935:42446934:0": [],
+        "42446935:3786901738:0": [],
+        "42446941:42449932:0": [],
+        "42446941:42434954:0": [],
+        "42446942:42449683:0": [],
+        "42446942:42446941:0": [],
+        "42446945:42446942:0": [],
+        "42446945:42449938:0": [],
+        "42446949:42445656:0": [],
+        "42448693:4597668041:0": [],
+        "42448693:42436578:0": [],
+        "42448693:42446925:0": [],
+        "42448996:42430664:0": [],
+        "42448996:42453545:0": [],
+        "42449308:3786901738:0": [],
+        "42449308:42446934:0": [],
+        "42449314:42442910:0": [],
+        "42449314:42449928:0": [],
+        "42449341:42439286:0": [],
+        "42449341:42444909:0": [],
+        "42449683:42453986:0": [],
+        "42449683:561042192:0": [],
+        "42449685:42446942:0": [],
+        "42449685:42449938:0": [],
+        "42449918:42446932:0": [],
+        "42449918:42446275:0": [],
+        "42449926:42446933:0": [],
+        "42449926:42449314:0": [],
+        "42449928:42446935:0": [],
+        "42449928:42445378:0": [],
+        "42449932:42449685:0": [],
+        "42449938:42445661:0": [],
+        "42451674:42428232:0": [],
+        "42451674:42437686:0": [],
+        "42451695:42446668:0": [],
+        "42452353:42430350:0": [],
+        "42452353:42434072:0": [],
+        "42452365:42443534:0": [],
+        "42452365:42430691:0": [],
+        "42452973:42445908:0": [],
+        "42452973:42434946:0": [],
+        "42452975:42443975:0": [],
+        "42452975:42434429:0": [],
+        "42453005:8122411159:0": [],
+        "42453005:42446949:0": [],
+        "42453545:62915549:0": [],
+        "42453545:247085867:0": [],
+        "42453548:42437379:0": [],
+        "42453555:11017187937:0": [],
+        "42453555:42443570:0": [],
+        "42453624:449581627:0": [],
+        "42453624:42428212:0": [],
+        "42453630:42445310:0": [],
+        "42453630:42430594:0": [],
+        "42453986:42446945:0": [],
+        "42453986:42445653:0": [],
+        "42454325:42429412:0": [],
+        "42454325:42454328:0": [],
+        "42454325:4557517554:0": [],
+        "42454328:42429431:0": [],
+        "42454328:246648219:0": [],
+        "42454328:42454325:0": [],
+        "42454378:42430263:0": [],
+        "42454381:42427390:0": [],
+        "42454428:42430338:0": [],
+        "42454428:42437358:0": [],
+        "42454433:6928075146:0": [],
+        "42454433:42443563:0": [],
+        "42454522:4597668031:0": [],
+        "42454522:42446266:0": [],
+        "42455357:42431508:0": [],
+        "42455357:593816275:0": [
+          "outside_train_feature_range"
+        ],
+        "42455735:3270031028:0": [],
+        "42455735:42452975:0": [],
+        "42455751:42423836:0": [],
+        "42455751:42437371:0": [],
+        "42455761:42445018:0": [],
+        "42455761:42452365:0": [],
+        "42456555:4597668042:0": [],
+        "42456555:42429888:0": [],
+        "42456568:4597668044:0": [],
+        "42456568:42449308:0": [],
+        "42458333:42449683:0": [],
+        "42458333:42446941:0": [],
+        "61274116:42434465:0": [],
+        "62915509:42430680:0": [],
+        "62915509:62915527:0": [],
+        "62915525:42453548:0": [],
+        "62915525:62915509:0": [],
+        "62915527:11017187937:0": [],
+        "62915531:12154598283:0": [
+          "outside_train_feature_range"
+        ],
+        "62915549:42437379:0": [],
+        "62915549:62915525:0": [],
+        "62915549:42430673:0": [],
+        "100522479:9140654137:0": [
+          "outside_train_feature_range"
+        ],
+        "100522479:3639382767:0": [],
+        "246579597:12161232243:0": [
+          "outside_train_feature_range"
+        ],
+        "246579597:42422258:0": [],
+        "246579753:373903786:0": [],
+        "246580466:42430589:0": [],
+        "246580466:42427494:0": [],
+        "246580797:42427494:0": [],
+        "246580797:246579753:0": [],
+        "246580982:42449341:0": [],
+        "246580982:42439295:0": [
+          "outside_train_feature_range"
+        ],
+        "246648219:42445766:0": [],
+        "246649429:11027819091:0": [
+          "outside_train_feature_range"
+        ],
+        "246650510:42437699:0": [],
+        "246650510:4899886584:0": [],
+        "247081705:12154605956:0": [
+          "insufficient_train_location_support"
+        ],
+        "247085867:247081705:0": [
+          "insufficient_train_location_support"
+        ],
+        "358447541:42434821:0": [
+          "outside_train_feature_range"
+        ],
+        "358447541:42444933:0": [],
+        "358448394:427841073:0": [],
+        "358448394:42437688:0": [],
+        "373903786:11027912164:0": [],
+        "373903786:11049420899:0": [],
+        "387180916:4557517550:0": [],
+        "387180916:42436439:0": [],
+        "402480678:11027819091:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427804205:427804211:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427804211:593839894:0": [],
+        "427840965:427841023:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840965:427804205:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840967:427840965:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840984:427840967:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840998:427841062:0": [],
+        "427840998:427840984:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:427841023:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:427850840:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:593988920:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:3276524464:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "427841023:427841034:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841023:427841011:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841034:427842140:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427841034:427841050:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841050:427845236:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427841050:427841052:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841052:427841062:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841062:42451695:0": [],
+        "427841062:427841071:0": [],
+        "427841071:61274116:0": [
+          "outside_train_feature_range"
+        ],
+        "427841071:61274116:1": [],
+        "427841071:427841073:0": [],
+        "427841073:427840998:0": [],
+        "427842069:427840967:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427842070:42444964:0": [],
+        "427842070:427842069:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427842140:42434429:0": [],
+        "427845226:427845236:0": [],
+        "427845226:427840984:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427845236:42446668:0": [],
+        "427850840:593988920:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "449581627:42428212:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "449581627:42428206:0": [],
+        "561042188:42445903:0": [],
+        "561042188:4597668020:0": [],
+        "561042190:3786901743:0": [],
+        "561042190:561042188:0": [],
+        "561042190:42445365:0": [],
+        "561042191:561042190:0": [],
+        "561042191:42434948:0": [],
+        "561042192:42445909:0": [],
+        "561042192:561042193:0": [],
+        "561042193:42458333:0": [],
+        "561042193:561042191:0": [],
+        "561042194:561042192:0": [],
+        "561042194:42453986:0": [],
+        "561042195:561042194:0": [],
+        "561042195:42445651:0": [],
+        "561042197:561042199:0": [],
+        "561042197:42453005:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "561042198:3639382767:0": [
+          "outside_train_feature_range"
+        ],
+        "561042198:3639382768:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "561042199:42453005:0": [],
+        "561042199:100522479:0": [],
+        "561042200:8122411159:0": [],
+        "561042200:561042198:0": [],
+        "593816275:42431156:0": [
+          "outside_train_feature_range"
+        ],
+        "593816275:246649429:0": [
+          "outside_train_feature_range"
+        ],
+        "593839894:42430651:0": [],
+        "593854257:42453555:0": [
+          "outside_train_feature_range"
+        ],
+        "593988920:42424789:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "596775840:9140654137:0": [
+          "outside_train_feature_range"
+        ],
+        "1533280147:9971300853:0": [],
+        "1533280147:42455735:0": [
+          "outside_train_feature_range"
+        ],
+        "1632878994:42436756:0": [],
+        "1701844618:427841071:0": [],
+        "1701844618:42451695:0": [],
+        "1815133244:42445027:0": [
+          "outside_train_feature_range"
+        ],
+        "2302133933:42456555:0": [],
+        "2302133933:42436582:0": [],
+        "3270031002:42437670:0": [],
+        "3270031002:42430633:0": [],
+        "3270031002:3270031028:0": [],
+        "3270031028:5165632724:0": [],
+        "3270031028:3270031030:0": [],
+        "3270031030:42452975:0": [],
+        "3270031031:3270031030:0": [],
+        "3270031031:5165632724:0": [],
+        "3276524464:427841011:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "3639382767:561042199:0": [],
+        "3639382767:3639382768:0": [],
+        "3639382768:561042195:0": [],
+        "3639382769:42443807:0": [],
+        "3639382769:42445917:0": [],
+        "3786901738:3786901743:0": [],
+        "3786901738:561042199:0": [
+          "outside_train_feature_range"
+        ],
+        "3786901743:561042190:0": [],
+        "3786901743:42434951:0": [],
+        "3786901743:42445374:0": [],
+        "3874650232:42454328:0": [],
+        "3874650232:246648219:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "4138911201:42429896:0": [],
+        "4207913309:4491359481:0": [],
+        "4207913309:9807801426:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "4443775464:42435420:0": [],
+        "4443775464:4443775465:0": [],
+        "4443775465:4557517549:0": [],
+        "4443775465:42435642:0": [],
+        "4461990857:42439440:0": [],
+        "4491359481:9807801426:0": [
+          "outside_train_feature_range"
+        ],
+        "4491359481:42444964:0": [],
+        "4557517549:427840998:0": [],
+        "4557517549:358448394:0": [],
+        "4557517550:42445766:0": [],
+        "4557517552:4557517550:0": [],
+        "4557517552:387180916:0": [],
+        "4557517554:42436439:0": [],
+        "4557517554:42454325:0": [],
+        "4557517555:42429394:0": [],
+        "4557517555:4557517554:0": [],
+        "4557517555:42429412:0": [],
+        "4597668020:42449308:0": [],
+        "4597668020:4597668044:0": [],
+        "4597668029:42436578:0": [],
+        "4597668029:4597668041:0": [],
+        "4597668030:42446266:0": [],
+        "4597668030:4597668031:0": [],
+        "4597668031:42445885:0": [],
+        "4597668031:4597668032:0": [],
+        "4597668032:42429888:0": [],
+        "4597668032:4597668042:0": [],
+        "4597668033:42445409:0": [],
+        "4597668033:4597668043:0": [],
+        "4597668039:42428192:0": [],
+        "4597668040:42440323:0": [],
+        "4597668040:4597668039:0": [],
+        "4597668041:42448693:0": [],
+        "4597668041:42445867:0": [],
+        "4597668041:4597668040:0": [],
+        "4597668042:42445879:0": [],
+        "4597668042:4597668029:0": [],
+        "4597668043:42436746:0": [],
+        "4597668043:4597668030:0": [],
+        "4597668044:42445896:0": [],
+        "4597668044:4597668033:0": [],
+        "4872623863:42454381:0": [],
+        "4872623863:42427393:0": [
+          "outside_train_feature_range"
+        ],
+        "4899886584:12161224646:0": [],
+        "5131026388:42442913:0": [],
+        "5131026388:42445382:0": [],
+        "5165632724:42430639:0": [],
+        "5545401594:42427821:0": [
+          "outside_train_feature_range"
+        ],
+        "5545401594:42438672:0": [],
+        "5730369220:42427483:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "5730369220:246580466:0": [],
+        "5849918502:42434271:0": [],
+        "5849918502:42443674:0": [],
+        "5849918504:42445011:0": [],
+        "5849918504:42435671:0": [],
+        "6211332483:42429388:0": [],
+        "6211332483:42429390:0": [],
+        "6223969260:42443680:0": [],
+        "6223969260:42428232:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "6339939226:42430607:0": [],
+        "6572026580:42436756:0": [
+          "outside_train_feature_range"
+        ],
+        "6575692624:42448996:0": [
+          "insufficient_train_location_support"
+        ],
+        "6575692624:247081705:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "6636032331:3270031002:0": [],
+        "6636032331:6656258478:0": [],
+        "6656258478:42430629:0": [],
+        "6656315591:6339939226:0": [],
+        "6656315591:6656258478:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "6928075146:42454433:0": [],
+        "6928075146:42430677:0": [],
+        "7037071175:1533280147:0": [],
+        "7037071175:427842070:0": [],
+        "7073877295:6575692624:0": [],
+        "7280430895:9019680388:0": [],
+        "7280430895:42430673:0": [],
+        "7372860100:42453624:0": [],
+        "7372860100:7372860102:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "7372860102:42453624:0": [],
+        "7372860102:42428201:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "8122411159:42432444:0": [],
+        "8288270047:246580982:0": [],
+        "8288270047:11027912161:0": [],
+        "8482948064:42445413:0": [],
+        "8482948064:42436751:0": [],
+        "9019680388:42430673:0": [],
+        "9019680388:9019680389:0": [],
+        "9019680388:42437371:0": [],
+        "9019680389:42430669:0": [],
+        "9019680389:9019680390:0": [],
+        "9019680390:11252642361:0": [],
+        "9140654137:100522479:0": [
+          "outside_train_feature_range"
+        ],
+        "9421943093:42430646:0": [],
+        "9421943093:3270031031:0": [],
+        "9807801426:42443975:0": [
+          "outside_train_feature_range"
+        ],
+        "9807801426:427842069:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "9971300853:42434427:0": [],
+        "9971300853:7037071175:0": [],
+        "10594155706:42428312:0": [],
+        "10594155706:12991873791:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "10858288590:42437678:0": [],
+        "10858288590:246650510:0": [
+          "outside_train_feature_range"
+        ],
+        "11017187936:42430694:0": [
+          "outside_train_feature_range"
+        ],
+        "11017187937:42430688:0": [],
+        "11017187937:62915531:0": [],
+        "11027819091:42445769:0": [],
+        "11027819091:3874650232:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "11027912161:402480678:0": [],
+        "11027912164:4872623863:0": [
+          "outside_train_feature_range"
+        ],
+        "11027912164:42429664:0": [],
+        "11049420899:42439295:0": [],
+        "11049420899:8288270047:0": [],
+        "11252642361:42446506:0": [],
+        "11337295604:42432444:0": [],
+        "11337295604:42445916:0": [
+          "outside_train_feature_range"
+        ],
+        "11728146527:42436431:0": [
+          "outside_train_feature_range"
+        ],
+        "11728146527:42429390:0": [],
+        "12154598283:593854257:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12154598283:11017187936:0": [
+          "outside_train_feature_range"
+        ],
+        "12154605956:10858288590:0": [],
+        "12154605956:7073877295:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12161224637:4899886584:0": [],
+        "12161224637:42437699:0": [],
+        "12161224646:42445314:0": [],
+        "12161224646:246580797:0": [],
+        "12161232243:246579753:0": [],
+        "12161232243:42427494:0": [],
+        "12162436970:42431151:0": [],
+        "12162436970:42455357:0": [
+          "outside_train_feature_range"
+        ],
+        "12183286739:42436586:0": [],
+        "12183286739:42446925:0": [],
+        "12989986304:12989986305:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12989986305:42428303:0": [],
+        "12989986305:12989986304:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12989986307:42428305:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12991873791:42440009:0": []
+      },
+      "feature_distributions": {
+        "start_latitude": {
+          "train": {
+            "edges": 536,
+            "min": 40.738686,
+            "median": 40.7502102,
+            "mean": 40.750488359514925,
+            "p95": 40.76257605,
+            "max": 40.7647981
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 40.7385578,
+            "median": 40.7504574,
+            "mean": 40.750711296348314,
+            "p95": 40.762896735,
+            "max": 40.7654973
+          }
+        },
+        "start_longitude": {
+          "train": {
+            "edges": 536,
+            "min": -74.00896,
+            "median": -73.9888673,
+            "mean": -73.98999461623134,
+            "p95": -73.9777053,
+            "max": -73.9758876
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -74.0099368,
+            "median": -73.991177,
+            "mean": -73.99173006198501,
+            "p95": -73.97768242,
+            "max": -73.9756299
+          }
+        },
+        "end_latitude": {
+          "train": {
+            "edges": 536,
+            "min": 40.7385578,
+            "median": 40.7501697,
+            "mean": 40.75048776940298,
+            "p95": 40.7627555,
+            "max": 40.7653658
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 40.7385578,
+            "median": 40.7504574,
+            "mean": 40.750705056928844,
+            "p95": 40.7628026,
+            "max": 40.7654973
+          }
+        },
+        "end_longitude": {
+          "train": {
+            "edges": 536,
+            "min": -74.00896,
+            "median": -73.98912245,
+            "mean": -73.9899704277985,
+            "p95": -73.9777053,
+            "max": -73.9757944
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -74.0099368,
+            "median": -73.991177,
+            "mean": -73.99175753764044,
+            "p95": -73.977761075,
+            "max": -73.9756299
+          }
+        },
+        "centroid_x_m": {
+          "train": {
+            "edges": 536,
+            "min": 583683.1521807485,
+            "median": 585345.1326352155,
+            "mean": 585264.2018794464,
+            "p95": 586289.0657995967,
+            "max": 586460.3532106008
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 583608.6551401244,
+            "median": 585165.9179421812,
+            "mean": 585115.1929656111,
+            "p95": 586299.5336247777,
+            "max": 586481.6814373388
+          }
+        },
+        "centroid_y_m": {
+          "train": {
+            "edges": 536,
+            "min": 4510231.927331736,
+            "median": 4511502.528947449,
+            "mean": 4511550.143494742,
+            "p95": 4512891.5646696575,
+            "max": 4513138.341698883
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 4510231.927331736,
+            "median": 4511564.8519054,
+            "mean": 4511572.78545158,
+            "p95": 4512918.699020347,
+            "max": 4513200.179663956
+          }
+        },
+        "length_m": {
+          "train": {
+            "edges": 536,
+            "min": 7.5731921870652705,
+            "median": 84.14884242484462,
+            "mean": 132.76602054843323,
+            "p95": 277.16100878362226,
+            "max": 312.018208469071
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 4.8376867846794775,
+            "median": 84.67820142069988,
+            "mean": 132.90188489070925,
+            "p95": 277.44093294017796,
+            "max": 1243.6417266153326
+          }
+        },
+        "sinuosity": {
+          "train": {
+            "edges": 536,
+            "min": 1.0,
+            "median": 1.0000028599434962,
+            "mean": 1.0002975175820152,
+            "p95": 1.0002757225967036,
+            "max": 1.0614026835202723
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 1.0,
+            "median": 1.000008170618373,
+            "mean": 1.0040337412347493,
+            "p95": 1.0072239827552987,
+            "max": 1.680641013290754
+          }
+        },
+        "bearing_sin": {
+          "train": {
+            "edges": 536,
+            "min": -0.9939602947171016,
+            "median": 0.42589051222538543,
+            "mean": 0.01292644489392567,
+            "p95": 0.8817542962977573,
+            "max": 0.9999564614329509
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -0.9997436172549641,
+            "median": -0.14097615094248306,
+            "mean": -0.011656959655817645,
+            "p95": 0.8818905963386542,
+            "max": 0.9999876792605471
+          }
+        },
+        "bearing_cos": {
+          "train": {
+            "edges": 536,
+            "min": -0.9981427227365561,
+            "median": 0.41530797394060914,
+            "mean": 0.007983156583509525,
+            "p95": 0.8815438380444499,
+            "max": 0.9917899976893728
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -0.9981427227365561,
+            "median": -0.3188517667693262,
+            "mean": -0.018300295636751156,
+            "p95": 0.8830832368958592,
+            "max": 0.999996771870079
+          }
+        },
+        "oneway": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 1.0,
+            "mean": 0.9067164179104478,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 1.0,
+            "mean": 0.8558052434456929,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "bridge": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.009363295880149813,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "tunnel": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.014044943820224719,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "start_out_degree": {
+          "train": {
+            "edges": 536,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.0671641791044775,
+            "p95": 3.0,
+            "max": 4.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.0730337078651684,
+            "p95": 3.0,
+            "max": 4.0
+          }
+        },
+        "end_in_degree": {
+          "train": {
+            "edges": 536,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.0578358208955225,
+            "p95": 3.0,
+            "max": 3.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.0692883895131087,
+            "p95": 3.0,
+            "max": 3.0
+          }
+        },
+        "road_class_living_street": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0149812734082397,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_motorway": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.012172284644194757,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_motorway_link": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0037313432835820895,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.012172284644194757,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_primary": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.18470149253731344,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.20880149812734083,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "road_class_primary_link": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0018726591760299626,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_residential": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.28544776119402987,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.27247191011235955,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "road_class_secondary": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.4626865671641791,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.3529962546816479,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "road_class_secondary_link": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0028089887640449437,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_tertiary": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.022388059701492536,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.02902621722846442,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_tertiary_link": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0009363295880149813,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_trunk": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.018656716417910446,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.04400749063670412,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_trunk_link": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0056179775280898875,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_unclassified": {
+          "train": {
+            "edges": 536,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.022388059701492536,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.04400749063670412,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        }
+      },
+      "accuracy_on_unlabeled_or_unseen_classes_established": false
+    },
+    "edge_holdout": {
+      "flag_counts": {
+        "outside_train_feature_range": 116,
+        "unseen_train_road_class": 41,
+        "insufficient_train_road_class_support": 178,
+        "insufficient_train_location_support": 36,
+        "outside_study_bbox": 0
+      },
+      "any_support_flag_edges": 239,
+      "edge_flags": {
+        "42422258:42430589:0": [],
+        "42423836:42446506:0": [],
+        "42423836:9019680389:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42423885:427804211:0": [],
+        "42423885:42446504:0": [],
+        "42424789:42434434:0": [],
+        "42424789:42444991:0": [],
+        "42427369:42454378:0": [],
+        "42427371:42427369:0": [],
+        "42427371:42430265:0": [],
+        "42427374:42427371:0": [],
+        "42427374:42439834:0": [],
+        "42427381:42427374:0": [],
+        "42427381:5849918502:0": [],
+        "42427386:42427381:0": [],
+        "42427386:42444916:0": [],
+        "42427390:42427393:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42427390:42427386:0": [],
+        "42427390:42443676:0": [],
+        "42427393:42443677:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42427423:42430274:0": [],
+        "42427423:42428206:0": [],
+        "42427426:42437890:0": [],
+        "42427426:42427423:0": [],
+        "42427427:42427426:0": [],
+        "42427427:42435629:0": [],
+        "42427477:42427427:0": [],
+        "42427477:42437909:0": [],
+        "42427483:42453630:0": [],
+        "42427483:42427477:0": [],
+        "42427494:246580797:0": [],
+        "42427494:42445314:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42427494:246580466:0": [],
+        "42427786:42427787:0": [],
+        "42427786:42438544:0": [],
+        "42427787:42427797:0": [],
+        "42427787:42428223:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42427797:42430288:0": [],
+        "42427797:42427805:0": [],
+        "42427805:42427812:0": [],
+        "42427805:42438547:0": [],
+        "42427812:5545401594:0": [],
+        "42427812:4443775464:0": [],
+        "42427821:42427824:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "42427821:42437693:0": [],
+        "42427824:42430603:0": [
+          "insufficient_train_location_support"
+        ],
+        "42427824:12161224637:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "42428192:42443671:0": [],
+        "42428198:42428192:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428198:4597668040:0": [],
+        "42428201:42437881:0": [],
+        "42428201:42445867:0": [],
+        "42428201:42428198:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428206:42437881:0": [],
+        "42428212:42430274:0": [],
+        "42428220:42430279:0": [],
+        "42428223:42438544:0": [],
+        "42428223:42428220:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428227:42437686:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42428227:42427787:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428232:42430292:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42428232:42428227:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428258:42430311:0": [],
+        "42428264:42439960:0": [],
+        "42428264:42428258:0": [],
+        "42428268:42430317:0": [],
+        "42428268:42428264:0": [],
+        "42428272:42428268:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428272:42439964:0": [],
+        "42428277:42430324:0": [],
+        "42428283:42439972:0": [],
+        "42428283:42428277:0": [],
+        "42428287:42428283:0": [],
+        "42428287:42437363:0": [],
+        "42428287:42430333:0": [],
+        "42428297:42439984:0": [],
+        "42428297:42432700:0": [],
+        "42428303:42435677:0": [],
+        "42428305:42439996:0": [],
+        "42428305:42428303:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428305:12989986307:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428307:42432589:0": [],
+        "42428307:42428305:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "42428308:42440001:0": [],
+        "42428308:42428307:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42428310:42435687:0": [],
+        "42428310:42428308:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42428312:12991873791:0": [],
+        "42428312:42428310:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42428313:42435705:0": [],
+        "42428313:10594155706:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42428315:42440015:0": [],
+        "42428315:42428313:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42428321:42428315:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42429388:42432214:0": [],
+        "42429390:11728146527:0": [],
+        "42429390:6211332483:0": [],
+        "42429394:11728146527:0": [],
+        "42429394:42436431:0": [],
+        "42429412:42431154:0": [],
+        "42429412:42454325:0": [],
+        "42429412:42429431:0": [],
+        "42429431:42431156:0": [],
+        "42429659:42430263:0": [],
+        "42429661:42429659:0": [],
+        "42429661:42439275:0": [],
+        "42429662:42429661:0": [],
+        "42429662:42435610:0": [],
+        "42429663:42429662:0": [],
+        "42429663:42439280:0": [],
+        "42429664:42429663:0": [],
+        "42429664:42454381:0": [],
+        "42429874:42429876:0": [],
+        "42429874:7372860100:0": [],
+        "42429876:42445885:0": [],
+        "42429876:4597668032:0": [],
+        "42429888:42454522:0": [],
+        "42429888:42429890:0": [],
+        "42429890:42429896:0": [],
+        "42429890:2302133933:0": [],
+        "42429896:42429900:0": [],
+        "42429896:42449918:0": [],
+        "42429900:42429910:0": [],
+        "42429900:42442891:0": [],
+        "42429910:42429918:0": [],
+        "42429910:42429900:0": [],
+        "42429918:42429910:0": [],
+        "42429918:42446293:0": [],
+        "42430257:42430259:0": [],
+        "42430259:42439275:0": [],
+        "42430259:42429659:0": [],
+        "42430263:42439834:0": [],
+        "42430263:42427371:0": [],
+        "42430265:42439836:0": [],
+        "42430265:42430269:0": [],
+        "42430269:42430271:0": [],
+        "42430269:42434268:0": [],
+        "42430271:42427423:0": [],
+        "42430271:42437881:0": [],
+        "42430271:42437890:0": [],
+        "42430274:42439840:0": [],
+        "42430274:42430277:0": [],
+        "42430277:42430279:0": [],
+        "42430277:42429874:0": [],
+        "42430279:42434807:0": [],
+        "42430279:42430282:0": [],
+        "42430282:42427797:0": [],
+        "42430282:42428223:0": [],
+        "42430288:42428227:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42430288:42430292:0": [],
+        "42430292:42430295:0": [],
+        "42430292:42435422:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42430295:42430298:0": [],
+        "42430295:6223969260:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42430298:42430304:0": [],
+        "42430298:4461990857:0": [],
+        "42430304:42437644:0": [],
+        "42430304:42437654:0": [],
+        "42430304:42430308:0": [],
+        "42430308:42430311:0": [],
+        "42430308:42439952:0": [],
+        "42430311:42452973:0": [],
+        "42430311:42430314:0": [],
+        "42430314:42428264:0": [],
+        "42430314:42430317:0": [],
+        "42430317:42430320:0": [],
+        "42430317:42433604:0": [],
+        "42430320:42428272:0": [],
+        "42430320:42430324:0": [],
+        "42430324:42446488:0": [],
+        "42430324:42430329:0": [],
+        "42430329:42428283:0": [],
+        "42430329:42430333:0": [],
+        "42430333:42430338:0": [],
+        "42430333:42428287:0": [],
+        "42430333:42437358:0": [],
+        "42430338:42430342:0": [],
+        "42430338:42439981:0": [],
+        "42430342:42443556:0": [],
+        "42430342:42430344:0": [],
+        "42430344:42430347:0": [],
+        "42430344:42428297:0": [],
+        "42430347:42434072:0": [],
+        "42430347:42430350:0": [],
+        "42430350:42439994:0": [],
+        "42430350:42430352:0": [],
+        "42430352:42443528:0": [],
+        "42430352:42430356:0": [],
+        "42430356:42430358:0": [],
+        "42430356:42432585:0": [],
+        "42430358:42440153:0": [],
+        "42430358:42430361:0": [],
+        "42430361:42430363:0": [],
+        "42430361:42440004:0": [],
+        "42430363:42430367:0": [],
+        "42430363:42446353:0": [],
+        "42430367:42440012:0": [],
+        "42430367:42430371:0": [],
+        "42430371:42430375:0": [],
+        "42430375:42440020:0": [],
+        "42430589:42437914:0": [],
+        "42430589:246580466:0": [],
+        "42430589:12161232243:0": [],
+        "42430594:5730369220:0": [],
+        "42430597:42445310:0": [],
+        "42430597:42430594:0": [],
+        "42430600:42434827:0": [],
+        "42430600:42430597:0": [],
+        "42430603:42430600:0": [],
+        "42430603:42438674:0": [],
+        "42430607:42437693:0": [
+          "insufficient_train_location_support"
+        ],
+        "42430607:42427824:0": [
+          "insufficient_train_location_support"
+        ],
+        "42430629:6656315591:0": [
+          "insufficient_train_location_support"
+        ],
+        "42430633:3270031002:0": [],
+        "42430633:42430629:0": [
+          "insufficient_train_location_support"
+        ],
+        "42430633:42437678:0": [
+          "insufficient_train_location_support"
+        ],
+        "42430633:42430639:0": [],
+        "42430639:42430633:0": [],
+        "42430639:42430643:0": [],
+        "42430643:3270031031:0": [],
+        "42430643:42430639:0": [],
+        "42430643:42430646:0": [],
+        "42430646:42430643:0": [],
+        "42430646:42430651:0": [],
+        "42430651:593839894:0": [],
+        "42430651:42433644:0": [
+          "outside_train_feature_range"
+        ],
+        "42430651:42430646:0": [],
+        "42430664:9019680390:0": [],
+        "42430664:593839894:0": [],
+        "42430664:42448996:0": [],
+        "42430669:42430664:0": [],
+        "42430669:42453545:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42430673:9019680388:0": [],
+        "42430673:62915549:0": [],
+        "42430673:42430669:0": [],
+        "42430677:7280430895:0": [],
+        "42430677:62915525:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42430680:42443563:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42430680:42430677:0": [],
+        "42430685:62915527:0": [],
+        "42430685:42430680:0": [],
+        "42430688:42430685:0": [],
+        "42430688:42455761:0": [],
+        "42430691:62915531:0": [],
+        "42430691:42430688:0": [],
+        "42430694:42443534:0": [],
+        "42430694:42430691:0": [],
+        "42430698:42430694:0": [
+          "outside_train_feature_range"
+        ],
+        "42431151:4557517555:0": [],
+        "42431154:42429412:0": [],
+        "42431154:42455357:0": [],
+        "42431154:42431151:0": [],
+        "42431156:42431154:0": [],
+        "42431156:593816275:0": [
+          "outside_train_feature_range"
+        ],
+        "42431500:42429390:0": [
+          "outside_train_feature_range"
+        ],
+        "42431503:42431500:0": [
+          "outside_train_feature_range"
+        ],
+        "42431505:42431503:0": [
+          "outside_train_feature_range"
+        ],
+        "42431505:12162436970:0": [
+          "outside_train_feature_range"
+        ],
+        "42431508:42431505:0": [
+          "outside_train_feature_range"
+        ],
+        "42432214:42435596:0": [],
+        "42432436:42446488:0": [],
+        "42432436:42432438:0": [],
+        "42432438:42445916:0": [],
+        "42432438:561042200:0": [],
+        "42432444:42446949:0": [],
+        "42432580:42430356:0": [],
+        "42432580:42443528:0": [],
+        "42432585:42439996:0": [],
+        "42432585:42428307:0": [],
+        "42432589:42435684:0": [],
+        "42432589:42432594:0": [],
+        "42432594:42443532:0": [],
+        "42432594:42432598:0": [],
+        "42432598:42440170:0": [],
+        "42432598:42430698:0": [
+          "outside_train_feature_range"
+        ],
+        "42432693:42443556:0": [],
+        "42432693:42430344:0": [],
+        "42432700:42435675:0": [],
+        "42432700:42432703:0": [],
+        "42432703:42432706:0": [],
+        "42432703:42443561:0": [],
+        "42432706:42430685:0": [],
+        "42432706:42455761:0": [],
+        "42433604:42443950:0": [],
+        "42433604:42445910:0": [],
+        "42433611:42428268:0": [],
+        "42433611:42439960:0": [],
+        "42433620:42433611:0": [],
+        "42433620:42435654:0": [],
+        "42433625:42433620:0": [],
+        "42433625:4207913309:0": [],
+        "42433644:42423885:0": [],
+        "42433644:42433625:0": [
+          "outside_train_feature_range"
+        ],
+        "42434072:42434074:0": [],
+        "42434072:42432693:0": [],
+        "42434074:42445924:0": [],
+        "42434074:42434077:0": [],
+        "42434077:42443811:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42434077:42443810:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42434077:596775840:0": [],
+        "42434268:42428198:0": [],
+        "42434268:42443671:0": [],
+        "42434270:42439836:0": [],
+        "42434270:42430269:0": [],
+        "42434271:42435624:0": [],
+        "42434271:42434270:0": [],
+        "42434279:42434271:0": [],
+        "42434279:42443674:0": [],
+        "42434285:42422258:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42434285:42434279:0": [],
+        "42434285:42437914:0": [],
+        "42434427:42437663:0": [],
+        "42434427:9971300853:0": [],
+        "42434427:42437670:0": [
+          "outside_train_feature_range"
+        ],
+        "42434429:427842070:0": [],
+        "42434429:1533280147:0": [],
+        "42434429:427841052:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42434434:42434439:0": [],
+        "42434434:42455751:0": [],
+        "42434439:42437371:0": [],
+        "42434439:42437368:0": [],
+        "42434465:42437688:0": [],
+        "42434800:42428220:0": [],
+        "42434800:42429874:0": [],
+        "42434807:42434810:0": [
+          "outside_train_feature_range"
+        ],
+        "42434807:42439842:0": [],
+        "42434810:42435633:0": [],
+        "42434821:42430600:0": [],
+        "42434821:42438674:0": [],
+        "42434827:42438684:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "42434946:42437644:0": [],
+        "42434946:42430308:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42434948:42434946:0": [],
+        "42434948:42445908:0": [],
+        "42434951:42458333:0": [],
+        "42434951:561042191:0": [],
+        "42434954:42445374:0": [],
+        "42434954:42434951:0": [],
+        "42434959:42434954:0": [],
+        "42434959:42449932:0": [],
+        "42435420:42430288:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42435420:42427805:0": [],
+        "42435422:42435420:0": [],
+        "42435422:4443775465:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42435596:42435598:0": [],
+        "42435596:42436439:0": [],
+        "42435596:42439823:0": [
+          "outside_train_feature_range"
+        ],
+        "42435598:42435599:0": [],
+        "42435598:387180916:0": [],
+        "42435599:42435603:0": [],
+        "42435599:42439830:0": [],
+        "42435603:42429662:0": [],
+        "42435603:42439280:0": [],
+        "42435610:42427381:0": [],
+        "42435610:42444916:0": [],
+        "42435624:42437909:0": [],
+        "42435624:42427427:0": [],
+        "42435624:42437890:0": [],
+        "42435629:42435632:0": [],
+        "42435629:42444928:0": [],
+        "42435632:42439842:0": [],
+        "42435632:42434810:0": [],
+        "42435633:42427812:0": [],
+        "42435633:42438547:0": [],
+        "42435642:42444954:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42435642:42435644:0": [],
+        "42435644:42437663:0": [],
+        "42435644:42435645:0": [],
+        "42435644:42437654:0": [],
+        "42435645:42444960:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42435645:42435646:0": [],
+        "42435646:42439955:0": [],
+        "42435646:42435650:0": [],
+        "42435650:4491359481:0": [],
+        "42435650:42433620:0": [],
+        "42435654:42435657:0": [],
+        "42435654:42444985:0": [],
+        "42435657:42435660:0": [],
+        "42435657:42439968:0": [],
+        "42435660:42445001:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42435660:42435663:0": [],
+        "42435663:5849918504:0": [],
+        "42435663:42437363:0": [],
+        "42435663:42437368:0": [],
+        "42435671:42439984:0": [],
+        "42435671:42432700:0": [],
+        "42435675:42439990:0": [],
+        "42435675:42435677:0": [],
+        "42435677:42445020:0": [],
+        "42435677:42435680:0": [],
+        "42435680:42428305:0": [],
+        "42435680:42432589:0": [],
+        "42435684:42435687:0": [],
+        "42435684:42428308:0": [],
+        "42435687:42445025:0": [],
+        "42435687:42435702:0": [],
+        "42435702:42428312:0": [],
+        "42435702:42435705:0": [],
+        "42435705:42435707:0": [
+          "outside_train_feature_range"
+        ],
+        "42435705:1815133244:0": [
+          "outside_train_feature_range"
+        ],
+        "42435707:42428315:0": [],
+        "42436431:12162436970:0": [
+          "outside_train_feature_range"
+        ],
+        "42436431:42431503:0": [],
+        "42436439:4557517554:0": [],
+        "42436439:42435596:0": [],
+        "42436439:42429394:0": [],
+        "42436575:4597668029:0": [],
+        "42436575:42445879:0": [],
+        "42436578:42436582:0": [],
+        "42436578:42456555:0": [],
+        "42436582:42436586:0": [],
+        "42436582:42446925:0": [],
+        "42436586:4138911201:0": [],
+        "42436586:12183286739:0": [],
+        "42436746:42427786:0": [],
+        "42436746:42445404:0": [],
+        "42436748:4597668043:0": [],
+        "42436748:42445409:0": [],
+        "42436751:42436748:0": [],
+        "42436751:42446270:0": [],
+        "42436753:42436751:0": [],
+        "42436753:42445413:0": [],
+        "42436754:42436753:0": [],
+        "42436754:42442898:0": [],
+        "42436756:6572026580:0": [
+          "outside_train_feature_range"
+        ],
+        "42436756:42436754:0": [
+          "outside_train_feature_range"
+        ],
+        "42437358:42430333:0": [],
+        "42437358:42432436:0": [],
+        "42437358:42445916:0": [],
+        "42437363:42439972:0": [],
+        "42437363:42428287:0": [],
+        "42437363:42435663:0": [],
+        "42437368:42434439:0": [],
+        "42437368:42445001:0": [],
+        "42437368:42435663:0": [],
+        "42437371:9019680388:0": [],
+        "42437371:42434439:0": [],
+        "42437371:42454433:0": [],
+        "42437379:62915549:0": [],
+        "42437379:247085867:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42437644:42446701:0": [],
+        "42437644:42445365:0": [],
+        "42437644:42430304:0": [],
+        "42437654:4461990857:0": [],
+        "42437654:42435644:0": [],
+        "42437654:42430304:0": [],
+        "42437663:42444954:0": [],
+        "42437663:42434427:0": [],
+        "42437663:42435644:0": [],
+        "42437670:3270031002:0": [],
+        "42437670:42434427:0": [
+          "outside_train_feature_range"
+        ],
+        "42437670:42455735:0": [],
+        "42437678:10858288590:0": [
+          "insufficient_train_location_support"
+        ],
+        "42437678:7073877295:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "42437678:42430633:0": [
+          "insufficient_train_location_support"
+        ],
+        "42437686:42445404:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42437686:42427786:0": [],
+        "42437688:5545401594:0": [],
+        "42437688:4443775464:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42437693:42434465:0": [],
+        "42437693:1701844618:0": [],
+        "42437699:42430607:0": [
+          "insufficient_train_location_support"
+        ],
+        "42437699:42437678:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "42437881:42428201:0": [],
+        "42437881:42434268:0": [],
+        "42437881:42430271:0": [],
+        "42437890:42434270:0": [],
+        "42437890:42435624:0": [],
+        "42437890:42430271:0": [],
+        "42437909:42435624:0": [],
+        "42437909:42434279:0": [],
+        "42437909:42437914:0": [],
+        "42437914:42430589:0": [],
+        "42437914:42437909:0": [],
+        "42437914:42427483:0": [],
+        "42438544:42445888:0": [],
+        "42438544:42434800:0": [],
+        "42438547:42434807:0": [],
+        "42438547:42430282:0": [],
+        "42438672:42444933:0": [],
+        "42438672:42435633:0": [],
+        "42438674:42427821:0": [],
+        "42438674:42438672:0": [],
+        "42438684:12161224637:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "42438684:42430603:0": [
+          "insufficient_train_location_support"
+        ],
+        "42438881:42432580:0": [],
+        "42439275:42435603:0": [],
+        "42439275:42439830:0": [],
+        "42439280:42444909:0": [],
+        "42439280:42439286:0": [],
+        "42439286:42439295:0": [],
+        "42439286:42429664:0": [],
+        "42439295:11049420899:0": [],
+        "42439295:11027912164:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42439440:42435422:0": [],
+        "42439440:42430295:0": [],
+        "42439823:42435596:0": [
+          "outside_train_feature_range"
+        ],
+        "42439826:42439823:0": [
+          "outside_train_feature_range"
+        ],
+        "42439826:42435598:0": [],
+        "42439830:42430257:0": [],
+        "42439830:42439826:0": [],
+        "42439834:42435610:0": [],
+        "42439834:42429661:0": [],
+        "42439836:5849918502:0": [],
+        "42439836:42427374:0": [],
+        "42439840:42435629:0": [],
+        "42439840:42427426:0": [],
+        "42439842:42430277:0": [],
+        "42439842:42439840:0": [],
+        "42439952:42435645:0": [],
+        "42439952:42437654:0": [],
+        "42439955:42439952:0": [],
+        "42439955:42428258:0": [],
+        "42439960:42435650:0": [],
+        "42439960:42439955:0": [],
+        "42439964:42435654:0": [],
+        "42439964:42433611:0": [],
+        "42439968:42428277:0": [],
+        "42439968:42439964:0": [],
+        "42439972:42435660:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42439972:42439968:0": [],
+        "42439981:5849918504:0": [],
+        "42439981:42437363:0": [],
+        "42439984:42439981:0": [],
+        "42439984:42430342:0": [],
+        "42439990:42428297:0": [],
+        "42439990:42430347:0": [],
+        "42439994:12989986305:0": [],
+        "42439994:42439990:0": [],
+        "42439996:42439994:0": [],
+        "42439996:42430352:0": [],
+        "42440001:42430358:0": [],
+        "42440001:42432585:0": [],
+        "42440004:42440001:0": [],
+        "42440004:42428310:0": [],
+        "42440009:42430363:0": [],
+        "42440009:42440004:0": [],
+        "42440012:42428313:0": [],
+        "42440012:42440009:0": [],
+        "42440015:42430371:0": [],
+        "42440015:42440012:0": [],
+        "42440020:42440015:0": [],
+        "42440020:42428321:0": [
+          "outside_train_feature_range"
+        ],
+        "42440153:42432580:0": [],
+        "42440163:42435684:0": [],
+        "42440163:42432594:0": [],
+        "42440170:42440163:0": [],
+        "42440323:42448693:0": [],
+        "42440452:42430361:0": [],
+        "42440452:42440153:0": [],
+        "42442891:4138911201:0": [],
+        "42442895:42449918:0": [],
+        "42442895:42429900:0": [],
+        "42442898:42442895:0": [],
+        "42442902:42436754:0": [],
+        "42442906:42449926:0": [],
+        "42442906:42442902:0": [],
+        "42442910:42442906:0": [],
+        "42442913:42442910:0": [],
+        "42442913:42449928:0": [],
+        "42443528:42445926:0": [],
+        "42443528:42452353:0": [],
+        "42443532:42435680:0": [],
+        "42443532:42445020:0": [],
+        "42443534:42443532:0": [],
+        "42443534:42432598:0": [],
+        "42443556:42445920:0": [],
+        "42443556:42454428:0": [],
+        "42443561:42435671:0": [],
+        "42443561:42445011:0": [],
+        "42443563:42443561:0": [],
+        "42443563:42432706:0": [],
+        "42443570:62915509:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42443570:42453548:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42443671:42427369:0": [],
+        "42443671:42430265:0": [],
+        "42443674:42443676:0": [],
+        "42443674:42427386:0": [],
+        "42443676:42434285:0": [],
+        "42443677:42443676:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42443677:246579597:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42443680:42445899:0": [],
+        "42443680:42451674:0": [],
+        "42443807:42443810:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42443807:3639382769:0": [],
+        "42443810:42434077:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42443810:42443807:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42443810:42444043:0": [],
+        "42443811:42434077:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42443811:42445924:0": [],
+        "42443950:42452973:0": [],
+        "42443950:42430314:0": [],
+        "42443975:9421943093:0": [],
+        "42443975:42433644:0": [],
+        "42444043:42434074:0": [],
+        "42444043:42432693:0": [],
+        "42444909:42435599:0": [],
+        "42444909:4557517552:0": [],
+        "42444916:42454381:0": [],
+        "42444916:42429663:0": [],
+        "42444928:42427477:0": [],
+        "42444928:42453630:0": [],
+        "42444933:42444928:0": [],
+        "42444933:42435632:0": [],
+        "42444954:4557517549:0": [],
+        "42444954:427845226:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42444960:42437663:0": [],
+        "42444960:7037071175:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42444964:42444960:0": [],
+        "42444964:42435646:0": [],
+        "42444985:42423885:0": [
+          "outside_train_feature_range"
+        ],
+        "42444985:42433625:0": [],
+        "42444991:42435657:0": [],
+        "42444991:42444985:0": [],
+        "42445001:42434434:0": [],
+        "42445001:42444991:0": [],
+        "42445011:42454433:0": [],
+        "42445011:42437368:0": [],
+        "42445018:42432703:0": [],
+        "42445018:42435675:0": [],
+        "42445020:42452365:0": [],
+        "42445020:42445018:0": [],
+        "42445025:42440163:0": [],
+        "42445027:42445025:0": [],
+        "42445027:42435702:0": [],
+        "42445310:42434821:0": [],
+        "42445310:358447541:0": [],
+        "42445314:42434827:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "42445314:42430597:0": [],
+        "42445365:42437644:0": [],
+        "42445365:561042190:0": [],
+        "42445365:42434948:0": [],
+        "42445374:42445378:0": [],
+        "42445374:3786901743:0": [],
+        "42445374:42446935:0": [],
+        "42445378:42434959:0": [],
+        "42445378:42445382:0": [],
+        "42445378:42445374:0": [],
+        "42445382:5131026388:0": [],
+        "42445382:42445378:0": [],
+        "42445404:4597668033:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42445404:42445896:0": [],
+        "42445409:8482948064:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42445409:42456568:0": [],
+        "42445413:42442902:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42445413:42449926:0": [],
+        "42445649:42430320:0": [],
+        "42445649:42433604:0": [],
+        "42445651:42445914:0": [],
+        "42445651:42445649:0": [],
+        "42445653:561042195:0": [],
+        "42445653:561042197:0": [],
+        "42445656:42446945:0": [],
+        "42445656:42445653:0": [],
+        "42445661:42445656:0": [
+          "outside_train_feature_range"
+        ],
+        "42445766:42445769:0": [],
+        "42445766:42449341:0": [
+          "outside_train_feature_range"
+        ],
+        "42445769:246580982:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42445769:11027912161:0": [
+          "outside_train_feature_range"
+        ],
+        "42445867:4597668041:0": [],
+        "42445867:42428201:0": [],
+        "42445867:42436575:0": [],
+        "42445879:42429876:0": [],
+        "42445885:42434800:0": [],
+        "42445885:42445888:0": [],
+        "42445888:42436746:0": [],
+        "42445888:4597668030:0": [],
+        "42445896:42451674:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42445896:42445899:0": [],
+        "42445899:4597668020:0": [],
+        "42445899:42445903:0": [],
+        "42445903:42446701:0": [],
+        "42445903:42445365:0": [],
+        "42445908:561042193:0": [],
+        "42445908:42445909:0": [],
+        "42445909:42443950:0": [],
+        "42445909:42445910:0": [],
+        "42445910:561042194:0": [],
+        "42445910:42445651:0": [],
+        "42445914:561042198:0": [],
+        "42445914:42432438:0": [],
+        "42445916:11337295604:0": [
+          "outside_train_feature_range"
+        ],
+        "42445916:42437358:0": [],
+        "42445916:42445917:0": [],
+        "42445917:42454428:0": [],
+        "42445917:42445920:0": [],
+        "42445920:42443807:0": [],
+        "42445920:42444043:0": [],
+        "42445924:42445926:0": [],
+        "42445924:42452353:0": [],
+        "42445926:42438881:0": [],
+        "42446266:42446270:0": [],
+        "42446266:42436748:0": [],
+        "42446270:42446932:0": [],
+        "42446270:42446275:0": [],
+        "42446275:42442898:0": [],
+        "42446275:42436753:0": [],
+        "42446293:42429910:0": [
+          "outside_train_feature_range"
+        ],
+        "42446293:1632878994:0": [],
+        "42446353:42440452:0": [],
+        "42446488:42445914:0": [],
+        "42446488:42445649:0": [],
+        "42446504:42424789:0": [],
+        "42446504:42455751:0": [],
+        "42446506:42446504:0": [],
+        "42446668:6636032331:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42446668:42437670:0": [],
+        "42446701:42430298:0": [],
+        "42446701:42443680:0": [],
+        "42446925:12183286739:0": [],
+        "42446925:42448693:0": [],
+        "42446932:42429890:0": [],
+        "42446932:42454522:0": [],
+        "42446933:42456568:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42446933:8482948064:0": [],
+        "42446934:42446933:0": [],
+        "42446934:42449314:0": [],
+        "42446935:42446934:0": [],
+        "42446935:3786901738:0": [],
+        "42446941:42449932:0": [],
+        "42446941:42434954:0": [],
+        "42446942:42449683:0": [],
+        "42446942:42446941:0": [],
+        "42446945:42446942:0": [],
+        "42446945:42449938:0": [],
+        "42446949:42445656:0": [],
+        "42448693:4597668041:0": [],
+        "42448693:42436578:0": [],
+        "42448693:42446925:0": [],
+        "42448996:42430664:0": [],
+        "42448996:42453545:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42449308:3786901738:0": [],
+        "42449308:42446934:0": [],
+        "42449314:42442910:0": [],
+        "42449314:42449928:0": [],
+        "42449341:42439286:0": [],
+        "42449341:42444909:0": [],
+        "42449683:42453986:0": [],
+        "42449683:561042192:0": [],
+        "42449685:42446942:0": [],
+        "42449685:42449938:0": [],
+        "42449918:42446932:0": [],
+        "42449918:42446275:0": [],
+        "42449926:42446933:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42449926:42449314:0": [],
+        "42449928:42446935:0": [],
+        "42449928:42445378:0": [],
+        "42449932:42449685:0": [],
+        "42449938:42445661:0": [],
+        "42451674:42428232:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42451674:42437686:0": [],
+        "42451695:42446668:0": [],
+        "42452353:42430350:0": [],
+        "42452353:42434072:0": [],
+        "42452365:42443534:0": [],
+        "42452365:42430691:0": [],
+        "42452973:42445908:0": [],
+        "42452973:42434946:0": [],
+        "42452975:42443975:0": [],
+        "42452975:42434429:0": [],
+        "42453005:8122411159:0": [],
+        "42453005:42446949:0": [],
+        "42453545:62915549:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42453545:247085867:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "42453548:42437379:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42453555:11017187937:0": [],
+        "42453555:42443570:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42453624:449581627:0": [],
+        "42453624:42428212:0": [],
+        "42453630:42445310:0": [],
+        "42453630:42430594:0": [],
+        "42453986:42446945:0": [],
+        "42453986:42445653:0": [],
+        "42454325:42429412:0": [],
+        "42454325:42454328:0": [],
+        "42454325:4557517554:0": [],
+        "42454328:42429431:0": [],
+        "42454328:246648219:0": [],
+        "42454328:42454325:0": [],
+        "42454378:42430263:0": [],
+        "42454381:42427390:0": [],
+        "42454428:42430338:0": [],
+        "42454428:42437358:0": [],
+        "42454433:6928075146:0": [],
+        "42454433:42443563:0": [],
+        "42454522:4597668031:0": [],
+        "42454522:42446266:0": [],
+        "42455357:42431508:0": [],
+        "42455357:593816275:0": [
+          "outside_train_feature_range"
+        ],
+        "42455735:3270031028:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42455735:42452975:0": [],
+        "42455751:42423836:0": [],
+        "42455751:42437371:0": [],
+        "42455761:42445018:0": [],
+        "42455761:42452365:0": [],
+        "42456555:4597668042:0": [],
+        "42456555:42429888:0": [],
+        "42456568:4597668044:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "42456568:42449308:0": [],
+        "42458333:42449683:0": [],
+        "42458333:42446941:0": [],
+        "61274116:42434465:0": [],
+        "62915509:42430680:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "62915509:62915527:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "62915525:42453548:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "62915525:62915509:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "62915527:11017187937:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "62915531:12154598283:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "62915549:42437379:0": [],
+        "62915549:62915525:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "62915549:42430673:0": [],
+        "100522479:9140654137:0": [
+          "outside_train_feature_range"
+        ],
+        "100522479:3639382767:0": [],
+        "246579597:12161232243:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "246579597:42422258:0": [],
+        "246579753:373903786:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "246580466:42430589:0": [],
+        "246580466:42427494:0": [],
+        "246580797:42427494:0": [],
+        "246580797:246579753:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "246580982:42449341:0": [],
+        "246580982:42439295:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "246648219:42445766:0": [],
+        "246649429:11027819091:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "246650510:42437699:0": [
+          "insufficient_train_location_support"
+        ],
+        "246650510:4899886584:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "247081705:12154605956:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "247085867:247081705:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "358447541:42434821:0": [
+          "outside_train_feature_range"
+        ],
+        "358447541:42444933:0": [],
+        "358448394:427841073:0": [],
+        "358448394:42437688:0": [],
+        "373903786:11027912164:0": [],
+        "373903786:11049420899:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "387180916:4557517550:0": [],
+        "387180916:42436439:0": [],
+        "402480678:11027819091:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427804205:427804211:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "427804211:593839894:0": [],
+        "427840965:427841023:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840965:427804205:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840967:427840965:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840984:427840967:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427840998:427841062:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427840998:427840984:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:427841023:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:427850840:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:593988920:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "427841011:3276524464:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "427841023:427841034:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841023:427841011:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841034:427842140:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427841034:427841050:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841050:427845236:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427841050:427841052:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841052:427841062:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "427841062:42451695:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427841062:427841071:0": [],
+        "427841071:61274116:0": [
+          "outside_train_feature_range"
+        ],
+        "427841071:61274116:1": [],
+        "427841071:427841073:0": [],
+        "427841073:427840998:0": [],
+        "427842069:427840967:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427842070:42444964:0": [],
+        "427842070:427842069:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427842140:42434429:0": [],
+        "427845226:427845236:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427845226:427840984:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427845236:42446668:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "427850840:593988920:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "449581627:42428212:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "449581627:42428206:0": [],
+        "561042188:42445903:0": [],
+        "561042188:4597668020:0": [],
+        "561042190:3786901743:0": [],
+        "561042190:561042188:0": [],
+        "561042190:42445365:0": [],
+        "561042191:561042190:0": [],
+        "561042191:42434948:0": [],
+        "561042192:42445909:0": [],
+        "561042192:561042193:0": [],
+        "561042193:42458333:0": [],
+        "561042193:561042191:0": [],
+        "561042194:561042192:0": [],
+        "561042194:42453986:0": [],
+        "561042195:561042194:0": [],
+        "561042195:42445651:0": [],
+        "561042197:561042199:0": [],
+        "561042197:42453005:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "561042198:3639382767:0": [
+          "outside_train_feature_range"
+        ],
+        "561042198:3639382768:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "561042199:42453005:0": [],
+        "561042199:100522479:0": [],
+        "561042200:8122411159:0": [],
+        "561042200:561042198:0": [],
+        "593816275:42431156:0": [
+          "outside_train_feature_range"
+        ],
+        "593816275:246649429:0": [
+          "outside_train_feature_range"
+        ],
+        "593839894:42430651:0": [],
+        "593854257:42453555:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "593988920:42424789:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "596775840:9140654137:0": [
+          "outside_train_feature_range"
+        ],
+        "1533280147:9971300853:0": [],
+        "1533280147:42455735:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "1632878994:42436756:0": [],
+        "1701844618:427841071:0": [],
+        "1701844618:42451695:0": [],
+        "1815133244:42445027:0": [
+          "outside_train_feature_range"
+        ],
+        "2302133933:42456555:0": [],
+        "2302133933:42436582:0": [],
+        "3270031002:42437670:0": [],
+        "3270031002:42430633:0": [],
+        "3270031002:3270031028:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "3270031028:5165632724:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "3270031028:3270031030:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "3270031030:42452975:0": [],
+        "3270031031:3270031030:0": [],
+        "3270031031:5165632724:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "3276524464:427841011:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "3639382767:561042199:0": [],
+        "3639382767:3639382768:0": [],
+        "3639382768:561042195:0": [],
+        "3639382769:42443807:0": [],
+        "3639382769:42445917:0": [],
+        "3786901738:3786901743:0": [],
+        "3786901738:561042199:0": [
+          "outside_train_feature_range"
+        ],
+        "3786901743:561042190:0": [],
+        "3786901743:42434951:0": [],
+        "3786901743:42445374:0": [],
+        "3874650232:42454328:0": [],
+        "3874650232:246648219:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "4138911201:42429896:0": [],
+        "4207913309:4491359481:0": [],
+        "4207913309:9807801426:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "4443775464:42435420:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "4443775464:4443775465:0": [],
+        "4443775465:4557517549:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "4443775465:42435642:0": [],
+        "4461990857:42439440:0": [],
+        "4491359481:9807801426:0": [
+          "outside_train_feature_range"
+        ],
+        "4491359481:42444964:0": [],
+        "4557517549:427840998:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "4557517549:358448394:0": [],
+        "4557517550:42445766:0": [],
+        "4557517552:4557517550:0": [],
+        "4557517552:387180916:0": [],
+        "4557517554:42436439:0": [],
+        "4557517554:42454325:0": [],
+        "4557517555:42429394:0": [],
+        "4557517555:4557517554:0": [],
+        "4557517555:42429412:0": [],
+        "4597668020:42449308:0": [],
+        "4597668020:4597668044:0": [],
+        "4597668029:42436578:0": [],
+        "4597668029:4597668041:0": [],
+        "4597668030:42446266:0": [],
+        "4597668030:4597668031:0": [],
+        "4597668031:42445885:0": [],
+        "4597668031:4597668032:0": [],
+        "4597668032:42429888:0": [],
+        "4597668032:4597668042:0": [],
+        "4597668033:42445409:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "4597668033:4597668043:0": [],
+        "4597668039:42428192:0": [],
+        "4597668040:42440323:0": [],
+        "4597668040:4597668039:0": [],
+        "4597668041:42448693:0": [],
+        "4597668041:42445867:0": [],
+        "4597668041:4597668040:0": [],
+        "4597668042:42445879:0": [],
+        "4597668042:4597668029:0": [],
+        "4597668043:42436746:0": [],
+        "4597668043:4597668030:0": [],
+        "4597668044:42445896:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "4597668044:4597668033:0": [],
+        "4872623863:42454381:0": [],
+        "4872623863:42427393:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "4899886584:12161224646:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "5131026388:42442913:0": [],
+        "5131026388:42445382:0": [],
+        "5165632724:42430639:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "5545401594:42427821:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "5545401594:42438672:0": [],
+        "5730369220:42427483:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "5730369220:246580466:0": [],
+        "5849918502:42434271:0": [],
+        "5849918502:42443674:0": [],
+        "5849918504:42445011:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "5849918504:42435671:0": [],
+        "6211332483:42429388:0": [],
+        "6211332483:42429390:0": [],
+        "6223969260:42443680:0": [],
+        "6223969260:42428232:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "6339939226:42430607:0": [
+          "insufficient_train_location_support"
+        ],
+        "6572026580:42436756:0": [
+          "outside_train_feature_range"
+        ],
+        "6575692624:42448996:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "6575692624:247081705:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "6636032331:3270031002:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "6636032331:6656258478:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "6656258478:42430629:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "6656315591:6339939226:0": [
+          "insufficient_train_location_support"
+        ],
+        "6656315591:6656258478:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "6928075146:42454433:0": [],
+        "6928075146:42430677:0": [],
+        "7037071175:1533280147:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "7037071175:427842070:0": [],
+        "7073877295:6575692624:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "7280430895:9019680388:0": [],
+        "7280430895:42430673:0": [],
+        "7372860100:42453624:0": [],
+        "7372860100:7372860102:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "7372860102:42453624:0": [],
+        "7372860102:42428201:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "8122411159:42432444:0": [],
+        "8288270047:246580982:0": [],
+        "8288270047:11027912161:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "8482948064:42445413:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "8482948064:42436751:0": [],
+        "9019680388:42430673:0": [],
+        "9019680388:9019680389:0": [],
+        "9019680388:42437371:0": [],
+        "9019680389:42430669:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "9019680389:9019680390:0": [],
+        "9019680390:11252642361:0": [],
+        "9140654137:100522479:0": [
+          "outside_train_feature_range"
+        ],
+        "9421943093:42430646:0": [],
+        "9421943093:3270031031:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "9807801426:42443975:0": [
+          "outside_train_feature_range"
+        ],
+        "9807801426:427842069:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "9971300853:42434427:0": [],
+        "9971300853:7037071175:0": [],
+        "10594155706:42428312:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "10594155706:12991873791:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "10858288590:42437678:0": [
+          "insufficient_train_location_support"
+        ],
+        "10858288590:246650510:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "11017187936:42430694:0": [
+          "outside_train_feature_range"
+        ],
+        "11017187937:42430688:0": [],
+        "11017187937:62915531:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "11027819091:42445769:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "11027819091:3874650232:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "11027912161:402480678:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "11027912164:4872623863:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "11027912164:42429664:0": [],
+        "11049420899:42439295:0": [],
+        "11049420899:8288270047:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "11252642361:42446506:0": [],
+        "11337295604:42432444:0": [],
+        "11337295604:42445916:0": [
+          "outside_train_feature_range"
+        ],
+        "11728146527:42436431:0": [
+          "outside_train_feature_range"
+        ],
+        "11728146527:42429390:0": [],
+        "12154598283:593854257:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12154598283:11017187936:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "12154605956:10858288590:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "12154605956:7073877295:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "12161224637:4899886584:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "12161224637:42437699:0": [
+          "insufficient_train_road_class_support",
+          "insufficient_train_location_support"
+        ],
+        "12161224646:42445314:0": [],
+        "12161224646:246580797:0": [
+          "insufficient_train_road_class_support"
+        ],
+        "12161232243:246579753:0": [],
+        "12161232243:42427494:0": [
+          "outside_train_feature_range",
+          "insufficient_train_road_class_support"
+        ],
+        "12162436970:42431151:0": [
+          "outside_train_feature_range"
+        ],
+        "12162436970:42455357:0": [
+          "outside_train_feature_range"
+        ],
+        "12183286739:42436586:0": [],
+        "12183286739:42446925:0": [],
+        "12989986304:12989986305:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12989986305:42428303:0": [],
+        "12989986305:12989986304:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12989986307:42428305:0": [
+          "outside_train_feature_range",
+          "unseen_train_road_class",
+          "insufficient_train_road_class_support"
+        ],
+        "12991873791:42440009:0": []
+      },
+      "feature_distributions": {
+        "start_latitude": {
+          "train": {
+            "edges": 356,
+            "min": 40.738686,
+            "median": 40.749669350000005,
+            "mean": 40.750427396348314,
+            "p95": 40.7626702,
+            "max": 40.7647981
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 40.7385578,
+            "median": 40.7504574,
+            "mean": 40.750711296348314,
+            "p95": 40.762896735,
+            "max": 40.7654973
+          }
+        },
+        "start_longitude": {
+          "train": {
+            "edges": 356,
+            "min": -74.00896,
+            "median": -73.98835439999999,
+            "mean": -73.98958463764046,
+            "p95": -73.97765815,
+            "max": -73.9758876
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -74.0099368,
+            "median": -73.991177,
+            "mean": -73.99173006198501,
+            "p95": -73.97768242,
+            "max": -73.9756299
+          }
+        },
+        "end_latitude": {
+          "train": {
+            "edges": 356,
+            "min": 40.738686,
+            "median": 40.74971685,
+            "mean": 40.75042173033708,
+            "p95": 40.7628026,
+            "max": 40.7648743
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 40.7385578,
+            "median": 40.7504574,
+            "mean": 40.750705056928844,
+            "p95": 40.7628026,
+            "max": 40.7654973
+          }
+        },
+        "end_longitude": {
+          "train": {
+            "edges": 356,
+            "min": -74.00896,
+            "median": -73.9887756,
+            "mean": -73.98960733960675,
+            "p95": -73.97743755,
+            "max": -73.9757944
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -74.0099368,
+            "median": -73.991177,
+            "mean": -73.99175753764044,
+            "p95": -73.977761075,
+            "max": -73.9756299
+          }
+        },
+        "centroid_x_m": {
+          "train": {
+            "edges": 356,
+            "min": 583683.1521807485,
+            "median": 585392.2607464071,
+            "mean": 585296.931858299,
+            "p95": 586293.061352258,
+            "max": 586460.3532106008
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 583608.6551401244,
+            "median": 585165.9179421812,
+            "mean": 585115.1929656111,
+            "p95": 586299.5336247777,
+            "max": 586481.6814373388
+          }
+        },
+        "centroid_y_m": {
+          "train": {
+            "edges": 356,
+            "min": 4510265.558332918,
+            "median": 4511493.342890719,
+            "mean": 4511543.488625546,
+            "p95": 4512891.5646696575,
+            "max": 4513103.716729239
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 4510231.927331736,
+            "median": 4511564.8519054,
+            "mean": 4511572.78545158,
+            "p95": 4512918.699020347,
+            "max": 4513200.179663956
+          }
+        },
+        "length_m": {
+          "train": {
+            "edges": 356,
+            "min": 7.5731921870652705,
+            "median": 84.43255103705091,
+            "mean": 135.3434322901673,
+            "p95": 277.18663401690367,
+            "max": 312.018208469071
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 4.8376867846794775,
+            "median": 84.67820142069988,
+            "mean": 132.90188489070925,
+            "p95": 277.44093294017796,
+            "max": 1243.6417266153326
+          }
+        },
+        "sinuosity": {
+          "train": {
+            "edges": 356,
+            "min": 1.0,
+            "median": 1.0000028599434962,
+            "mean": 1.000315341538288,
+            "p95": 1.0002275008402997,
+            "max": 1.0614026835202723
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 1.0,
+            "median": 1.000008170618373,
+            "mean": 1.0040337412347493,
+            "p95": 1.0072239827552987,
+            "max": 1.680641013290754
+          }
+        },
+        "bearing_sin": {
+          "train": {
+            "edges": 356,
+            "min": -0.9243959466728692,
+            "median": -0.1267920678771086,
+            "mean": 0.0009095495573009283,
+            "p95": 0.8815887010223594,
+            "max": 0.9873172494130671
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -0.9997436172549641,
+            "median": -0.14097615094248306,
+            "mean": -0.011656959655817645,
+            "p95": 0.8818905963386542,
+            "max": 0.9999876792605471
+          }
+        },
+        "bearing_cos": {
+          "train": {
+            "edges": 356,
+            "min": -0.9981427227365561,
+            "median": -0.46166968592728913,
+            "mean": -0.014449629009164114,
+            "p95": 0.8817971199946538,
+            "max": 0.9648841835022678
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": -0.9981427227365561,
+            "median": -0.3188517667693262,
+            "mean": -0.018300295636751156,
+            "p95": 0.8830832368958592,
+            "max": 0.999996771870079
+          }
+        },
+        "oneway": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 1.0,
+            "mean": 0.9325842696629213,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 1.0,
+            "mean": 0.8558052434456929,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "bridge": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.009363295880149813,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "tunnel": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.014044943820224719,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "start_out_degree": {
+          "train": {
+            "edges": 356,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.0702247191011236,
+            "p95": 3.0,
+            "max": 4.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.0730337078651684,
+            "p95": 3.0,
+            "max": 4.0
+          }
+        },
+        "end_in_degree": {
+          "train": {
+            "edges": 356,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.053370786516854,
+            "p95": 3.0,
+            "max": 3.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 1.0,
+            "median": 2.0,
+            "mean": 2.0692883895131087,
+            "p95": 3.0,
+            "max": 3.0
+          }
+        },
+        "road_class_living_street": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0149812734082397,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_motorway": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.012172284644194757,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_motorway_link": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0028089887640449437,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.012172284644194757,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_primary": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.19662921348314608,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.20880149812734083,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "road_class_primary_link": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0018726591760299626,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_residential": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.3089887640449438,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.27247191011235955,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "road_class_secondary": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.4241573033707865,
+            "p95": 1.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.3529962546816479,
+            "p95": 1.0,
+            "max": 1.0
+          }
+        },
+        "road_class_secondary_link": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0028089887640449437,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_tertiary": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.025280898876404494,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.02902621722846442,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_tertiary_link": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0009363295880149813,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_trunk": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.016853932584269662,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.04400749063670412,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_trunk_link": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0056179775280898875,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        },
+        "road_class_unclassified": {
+          "train": {
+            "edges": 356,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.025280898876404494,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "all_graph": {
+            "edges": 1068,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.04400749063670412,
+            "p95": 0.0,
+            "max": 1.0
+          }
+        }
+      },
+      "accuracy_on_unlabeled_or_unseen_classes_established": false
+    }
+  },
+  "bbox": {
+    "west": -74.011,
+    "south": 40.7385,
+    "east": -73.9754,
+    "north": 40.7655
+  },
+  "temporal_training_calendar_range": [
+    "2019-03-01 00:00:00",
+    "2019-03-07 23:00:00"
+  ],
+  "timezone_policy": "Features use America/New_York local wall time. Aware datetimes convert to New York; naive datetimes are interpreted in New York. Reject ambiguous/nonexistent naive DST times; use an aware datetime with explicit offset to disambiguate a repeated hour. Dates beyond the training year/months are allowed with a distribution-shift warning.",
+  "positive_prediction_policy": "Reject nonfinite raw predictions; floor finite values below minimum positive TRAIN speed (mph). No threshold search or road-class fallback.",
+  "input_sha256": {
+    "data\\uber_movement\\phase3d\\metadata.json": "68eae6b65a9b7955febb383aa0471dac4989feef904905d6b3a59c4acfac25bc",
+    "data\\taxi\\train.parquet": "6a264996c02094eef53a73fc3c95a71970ef43a131e27b837d4e57f27d532f03",
+    "data\\taxi\\val.parquet": "adfc1d7a9fc0aeb4d430005d2e911e5623b5a539bc1e0d4cdfb5eecf8f113fb8",
+    "data\\taxi\\test.parquet": "5c3577f2c8038d8918e173e1574e956fea485c1becc2686d699044f3052dacb8",
+    "config\\road.json": "5bd1a9ab45c86092589d80d5f6fc9346c40a564792c0c7a3b64a70ed56c028bb",
+    "config\\taxi.json": "3948afb858107ef2e4ec02d5a4e124cccd6a12ec333afd5e6aacaf191818ea8d",
+    "data\\road\\manhattan_working.graphml": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "data\\road\\manhattan.graphml": "7d01e77c9829d925653c8778b2d4ec3f984a31d1fc62bb5d3a82ef54af5ffd67",
+    "data\\road\\metadata.json": "4885e917815390c1b69cd43c8c00518c43e01e300fb95fe5ec064e23b3a790dd",
+    "ml/preprocess.py": "56a5ec55f63dea3b05d88e4469cd10ddb94aa26edb9f0fcad09108459aa3156e",
+    "requirements.lock.txt": "2987ea9d5f0db7304959b8da42b88ba329c778317492f924699f46433e20e39f",
+    "data/taxi/metadata.json": "976d359ec2fbe3dcd80ecf9e104c2304f207f987540f16f7657e0e99e1ffc67f",
+    "data\\taxi\\raw\\train.csv": "fc8c777a4ab99a362d8b6b6f2038ff8a2c4625b9593248a47352d0d26fa99927",
+    "ml/train_eta.py": "35dd3ec809d2488fd1b7553e543d56600b3a157a8fe2d381cf73889d25dcf04f",
+    "ml/eta.py": "ef51fd97bdb2fa2ba461ad1f894e629ec5671111aac6cf3fc4919ff4cb8c5e5d",
+    "config/eta.json": "6559fdf299221523b15d24a37e22c41b50d3e9b3eaaf2c4470ffec514b15fd5c",
+    "requirements-eta.txt": "97dfad88c104ab744e5258aeb67ebc60a4b719a69b4743fd8612c4ea053c8c9c",
+    "ml/artifacts/eta_lightgbm.txt": "2cf9384ca282e799a799f9419ac894cf2004f0dd75ec3d40f981ce80e4144880",
+    "ml/artifacts/eta_metrics.json": "1e0b86a8a557f863165da38f20759f99b5acaed2fdbed4f27caf9a56fea7c4d9",
+    "data\\uber_movement\\feasibility\\road.csv": "c37b6ddedb05cf094490e8216c90c91c66708083652063566de461aaa7f9a853",
+    "data\\uber_movement\\feasibility\\hourly_speed_mat_2019_3.npz": "f11736f09e57cdfb541db07d8a1f582f0815d0cef96b99daec53d3e91f220d51",
+    "config\\edge_speed.json": "9db9c49b1ed27b8e3d48eef6b702d4dcdc615bcd21af334f877338c241009532",
+    "ml\\prepare_edge_speed.py": "a33aa50981d28fffbef4305689439008dc01d7a58384be506214c67c1abfc0d7",
+    "ml\\fetch_edge_history.py": "bf6bdc61681786bd56bd83bdebba6a680c7f0b413e361a1cdccce3f701219d91",
+    "data\\uber_movement\\phase3d\\edge_features.parquet": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "data\\uber_movement\\phase3d\\mapping.parquet": "163118a26c93e41e2870ea05fe1d69a81081b50141fbd77e95813e2940fd572e",
+    "data\\uber_movement\\phase3d\\observations.parquet": "e1493f21f1dfaad91dfaa714cd2431f32599464146487ae47a8ee81814b7b745",
+    "data\\uber_movement\\phase3d\\temporal_slots.parquet": "4e73c9661541c4c5e7bb08bf4ae1d2021f57b6254378a993f192b442a10d9aea",
+    "data\\uber_movement\\phase3d\\history\\manifest.json": "d2772d477ea4a97bf3e76da58f6bf8a038aae964c0767a4b37484ec094ef0288"
+  },
+  "model_sha256": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+  "edge_holdout_model_sha256": "d59f20a692043a920d17f6831018e1553927b1e93fbd8d724beecb861fcda6ab",
+  "split_summary": {
+    "temporal_split": {
+      "train": {
+        "observations": 78749,
+        "edges": 536,
+        "groups": 429,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-07 23:00:00"
+      },
+      "val": {
+        "observations": 23099,
+        "edges": 536,
+        "groups": 429,
+        "departure_min_local": "2019-03-08 00:00:00",
+        "departure_max_local": "2019-03-09 23:00:00"
+      },
+      "test": {
+        "observations": 20274,
+        "edges": 535,
+        "groups": 428,
+        "departure_min_local": "2019-03-10 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      }
+    },
+    "edge_holdout_split": {
+      "train": {
+        "observations": 80564,
+        "edges": 356,
+        "groups": 291,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      },
+      "val": {
+        "observations": 21341,
+        "edges": 93,
+        "groups": 74,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      },
+      "test": {
+        "observations": 20217,
+        "edges": 89,
+        "groups": 66,
+        "departure_min_local": "2019-03-01 00:00:00",
+        "departure_max_local": "2019-03-11 19:00:00"
+      }
+    }
+  },
+  "inference_threads": 4,
+  "configuration": {
+    "seed": 42,
+    "n_jobs": 4,
+    "early_stopping_rounds": 60,
+    "base_parameters": {
+      "objective": "regression_l1",
+      "metric": "None",
+      "n_estimators": 1200,
+      "learning_rate": 0.04,
+      "verbosity": -1,
+      "deterministic": true,
+      "force_col_wise": true
+    },
+    "candidates": [
+      {
+        "num_leaves": 31,
+        "min_child_samples": 50,
+        "reg_lambda": 1.0
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 100,
+        "reg_lambda": 5.0
+      },
+      {
+        "num_leaves": 31,
+        "min_child_samples": 100,
+        "reg_lambda": 10.0,
+        "learning_rate": 0.025
+      }
+    ],
+    "positive_policy": "Reject nonfinite raw predictions; floor finite values below minimum positive TRAIN speed (mph). No threshold search or road-class fallback.",
+    "peak_weekdays_monday_0": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "peak_hours": [
+      7,
+      8,
+      9,
+      16,
+      17,
+      18,
+      19
+    ],
+    "support_min_edges_per_class_or_cell": 10,
+    "support_min_groups_per_class_or_cell": 3,
+    "benchmark_date": "2019-03-04"
+  },
+  "split_identity_sha256": {
+    "temporal": {
+      "train": "ff2bfad269d2a78eeaa36d5ae6c0dd3bd6929ac47be2b2cbd6a3fed120959b82",
+      "val": "49dac6c74ea9ede0d24675e06448a46464dc792b3f3da6d688286a3880b3bcdd",
+      "test": "1c473a2e528d83c8f38a358dc831b2d4df503de78af2518340c6830147e38204"
+    },
+    "edge_holdout": {
+      "train": "9e0a332acfe871d09d6bf257171fd688a1ae768e50bfa5fbe5f05a0467a12c3c",
+      "val": "d87aaebd4766360f2d238359f8c7a1bceb05f5a359c97301533cd60b606230af",
+      "test": "243701f0279e5813e54831205ba7e31bab88e2721deaa13b92e1e80d1011738d"
+    }
+  },
+  "versions": {
+    "python": "3.12.7",
+    "lightgbm": "4.6.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  },
+  "runtime_platform": {
+    "system": "Windows",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+  },
+  "code_sha256": {
+    "ml/train_edge_speed.py": "7ccd8295a754842a7f695283c108da6715ffd2d6a4d8c517e5ba66acd91944a7",
+    "ml/edge_speed.py": "d018b8c83ae52fe0134ad0f8fade2755233022c1a39cab322e602669a794ea46",
+    "config/edge_training.json": "3b4c97f32327484716a759d166e99689d8d913d4868dee4abcb689a3c06c9d0e",
+    "requirements-eta.txt": "97dfad88c104ab744e5258aeb67ebc60a4b719a69b4743fd8612c4ea053c8c9c"
+  },
+  "limitations": [
+    "Observed mean-speed-derived times are not directly measured traversal times or simulator actual times.",
+    "Temporal and edge-holdout experiments reuse observations; they are different protocols, not independent datasets.",
+    "Correlated observations within segments: report observation, edge, group counts and macro errors; no IID confidence claims.",
+    "No ground truth for unlabeled classes or edges: producing speeds on every edge does not establish their accuracy.",
+    "Uber March 2019 does not establish current traffic, seasonality, holidays or delivery-vehicle accuracy. No Taxi 2016 labels pooled.",
+    "Unseen-class one-hot features are not learned; marginal range flags do not establish joint support.",
+    "No A* modification, fastest-path guarantee or per-class routing fallback in Phase 3E."
+  ],
+  "metrics_sha256": "f6e9e31cccb0aba8eaf03cd3fda08dbdcb79c94f9c3c9db5cef0a424164a0364",
+  "protocol_metrics": {
+    "temporal": {
+      "train": {
+        "lightgbm": {
+          "count": 78749,
+          "edges": 536,
+          "physical_groups": 429,
+          "speed_mph": {
+            "mae": 1.3773091606051973,
+            "rmse": 2.0088741016135647,
+            "bias": 0.10093053349339018,
+            "median_ae": 0.9600954223635441,
+            "p90_ae": 3.120643983011555
+          },
+          "derived_time_seconds": {
+            "mae": 4.509832546759866,
+            "rmse": 13.055077048725371,
+            "bias": -1.6430878483882563,
+            "median_ae": 1.0176669176061797,
+            "p90_ae": 10.92458296536464
+          },
+          "macro_edge_mae_mph": 1.414567577228239,
+          "macro_physical_group_mae_mph": 1.4245062305969618
+        },
+        "baseline_global_train_median": {
+          "count": 78749,
+          "edges": 536,
+          "physical_groups": 429,
+          "speed_mph": {
+            "mae": 5.058243888811286,
+            "rmse": 6.033677960821622,
+            "bias": -0.20316245285654408,
+            "median_ae": 4.719000000000001,
+            "p90_ae": 9.553999999999998
+          },
+          "derived_time_seconds": {
+            "mae": 12.029483828216634,
+            "rmse": 26.93686468478059,
+            "bias": -8.690129063340205,
+            "median_ae": 4.353534926365846,
+            "p90_ae": 30.21557470661659
+          },
+          "macro_edge_mae_mph": 5.068057256735649,
+          "macro_physical_group_mae_mph": 5.076549128515678
+        }
+      },
+      "val": {
+        "lightgbm": {
+          "count": 23099,
+          "edges": 536,
+          "physical_groups": 429,
+          "speed_mph": {
+            "mae": 2.0283359867036177,
+            "rmse": 2.8937645997992107,
+            "bias": 0.5210386250212761,
+            "median_ae": 1.4529057647224182,
+            "p90_ae": 4.464569129526615
+          },
+          "derived_time_seconds": {
+            "mae": 7.426024314677488,
+            "rmse": 20.96998628219677,
+            "bias": -4.777579492103304,
+            "median_ae": 1.761325263158417,
+            "p90_ae": 16.827165238771105
+          },
+          "macro_edge_mae_mph": 2.050069181298074,
+          "macro_physical_group_mae_mph": 2.061632630499197
+        },
+        "baseline_global_train_median": {
+          "count": 23099,
+          "edges": 536,
+          "physical_groups": 429,
+          "speed_mph": {
+            "mae": 5.195950733798,
+            "rmse": 6.173614420249604,
+            "bias": 0.5272022165461709,
+            "median_ae": 4.880000000000001,
+            "p90_ae": 9.821
+          },
+          "derived_time_seconds": {
+            "mae": 14.690230777226795,
+            "rmse": 33.1029220399216,
+            "bias": -11.711484250032028,
+            "median_ae": 4.615171552882302,
+            "p90_ae": 36.631983362285716
+          },
+          "macro_edge_mae_mph": 5.22524158618198,
+          "macro_physical_group_mae_mph": 5.229471278533556
+        }
+      },
+      "test": {
+        "lightgbm": {
+          "count": 20274,
+          "edges": 535,
+          "physical_groups": 428,
+          "speed_mph": {
+            "mae": 1.9045859275144226,
+            "rmse": 2.69581526805073,
+            "bias": 0.7465720660904883,
+            "median_ae": 1.3820661330496486,
+            "p90_ae": 4.105967164928703
+          },
+          "derived_time_seconds": {
+            "mae": 5.4444301888374005,
+            "rmse": 15.084173201130875,
+            "bias": -3.6939735951592545,
+            "median_ae": 1.3087140162728161,
+            "p90_ae": 12.671658936558007
+          },
+          "macro_edge_mae_mph": 1.9395403160008866,
+          "macro_physical_group_mae_mph": 1.958811520667789
+        },
+        "baseline_global_train_median": {
+          "count": 20274,
+          "edges": 535,
+          "physical_groups": 428,
+          "speed_mph": {
+            "mae": 5.200800779323272,
+            "rmse": 6.186447134799755,
+            "bias": -0.6825417283219886,
+            "median_ae": 4.883000000000001,
+            "p90_ae": 9.785
+          },
+          "derived_time_seconds": {
+            "mae": 11.046996442383943,
+            "rmse": 23.32262963432095,
+            "bias": -7.315773532712742,
+            "median_ae": 4.488564891059517,
+            "p90_ae": 28.2970557746507
+          },
+          "macro_edge_mae_mph": 5.179983723204744,
+          "macro_physical_group_mae_mph": 5.17698940346872
+        }
+      }
+    },
+    "edge_holdout": {
+      "train": {
+        "lightgbm": {
+          "count": 80564,
+          "edges": 356,
+          "physical_groups": 291,
+          "speed_mph": {
+            "mae": 1.478977846945044,
+            "rmse": 2.1438892449823967,
+            "bias": 0.11717623267969679,
+            "median_ae": 1.0431326151412676,
+            "p90_ae": 3.2942029263103003
+          },
+          "derived_time_seconds": {
+            "mae": 5.111992777235543,
+            "rmse": 14.837666413669053,
+            "bias": -1.9412600969717044,
+            "median_ae": 1.1518960920296495,
+            "p90_ae": 12.046889931645072
+          },
+          "macro_edge_mae_mph": 1.5389717489075228,
+          "macro_physical_group_mae_mph": 1.5580177041559629
+        },
+        "baseline_global_train_median": {
+          "count": 80564,
+          "edges": 356,
+          "physical_groups": 291,
+          "speed_mph": {
+            "mae": 5.065544933220794,
+            "rmse": 6.031114948940395,
+            "bias": -0.14315952534630808,
+            "median_ae": 4.7330000000000005,
+            "p90_ae": 9.606000000000002
+          },
+          "derived_time_seconds": {
+            "mae": 12.789309571563674,
+            "rmse": 29.072852730737903,
+            "bias": -9.444079328599532,
+            "median_ae": 4.37495076007733,
+            "p90_ae": 31.98206129063602
+          },
+          "macro_edge_mae_mph": 5.086854641168644,
+          "macro_physical_group_mae_mph": 5.0926226378377395
+        }
+      },
+      "val": {
+        "lightgbm": {
+          "count": 21341,
+          "edges": 93,
+          "physical_groups": 74,
+          "speed_mph": {
+            "mae": 2.968599989737732,
+            "rmse": 3.8690249369147116,
+            "bias": 0.37657065674115636,
+            "median_ae": 2.3428701621355152,
+            "p90_ae": 6.363779984064603
+          },
+          "derived_time_seconds": {
+            "mae": 7.464323707828354,
+            "rmse": 15.093908358128159,
+            "bias": -2.648886151481792,
+            "median_ae": 2.7924695648110003,
+            "p90_ae": 19.311323329839546
+          },
+          "macro_edge_mae_mph": 2.95557426273314,
+          "macro_physical_group_mae_mph": 2.927005877047868
+        },
+        "baseline_global_train_median": {
+          "count": 21341,
+          "edges": 93,
+          "physical_groups": 74,
+          "speed_mph": {
+            "mae": 5.289265123471252,
+            "rmse": 6.264460638354996,
+            "bias": 0.15265240616653414,
+            "median_ae": 5.036,
+            "p90_ae": 9.539000000000001
+          },
+          "derived_time_seconds": {
+            "mae": 11.895876352345308,
+            "rmse": 22.22874469908597,
+            "bias": -8.707261298261535,
+            "median_ae": 4.760334005614347,
+            "p90_ae": 31.33474928820196
+          },
+          "macro_edge_mae_mph": 5.2681037482617805,
+          "macro_physical_group_mae_mph": 5.376191805982402
+        }
+      },
+      "test": {
+        "lightgbm": {
+          "count": 20217,
+          "edges": 89,
+          "physical_groups": 66,
+          "speed_mph": {
+            "mae": 3.1470913164170224,
+            "rmse": 3.964502460477979,
+            "bias": 0.15336255405261492,
+            "median_ae": 2.675433430003533,
+            "p90_ae": 6.369907516712327
+          },
+          "derived_time_seconds": {
+            "mae": 8.226031472897075,
+            "rmse": 19.99843248243418,
+            "bias": -3.2578229777228467,
+            "median_ae": 2.6369004123719435,
+            "p90_ae": 19.809191471127836
+          },
+          "macro_edge_mae_mph": 3.1908942953463604,
+          "macro_physical_group_mae_mph": 3.1261319218942503
+        },
+        "baseline_global_train_median": {
+          "count": 20217,
+          "edges": 89,
+          "physical_groups": 66,
+          "speed_mph": {
+            "mae": 5.085212840678637,
+            "rmse": 6.113011471017701,
+            "bias": -0.5064031260820097,
+            "median_ae": 4.643000000000001,
+            "p90_ae": 9.887400000000003
+          },
+          "derived_time_seconds": {
+            "mae": 11.181087584943992,
+            "rmse": 27.05671159425516,
+            "bias": -7.682221685365951,
+            "median_ae": 4.3175899258946675,
+            "p90_ae": 26.012072069423088
+          },
+          "macro_edge_mae_mph": 5.079475225434636,
+          "macro_physical_group_mae_mph": 4.960907670679598
+        }
+      }
+    }
+  },
+  "batch_benchmarks": {
+    "100_edges_08h": {
+      "repeats": 3,
+      "warmup_runs": 1,
+      "runs": [
+        {
+          "feature_seconds": 0.008003199938684702,
+          "prediction_seconds": 0.0031250999309122562,
+          "conversion_seconds": 0.0006454000249505043,
+          "total_seconds": 0.011773699894547462,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.0087546999566257,
+          "prediction_seconds": 0.003116999752819538,
+          "conversion_seconds": 0.0005456004291772842,
+          "total_seconds": 0.012417300138622522,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.007986099924892187,
+          "prediction_seconds": 0.0028881002217531204,
+          "conversion_seconds": 0.0006234999746084213,
+          "total_seconds": 0.011497700121253729,
+          "floor_applied_count": 0
+        }
+      ],
+      "median_seconds": {
+        "feature_seconds": 0.008003199938684702,
+        "prediction_seconds": 0.003116999752819538,
+        "conversion_seconds": 0.0006234999746084213,
+        "total_seconds": 0.011773699894547462
+      },
+      "speed_mph_min_max": [
+        4.640593157562577,
+        24.549706377990322
+      ],
+      "travel_time_seconds_min_max": [
+        1.453026119318296,
+        78.35512404512313
+      ],
+      "output_rows": 100,
+      "support_flagged_edges": 10
+    },
+    "1068_edges_08h": {
+      "repeats": 3,
+      "warmup_runs": 1,
+      "runs": [
+        {
+          "feature_seconds": 0.011601000092923641,
+          "prediction_seconds": 0.024873100221157074,
+          "conversion_seconds": 0.0011085998266935349,
+          "total_seconds": 0.03758270014077425,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.011765599716454744,
+          "prediction_seconds": 0.024188300129026175,
+          "conversion_seconds": 0.0010052002035081387,
+          "total_seconds": 0.03695910004898906,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.011475499719381332,
+          "prediction_seconds": 0.027267400175333023,
+          "conversion_seconds": 0.0017623999156057835,
+          "total_seconds": 0.04050529981032014,
+          "floor_applied_count": 0
+        }
+      ],
+      "median_seconds": {
+        "feature_seconds": 0.011601000092923641,
+        "prediction_seconds": 0.024873100221157074,
+        "conversion_seconds": 0.0011085998266935349,
+        "total_seconds": 0.03758270014077425
+      },
+      "speed_mph_min_max": [
+        3.560661589033672,
+        32.53700052703387
+      ],
+      "travel_time_seconds_min_max": [
+        0.8397269106860621,
+        238.68545421991078
+      ],
+      "output_rows": 1068,
+      "support_flagged_edges": 109
+    },
+    "1068_edges_12h": {
+      "repeats": 3,
+      "warmup_runs": 1,
+      "runs": [
+        {
+          "feature_seconds": 0.010432499926537275,
+          "prediction_seconds": 0.02350750006735325,
+          "conversion_seconds": 0.0008478998206555843,
+          "total_seconds": 0.03478789981454611,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.0119377002120018,
+          "prediction_seconds": 0.022381999995559454,
+          "conversion_seconds": 0.0009058001451194286,
+          "total_seconds": 0.03522550035268068,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.010725000407546759,
+          "prediction_seconds": 0.0228899996727705,
+          "conversion_seconds": 0.0008451002649962902,
+          "total_seconds": 0.03446010034531355,
+          "floor_applied_count": 0
+        }
+      ],
+      "median_seconds": {
+        "feature_seconds": 0.010725000407546759,
+        "prediction_seconds": 0.0228899996727705,
+        "conversion_seconds": 0.0008478998206555843,
+        "total_seconds": 0.03478789981454611
+      },
+      "speed_mph_min_max": [
+        4.21995168333928,
+        34.23446207028356
+      ],
+      "travel_time_seconds_min_max": [
+        0.7697384871290698,
+        229.70149918931003
+      ],
+      "output_rows": 1068,
+      "support_flagged_edges": 109
+    },
+    "1068_edges_17h": {
+      "repeats": 3,
+      "warmup_runs": 1,
+      "runs": [
+        {
+          "feature_seconds": 0.010821499861776829,
+          "prediction_seconds": 0.021928099915385246,
+          "conversion_seconds": 0.0009050001390278339,
+          "total_seconds": 0.03365459991618991,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.011392999906092882,
+          "prediction_seconds": 0.022576500196009874,
+          "conversion_seconds": 0.0008676000870764256,
+          "total_seconds": 0.03483710018917918,
+          "floor_applied_count": 0
+        },
+        {
+          "feature_seconds": 0.010889700148254633,
+          "prediction_seconds": 0.023607600014656782,
+          "conversion_seconds": 0.0010633999481797218,
+          "total_seconds": 0.03556070011109114,
+          "floor_applied_count": 0
+        }
+      ],
+      "median_seconds": {
+        "feature_seconds": 0.010889700148254633,
+        "prediction_seconds": 0.022576500196009874,
+        "conversion_seconds": 0.0009050001390278339,
+        "total_seconds": 0.03483710018917918
+      },
+      "speed_mph_min_max": [
+        3.929508965474527,
+        35.21790987785995
+      ],
+      "travel_time_seconds_min_max": [
+        0.7748722487238066,
+        204.03761008999857
+      ],
+      "output_rows": 1068,
+      "support_flagged_edges": 109
+    }
+  }
+}

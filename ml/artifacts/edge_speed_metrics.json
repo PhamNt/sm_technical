@@ -1,0 +1,3889 @@
+{
+  "protocols": {
+    "temporal": {
+      "splits": {
+        "train": {
+          "lightgbm": {
+            "count": 78749,
+            "edges": 536,
+            "physical_groups": 429,
+            "speed_mph": {
+              "mae": 1.3773091606051973,
+              "rmse": 2.0088741016135647,
+              "bias": 0.10093053349339018,
+              "median_ae": 0.9600954223635441,
+              "p90_ae": 3.120643983011555
+            },
+            "derived_time_seconds": {
+              "mae": 4.509832546759866,
+              "rmse": 13.055077048725371,
+              "bias": -1.6430878483882563,
+              "median_ae": 1.0176669176061797,
+              "p90_ae": 10.92458296536464
+            },
+            "macro_edge_mae_mph": 1.414567577228239,
+            "macro_physical_group_mae_mph": 1.4245062305969618
+          },
+          "baseline_global_train_median": {
+            "count": 78749,
+            "edges": 536,
+            "physical_groups": 429,
+            "speed_mph": {
+              "mae": 5.058243888811286,
+              "rmse": 6.033677960821622,
+              "bias": -0.20316245285654408,
+              "median_ae": 4.719000000000001,
+              "p90_ae": 9.553999999999998
+            },
+            "derived_time_seconds": {
+              "mae": 12.029483828216634,
+              "rmse": 26.93686468478059,
+              "bias": -8.690129063340205,
+              "median_ae": 4.353534926365846,
+              "p90_ae": 30.21557470661659
+            },
+            "macro_edge_mae_mph": 5.068057256735649,
+            "macro_physical_group_mae_mph": 5.076549128515678
+          }
+        },
+        "val": {
+          "lightgbm": {
+            "count": 23099,
+            "edges": 536,
+            "physical_groups": 429,
+            "speed_mph": {
+              "mae": 2.0283359867036177,
+              "rmse": 2.8937645997992107,
+              "bias": 0.5210386250212761,
+              "median_ae": 1.4529057647224182,
+              "p90_ae": 4.464569129526615
+            },
+            "derived_time_seconds": {
+              "mae": 7.426024314677488,
+              "rmse": 20.96998628219677,
+              "bias": -4.777579492103304,
+              "median_ae": 1.761325263158417,
+              "p90_ae": 16.827165238771105
+            },
+            "macro_edge_mae_mph": 2.050069181298074,
+            "macro_physical_group_mae_mph": 2.061632630499197
+          },
+          "baseline_global_train_median": {
+            "count": 23099,
+            "edges": 536,
+            "physical_groups": 429,
+            "speed_mph": {
+              "mae": 5.195950733798,
+              "rmse": 6.173614420249604,
+              "bias": 0.5272022165461709,
+              "median_ae": 4.880000000000001,
+              "p90_ae": 9.821
+            },
+            "derived_time_seconds": {
+              "mae": 14.690230777226795,
+              "rmse": 33.1029220399216,
+              "bias": -11.711484250032028,
+              "median_ae": 4.615171552882302,
+              "p90_ae": 36.631983362285716
+            },
+            "macro_edge_mae_mph": 5.22524158618198,
+            "macro_physical_group_mae_mph": 5.229471278533556
+          }
+        },
+        "test": {
+          "lightgbm": {
+            "count": 20274,
+            "edges": 535,
+            "physical_groups": 428,
+            "speed_mph": {
+              "mae": 1.9045859275144226,
+              "rmse": 2.69581526805073,
+              "bias": 0.7465720660904883,
+              "median_ae": 1.3820661330496486,
+              "p90_ae": 4.105967164928703
+            },
+            "derived_time_seconds": {
+              "mae": 5.4444301888374005,
+              "rmse": 15.084173201130875,
+              "bias": -3.6939735951592545,
+              "median_ae": 1.3087140162728161,
+              "p90_ae": 12.671658936558007
+            },
+            "macro_edge_mae_mph": 1.9395403160008866,
+            "macro_physical_group_mae_mph": 1.958811520667789
+          },
+          "baseline_global_train_median": {
+            "count": 20274,
+            "edges": 535,
+            "physical_groups": 428,
+            "speed_mph": {
+              "mae": 5.200800779323272,
+              "rmse": 6.186447134799755,
+              "bias": -0.6825417283219886,
+              "median_ae": 4.883000000000001,
+              "p90_ae": 9.785
+            },
+            "derived_time_seconds": {
+              "mae": 11.046996442383943,
+              "rmse": 23.32262963432095,
+              "bias": -7.315773532712742,
+              "median_ae": 4.488564891059517,
+              "p90_ae": 28.2970557746507
+            },
+            "macro_edge_mae_mph": 5.179983723204744,
+            "macro_physical_group_mae_mph": 5.17698940346872
+          }
+        }
+      },
+      "floor_applied_counts": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "test_groups": {
+        "length_le50m": {
+          "lightgbm": {
+            "count": 1007,
+            "edges": 29,
+            "physical_groups": 25,
+            "speed_mph": {
+              "mae": 1.9590204748417113,
+              "rmse": 2.737720837153099,
+              "bias": 0.8157765514667964,
+              "median_ae": 1.4015870769112357,
+              "p90_ae": 4.280172462893054
+            },
+            "derived_time_seconds": {
+              "mae": 0.7196977817820817,
+              "rmse": 1.9019991824746576,
+              "bias": -0.5020477887035033,
+              "median_ae": 0.2745199149936757,
+              "p90_ae": 1.4276136682604
+            },
+            "macro_edge_mae_mph": 2.0752118868384586,
+            "macro_physical_group_mae_mph": 2.1289873837454034
+          },
+          "baseline_global_train_median": {
+            "count": 1007,
+            "edges": 29,
+            "physical_groups": 25,
+            "speed_mph": {
+              "mae": 3.976466732869911,
+              "rmse": 4.866126090036208,
+              "bias": -0.9552889771598807,
+              "median_ae": 3.4499999999999993,
+              "p90_ae": 7.889200000000001
+            },
+            "derived_time_seconds": {
+              "mae": 1.2463159233988066,
+              "rmse": 2.3676608597166062,
+              "bias": -0.2548208729766244,
+              "median_ae": 0.7441885536464063,
+              "p90_ae": 2.4333105543600135
+            },
+            "macro_edge_mae_mph": 4.006666989180539,
+            "macro_physical_group_mae_mph": 4.042072768107899
+          }
+        },
+        "length_gt50_le150m": {
+          "lightgbm": {
+            "count": 13818,
+            "edges": 345,
+            "physical_groups": 277,
+            "speed_mph": {
+              "mae": 1.9712175610066613,
+              "rmse": 2.827429640451315,
+              "bias": 0.8262668956930145,
+              "median_ae": 1.4011765955973878,
+              "p90_ae": 4.284363350403574
+            },
+            "derived_time_seconds": {
+              "mae": 2.9394576380333857,
+              "rmse": 7.448112390922174,
+              "bias": -1.9948644421956099,
+              "median_ae": 0.8623667823918355,
+              "p90_ae": 7.152681212565655
+            },
+            "macro_edge_mae_mph": 2.0190929416145087,
+            "macro_physical_group_mae_mph": 2.04012135113621
+          },
+          "baseline_global_train_median": {
+            "count": 13818,
+            "edges": 345,
+            "physical_groups": 277,
+            "speed_mph": {
+              "mae": 5.517449992763064,
+              "rmse": 6.534974485609927,
+              "bias": -2.317055869156173,
+              "median_ae": 5.218,
+              "p90_ae": 10.259300000000001
+            },
+            "derived_time_seconds": {
+              "mae": 6.41568064598178,
+              "rmse": 12.000922947002461,
+              "bias": -1.8974856044207158,
+              "median_ae": 3.920324277946004,
+              "p90_ae": 13.495379506549659
+            },
+            "macro_edge_mae_mph": 5.5186874837513225,
+            "macro_physical_group_mae_mph": 5.487405035492408
+          }
+        },
+        "length_gt150_le300m": {
+          "lightgbm": {
+            "count": 4720,
+            "edges": 141,
+            "physical_groups": 127,
+            "speed_mph": {
+              "mae": 1.7472207199565235,
+              "rmse": 2.3534211984412092,
+              "bias": 0.568576753946384,
+              "median_ae": 1.347287242906062,
+              "p90_ae": 3.7422884346776217
+            },
+            "derived_time_seconds": {
+              "mae": 12.385756648049147,
+              "rmse": 25.791825184757815,
+              "bias": -8.53451589905869,
+              "median_ae": 5.70538054729708,
+              "p90_ae": 27.518848636321568
+            },
+            "macro_edge_mae_mph": 1.7654772281986209,
+            "macro_physical_group_mae_mph": 1.7742339991035043
+          },
+          "baseline_global_train_median": {
+            "count": 4720,
+            "edges": 141,
+            "physical_groups": 127,
+            "speed_mph": {
+              "mae": 4.661116313559322,
+              "rmse": 5.490408474990342,
+              "bias": 3.5890773305084744,
+              "median_ae": 4.436,
+              "p90_ae": 8.727300000000001
+            },
+            "derived_time_seconds": {
+              "mae": 23.91113916894775,
+              "rmse": 39.45353215715928,
+              "bias": -21.875318083565418,
+              "median_ae": 14.40609364067122,
+              "p90_ae": 52.80607371968729
+            },
+            "macro_edge_mae_mph": 4.700471771766414,
+            "macro_physical_group_mae_mph": 4.7474642059271925
+          }
+        },
+        "length_gt300m": {
+          "lightgbm": {
+            "count": 729,
+            "edges": 20,
+            "physical_groups": 18,
+            "speed_mph": {
+              "mae": 1.5852886420808856,
+              "rmse": 2.0898526723391604,
+              "bias": 0.29283516773455365,
+              "median_ae": 1.185498410142353,
+              "p90_ae": 3.486681307837398
+            },
+            "derived_time_seconds": {
+              "mae": 14.509526695607102,
+              "rmse": 31.053108707968583,
+              "bias": -8.96859621291954,
+              "median_ae": 6.695541128008969,
+              "p90_ae": 30.374216532201007
+            },
+            "macro_edge_mae_mph": 1.597678515457387,
+            "macro_physical_group_mae_mph": 1.6108984120593253
+          },
+          "baseline_global_train_median": {
+            "count": 729,
+            "edges": 20,
+            "physical_groups": 18,
+            "speed_mph": {
+              "mae": 4.384279835390946,
+              "rmse": 5.197305591376256,
+              "bias": 3.0188724279835393,
+              "median_ae": 4.231000000000002,
+              "p90_ae": 8.093
+            },
+            "derived_time_seconds": {
+              "mae": 29.079991350370182,
+              "rmse": 48.078804681626046,
+              "bias": -25.50401995448075,
+              "median_ae": 15.65958691223149,
+              "p90_ae": 63.771758507890794
+            },
+            "macro_edge_mae_mph": 4.419212375751609,
+            "macro_physical_group_mae_mph": 4.465980173071311
+          }
+        },
+        "peak": {
+          "lightgbm": {
+            "count": 3540,
+            "edges": 531,
+            "physical_groups": 426,
+            "speed_mph": {
+              "mae": 1.9313840480788425,
+              "rmse": 2.667274399093279,
+              "bias": 1.1002120620031766,
+              "median_ae": 1.419226866236631,
+              "p90_ae": 4.151898491149886
+            },
+            "derived_time_seconds": {
+              "mae": 6.769801787663443,
+              "rmse": 17.387589298250017,
+              "bias": -5.007984085203559,
+              "median_ae": 1.9781319810363893,
+              "p90_ae": 16.514714271175478
+            },
+            "macro_edge_mae_mph": 1.963732456567073,
+            "macro_physical_group_mae_mph": 1.9961658193354803
+          },
+          "baseline_global_train_median": {
+            "count": 3540,
+            "edges": 531,
+            "physical_groups": 426,
+            "speed_mph": {
+              "mae": 4.674561581920904,
+              "rmse": 5.521660949910155,
+              "bias": 1.493083050847458,
+              "median_ae": 4.448499999999999,
+              "p90_ae": 8.6602
+            },
+            "derived_time_seconds": {
+              "mae": 13.792243289676438,
+              "rmse": 27.659308643003833,
+              "bias": -11.753820274881875,
+              "median_ae": 4.279392941086428,
+              "p90_ae": 38.025861461464764
+            },
+            "macro_edge_mae_mph": 4.7156194511703,
+            "macro_physical_group_mae_mph": 4.799343321252301
+          }
+        },
+        "non_peak": {
+          "lightgbm": {
+            "count": 16734,
+            "edges": 534,
+            "physical_groups": 427,
+            "speed_mph": {
+              "mae": 1.89891690953916,
+              "rmse": 2.701814320641176,
+              "bias": 0.6717611669909952,
+              "median_ae": 1.372151843438611,
+              "p90_ae": 4.09061383588603
+            },
+            "derived_time_seconds": {
+              "mae": 5.164053981125903,
+              "rmse": 14.550241880972443,
+              "bias": -3.4160007772581653,
+              "median_ae": 1.2030256859744233,
+              "p90_ae": 11.97944771708863
+            },
+            "macro_edge_mae_mph": 1.9275405140007762,
+            "macro_physical_group_mae_mph": 1.9425417655411354
+          },
+          "baseline_global_train_median": {
+            "count": 16734,
+            "edges": 534,
+            "physical_groups": 427,
+            "speed_mph": {
+              "mae": 5.312124238078163,
+              "rmse": 6.318122177510199,
+              "bias": -1.142785048404446,
+              "median_ae": 4.989000000000001,
+              "p90_ae": 9.9877
+            },
+            "derived_time_seconds": {
+              "mae": 10.46625221868277,
+              "rmse": 22.29739902436764,
+              "bias": -6.37692535132881,
+              "median_ae": 4.5139618998613535,
+              "p90_ae": 25.78189274096445
+            },
+            "macro_edge_mae_mph": 5.265981830205678,
+            "macro_physical_group_mae_mph": 5.243760480597499
+          }
+        },
+        "seen_physical_group": {
+          "lightgbm": {
+            "count": 20272,
+            "edges": 534,
+            "physical_groups": 427,
+            "speed_mph": {
+              "mae": 1.904499680728465,
+              "rmse": 2.6957866664602594,
+              "bias": 0.7465418330280309,
+              "median_ae": 1.38196364496586,
+              "p90_ae": 4.10610749261757
+            },
+            "derived_time_seconds": {
+              "mae": 5.444472367765498,
+              "rmse": 15.084811750520176,
+              "bias": -3.6940751692993063,
+              "median_ae": 1.308488792723252,
+              "p90_ae": 12.672852974846467
+            },
+            "macro_edge_mae_mph": 1.9379686998323868,
+            "macro_physical_group_mae_mph": 1.9568912119340374
+          },
+          "baseline_global_train_median": {
+            "count": 20272,
+            "edges": 534,
+            "physical_groups": 427,
+            "speed_mph": {
+              "mae": 5.200889009471191,
+              "rmse": 6.186562078913856,
+              "bias": -0.6830339384372531,
+              "median_ae": 4.883000000000001,
+              "p90_ae": 9.785
+            },
+            "derived_time_seconds": {
+              "mae": 11.047460642544438,
+              "rmse": 23.323655437015066,
+              "bias": -7.315869616958709,
+              "median_ae": 4.488564891059517,
+              "p90_ae": 28.30273847207018
+            },
+            "macro_edge_mae_mph": 5.181619460514115,
+            "macro_physical_group_mae_mph": 5.179028020338671
+          }
+        },
+        "unseen_physical_group": {
+          "lightgbm": {
+            "count": 2,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 2.7787833499797236,
+              "rmse": 2.9716117185269084,
+              "bias": 1.0530143871580822,
+              "median_ae": 2.7787833499797236,
+              "p90_ae": 3.6211948597061894
+            },
+            "derived_time_seconds": {
+              "mae": 5.016904573633774,
+              "rmse": 5.68053301850833,
+              "bias": -2.664418111598831,
+              "median_ae": 5.016904573633774,
+              "p90_ae": 7.148439062912838
+            },
+            "macro_edge_mae_mph": 2.7787833499797236,
+            "macro_physical_group_mae_mph": 2.7787833499797236
+          },
+          "baseline_global_train_median": {
+            "count": 2,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 4.3065,
+              "rmse": 4.884328254734728,
+              "bias": 4.3065,
+              "median_ae": 4.3065,
+              "p90_ae": 6.1501
+            },
+            "derived_time_seconds": {
+              "mae": 6.341863615597887,
+              "rmse": 7.677149194123761,
+              "bias": -6.341863615597887,
+              "median_ae": 6.341863615597887,
+              "p90_ae": 9.80313604104985
+            },
+            "macro_edge_mae_mph": 4.3065,
+            "macro_physical_group_mae_mph": 4.3065
+          }
+        },
+        "hour_00": {
+          "lightgbm": {
+            "count": 926,
+            "edges": 516,
+            "physical_groups": 413,
+            "speed_mph": {
+              "mae": 2.0920150061445963,
+              "rmse": 2.800128274114011,
+              "bias": 0.23769414103121358,
+              "median_ae": 1.6538471234664804,
+              "p90_ae": 4.242402647268373
+            },
+            "derived_time_seconds": {
+              "mae": 3.654203004971484,
+              "rmse": 7.1682461227258525,
+              "bias": -1.426994280348697,
+              "median_ae": 1.2042287733562156,
+              "p90_ae": 9.784117668979649
+            },
+            "macro_edge_mae_mph": 2.0813597169517335,
+            "macro_physical_group_mae_mph": 2.033878498690984
+          },
+          "baseline_global_train_median": {
+            "count": 926,
+            "edges": 516,
+            "physical_groups": 413,
+            "speed_mph": {
+              "mae": 5.135033477321813,
+              "rmse": 6.06851706571629,
+              "bias": -2.097478401727862,
+              "median_ae": 4.9795,
+              "p90_ae": 9.6115
+            },
+            "derived_time_seconds": {
+              "mae": 7.175523028658744,
+              "rmse": 11.764248690738526,
+              "bias": -2.45331276454819,
+              "median_ae": 4.365481606793662,
+              "p90_ae": 17.710584082055504
+            },
+            "macro_edge_mae_mph": 5.122338178294573,
+            "macro_physical_group_mae_mph": 5.054301755447942
+          }
+        },
+        "hour_01": {
+          "lightgbm": {
+            "count": 857,
+            "edges": 495,
+            "physical_groups": 397,
+            "speed_mph": {
+              "mae": 1.7424226562069944,
+              "rmse": 2.330053256419754,
+              "bias": -0.09849934081414773,
+              "median_ae": 1.336175308458193,
+              "p90_ae": 3.731445791576651
+            },
+            "derived_time_seconds": {
+              "mae": 2.448476572147308,
+              "rmse": 5.129826123905053,
+              "bias": -0.6081061813075653,
+              "median_ae": 0.8070348965917358,
+              "p90_ae": 6.530497969585993
+            },
+            "macro_edge_mae_mph": 1.7549172929600374,
+            "macro_physical_group_mae_mph": 1.7497115414753768
+          },
+          "baseline_global_train_median": {
+            "count": 857,
+            "edges": 495,
+            "physical_groups": 397,
+            "speed_mph": {
+              "mae": 5.684025670945157,
+              "rmse": 6.708048102234383,
+              "bias": -3.794879813302217,
+              "median_ae": 5.527000000000001,
+              "p90_ae": 10.4674
+            },
+            "derived_time_seconds": {
+              "mae": 5.918548102044214,
+              "rmse": 8.866817240194997,
+              "bias": 0.11650560711424925,
+              "median_ae": 4.494683427251049,
+              "p90_ae": 12.331537358628646
+            },
+            "macro_edge_mae_mph": 5.456021212121211,
+            "macro_physical_group_mae_mph": 5.390303904282116
+          }
+        },
+        "hour_02": {
+          "lightgbm": {
+            "count": 309,
+            "edges": 309,
+            "physical_groups": 246,
+            "speed_mph": {
+              "mae": 1.9646781837731606,
+              "rmse": 2.5180272950837246,
+              "bias": -1.3105446427969192,
+              "median_ae": 1.5456444266323395,
+              "p90_ae": 4.070339542882432
+            },
+            "derived_time_seconds": {
+              "mae": 1.3582587065176095,
+              "rmse": 2.85015217887387,
+              "bias": 0.7198125124825708,
+              "median_ae": 0.612404802597931,
+              "p90_ae": 3.127220960088157
+            },
+            "macro_edge_mae_mph": 1.9646781837731604,
+            "macro_physical_group_mae_mph": 1.8993938139605302
+          },
+          "baseline_global_train_median": {
+            "count": 309,
+            "edges": 309,
+            "physical_groups": 246,
+            "speed_mph": {
+              "mae": 8.242893203883495,
+              "rmse": 8.904668848836735,
+              "bias": -7.931521035598706,
+              "median_ae": 8.672,
+              "p90_ae": 12.190400000000002
+            },
+            "derived_time_seconds": {
+              "mae": 5.172870150711425,
+              "rmse": 5.848815214431444,
+              "bias": 4.3756498833282915,
+              "median_ae": 5.018994402636519,
+              "p90_ae": 6.518779155056494
+            },
+            "macro_edge_mae_mph": 8.242893203883495,
+            "macro_physical_group_mae_mph": 8.083209688346884
+          }
+        },
+        "hour_03": {
+          "lightgbm": {
+            "count": 782,
+            "edges": 490,
+            "physical_groups": 391,
+            "speed_mph": {
+              "mae": 1.9439659500485222,
+              "rmse": 2.6206699603584145,
+              "bias": 0.5581707244433314,
+              "median_ae": 1.5378360621124765,
+              "p90_ae": 3.8802622004965444
+            },
+            "derived_time_seconds": {
+              "mae": 2.6627323915064802,
+              "rmse": 6.0922660222008505,
+              "bias": -1.5657965040185826,
+              "median_ae": 0.7687301952688426,
+              "p90_ae": 6.675505877760841
+            },
+            "macro_edge_mae_mph": 1.929308476493819,
+            "macro_physical_group_mae_mph": 1.9166369767358964
+          },
+          "baseline_global_train_median": {
+            "count": 782,
+            "edges": 490,
+            "physical_groups": 391,
+            "speed_mph": {
+              "mae": 6.4689411764705875,
+              "rmse": 7.534262870890067,
+              "bias": -4.756181585677749,
+              "median_ae": 6.210000000000001,
+              "p90_ae": 11.559299999999999
+            },
+            "derived_time_seconds": {
+              "mae": 6.112569805561488,
+              "rmse": 9.115482088294657,
+              "bias": 0.6707996732995796,
+              "median_ae": 4.8042665815512615,
+              "p90_ae": 11.362436546100113
+            },
+            "macro_edge_mae_mph": 5.9118,
+            "macro_physical_group_mae_mph": 5.808094735720376
+          }
+        },
+        "hour_04": {
+          "lightgbm": {
+            "count": 813,
+            "edges": 484,
+            "physical_groups": 386,
+            "speed_mph": {
+              "mae": 1.7195076861136538,
+              "rmse": 2.3506596391947086,
+              "bias": 0.527321644062873,
+              "median_ae": 1.3152387088888027,
+              "p90_ae": 3.607447582727167
+            },
+            "derived_time_seconds": {
+              "mae": 2.2223142891752268,
+              "rmse": 5.140689653685134,
+              "bias": -1.144100961100612,
+              "median_ae": 0.6138019490089457,
+              "p90_ae": 5.727008348991911
+            },
+            "macro_edge_mae_mph": 1.752832526776623,
+            "macro_physical_group_mae_mph": 1.7748464062208864
+          },
+          "baseline_global_train_median": {
+            "count": 813,
+            "edges": 484,
+            "physical_groups": 386,
+            "speed_mph": {
+              "mae": 6.4848351783517835,
+              "rmse": 7.4848586333595915,
+              "bias": -5.055373923739237,
+              "median_ae": 6.547000000000001,
+              "p90_ae": 11.3542
+            },
+            "derived_time_seconds": {
+              "mae": 5.732703903572305,
+              "rmse": 8.141791051912824,
+              "bias": 1.3716946281819586,
+              "median_ae": 4.782537658808667,
+              "p90_ae": 10.277972293866487
+            },
+            "macro_edge_mae_mph": 6.00791632231405,
+            "macro_physical_group_mae_mph": 5.8690340025906735
+          }
+        },
+        "hour_05": {
+          "lightgbm": {
+            "count": 810,
+            "edges": 442,
+            "physical_groups": 354,
+            "speed_mph": {
+              "mae": 1.5930722268216757,
+              "rmse": 2.086273823217817,
+              "bias": 0.49929225714465925,
+              "median_ae": 1.2883726607738257,
+              "p90_ae": 3.4290086676444496
+            },
+            "derived_time_seconds": {
+              "mae": 1.874516032032739,
+              "rmse": 3.9074751464713313,
+              "bias": -0.649671156023504,
+              "median_ae": 0.5749139023619021,
+              "p90_ae": 5.002591508302834
+            },
+            "macro_edge_mae_mph": 1.6330952858901295,
+            "macro_physical_group_mae_mph": 1.674218496068143
+          },
+          "baseline_global_train_median": {
+            "count": 810,
+            "edges": 442,
+            "physical_groups": 354,
+            "speed_mph": {
+              "mae": 6.718445679012345,
+              "rmse": 7.654520165509888,
+              "bias": -5.5610530864197525,
+              "median_ae": 6.827500000000001,
+              "p90_ae": 11.454
+            },
+            "derived_time_seconds": {
+              "mae": 5.4704913653628,
+              "rmse": 6.916383797856054,
+              "bias": 2.3480875097503233,
+              "median_ae": 4.787347979458001,
+              "p90_ae": 9.441184497220883
+            },
+            "macro_edge_mae_mph": 6.429757918552036,
+            "macro_physical_group_mae_mph": 6.252078366290018
+          }
+        },
+        "hour_06": {
+          "lightgbm": {
+            "count": 856,
+            "edges": 456,
+            "physical_groups": 360,
+            "speed_mph": {
+              "mae": 1.5507144877400092,
+              "rmse": 2.10586459544664,
+              "bias": 0.5021933501547068,
+              "median_ae": 1.1538838966621654,
+              "p90_ae": 3.3680117988901213
+            },
+            "derived_time_seconds": {
+              "mae": 2.4215000968751554,
+              "rmse": 5.140400299221089,
+              "bias": -1.1236366545244578,
+              "median_ae": 0.5998191493242184,
+              "p90_ae": 7.251228552189396
+            },
+            "macro_edge_mae_mph": 1.5971172782136152,
+            "macro_physical_group_mae_mph": 1.6616171038728365
+          },
+          "baseline_global_train_median": {
+            "count": 856,
+            "edges": 456,
+            "physical_groups": 360,
+            "speed_mph": {
+              "mae": 6.326318925233645,
+              "rmse": 7.283867804614075,
+              "bias": -4.50173714953271,
+              "median_ae": 6.358499999999999,
+              "p90_ae": 11.2605
+            },
+            "derived_time_seconds": {
+              "mae": 6.253645827050263,
+              "rmse": 8.986762596437934,
+              "bias": 0.5798339945406065,
+              "median_ae": 4.678563240406477,
+              "p90_ae": 12.888883204801095
+            },
+            "macro_edge_mae_mph": 6.188186403508772,
+            "macro_physical_group_mae_mph": 6.073632175925925
+          }
+        },
+        "hour_07": {
+          "lightgbm": {
+            "count": 876,
+            "edges": 473,
+            "physical_groups": 378,
+            "speed_mph": {
+              "mae": 1.7280635914556692,
+              "rmse": 2.315453077786058,
+              "bias": 0.14688478803659794,
+              "median_ae": 1.2651145071259275,
+              "p90_ae": 3.848464161187718
+            },
+            "derived_time_seconds": {
+              "mae": 3.0798806533638605,
+              "rmse": 7.126052485378512,
+              "bias": -1.3381294559976362,
+              "median_ae": 0.8420240431907926,
+              "p90_ae": 7.826599771667876
+            },
+            "macro_edge_mae_mph": 1.7526390765980557,
+            "macro_physical_group_mae_mph": 1.797410633364994
+          },
+          "baseline_global_train_median": {
+            "count": 876,
+            "edges": 473,
+            "physical_groups": 378,
+            "speed_mph": {
+              "mae": 5.845255707762557,
+              "rmse": 6.869254921777565,
+              "bias": -3.3452100456621,
+              "median_ae": 5.721,
+              "p90_ae": 10.890499999999998
+            },
+            "derived_time_seconds": {
+              "mae": 7.29591152295748,
+              "rmse": 12.590665995031065,
+              "bias": -1.6501099468424285,
+              "median_ae": 4.526717798417649,
+              "p90_ae": 16.58165478802149
+            },
+            "macro_edge_mae_mph": 5.735689217758985,
+            "macro_physical_group_mae_mph": 5.655352667548501
+          }
+        },
+        "hour_08": {
+          "lightgbm": {
+            "count": 951,
+            "edges": 510,
+            "physical_groups": 410,
+            "speed_mph": {
+              "mae": 1.8977370655361931,
+              "rmse": 2.5544144871692986,
+              "bias": 0.3357887288527864,
+              "median_ae": 1.4793152541340877,
+              "p90_ae": 3.8362679878715173
+            },
+            "derived_time_seconds": {
+              "mae": 4.7209816549885275,
+              "rmse": 10.55602903879556,
+              "bias": -2.122508970824955,
+              "median_ae": 1.28065562960606,
+              "p90_ae": 13.041630049712374
+            },
+            "macro_edge_mae_mph": 1.9003792925654952,
+            "macro_physical_group_mae_mph": 1.9020459791773696
+          },
+          "baseline_global_train_median": {
+            "count": 951,
+            "edges": 510,
+            "physical_groups": 410,
+            "speed_mph": {
+              "mae": 5.375245005257624,
+              "rmse": 6.340134282098195,
+              "bias": -1.3648159831756046,
+              "median_ae": 5.022,
+              "p90_ae": 9.826999999999998
+            },
+            "derived_time_seconds": {
+              "mae": 9.902218723029158,
+              "rmse": 18.50780483136205,
+              "bias": -5.654255970500532,
+              "median_ae": 4.470909757842127,
+              "p90_ae": 25.785985402149194
+            },
+            "macro_edge_mae_mph": 5.3525833333333335,
+            "macro_physical_group_mae_mph": 5.2912353048780485
+          }
+        },
+        "hour_09": {
+          "lightgbm": {
+            "count": 998,
+            "edges": 517,
+            "physical_groups": 418,
+            "speed_mph": {
+              "mae": 2.090043803229591,
+              "rmse": 3.0192041079375125,
+              "bias": 0.8752781945337165,
+              "median_ae": 1.491798536505736,
+              "p90_ae": 4.672085509876645
+            },
+            "derived_time_seconds": {
+              "mae": 7.694360361593455,
+              "rmse": 22.623416368512242,
+              "bias": -5.622312913601364,
+              "median_ae": 1.7466772582097132,
+              "p90_ae": 17.911670543834195
+            },
+            "macro_edge_mae_mph": 2.105924598001394,
+            "macro_physical_group_mae_mph": 2.162074106844784
+          },
+          "baseline_global_train_median": {
+            "count": 998,
+            "edges": 517,
+            "physical_groups": 418,
+            "speed_mph": {
+              "mae": 5.312584168336674,
+              "rmse": 6.1659399034361,
+              "bias": 0.28614529058116245,
+              "median_ae": 5.170000000000001,
+              "p90_ae": 9.299000000000005
+            },
+            "derived_time_seconds": {
+              "mae": 14.368812194633835,
+              "rmse": 32.26376233294757,
+              "bias": -11.100118326258993,
+              "median_ae": 4.541547293566346,
+              "p90_ae": 37.53338731085388
+            },
+            "macro_edge_mae_mph": 5.3053317214700195,
+            "macro_physical_group_mae_mph": 5.309340490430622
+          }
+        },
+        "hour_10": {
+          "lightgbm": {
+            "count": 1008,
+            "edges": 519,
+            "physical_groups": 416,
+            "speed_mph": {
+              "mae": 2.2457816100535566,
+              "rmse": 3.3445307903174286,
+              "bias": 1.2052430150744213,
+              "median_ae": 1.4448585172876385,
+              "p90_ae": 5.183363524799186
+            },
+            "derived_time_seconds": {
+              "mae": 8.36377213797144,
+              "rmse": 21.46746500660395,
+              "bias": -6.270867232456495,
+              "median_ae": 2.16560709624855,
+              "p90_ae": 20.030412453989406
+            },
+            "macro_edge_mae_mph": 2.235914538080738,
+            "macro_physical_group_mae_mph": 2.272871784798857
+          },
+          "baseline_global_train_median": {
+            "count": 1008,
+            "edges": 519,
+            "physical_groups": 416,
+            "speed_mph": {
+              "mae": 4.914017857142857,
+              "rmse": 5.787081323949059,
+              "bias": 1.1074801587301588,
+              "median_ae": 4.6915,
+              "p90_ae": 9.2369
+            },
+            "derived_time_seconds": {
+              "mae": 14.68267403478127,
+              "rmse": 30.85948694606343,
+              "bias": -12.192470944654433,
+              "median_ae": 4.297663888976165,
+              "p90_ae": 38.09171747755858
+            },
+            "macro_edge_mae_mph": 4.923077071290945,
+            "macro_physical_group_mae_mph": 4.951233673878206
+          }
+        },
+        "hour_11": {
+          "lightgbm": {
+            "count": 1011,
+            "edges": 518,
+            "physical_groups": 417,
+            "speed_mph": {
+              "mae": 2.3472414045750454,
+              "rmse": 3.6422112351939573,
+              "bias": 1.62099877223062,
+              "median_ae": 1.4490304675642065,
+              "p90_ae": 5.466166373777244
+            },
+            "derived_time_seconds": {
+              "mae": 9.332504481116917,
+              "rmse": 24.305170312472523,
+              "bias": -7.900347358828569,
+              "median_ae": 2.2043554721298477,
+              "p90_ae": 20.31501850715305
+            },
+            "macro_edge_mae_mph": 2.3306492214034504,
+            "macro_physical_group_mae_mph": 2.3905450575425515
+          },
+          "baseline_global_train_median": {
+            "count": 1011,
+            "edges": 518,
+            "physical_groups": 417,
+            "speed_mph": {
+              "mae": 4.966947576656776,
+              "rmse": 5.852083945944877,
+              "bias": 1.8909831849653809,
+              "median_ae": 4.675999999999998,
+              "p90_ae": 9.176
+            },
+            "derived_time_seconds": {
+              "mae": 16.282892758303134,
+              "rmse": 33.495005912672184,
+              "bias": -14.329098047397881,
+              "median_ae": 4.8263738373123966,
+              "p90_ae": 42.39600030232085
+            },
+            "macro_edge_mae_mph": 4.982011583011583,
+            "macro_physical_group_mae_mph": 5.022540867306155
+          }
+        },
+        "hour_12": {
+          "lightgbm": {
+            "count": 1012,
+            "edges": 521,
+            "physical_groups": 420,
+            "speed_mph": {
+              "mae": 2.410370304650988,
+              "rmse": 3.52993506403364,
+              "bias": 1.788926889064486,
+              "median_ae": 1.6216990018147959,
+              "p90_ae": 5.3291091303468505
+            },
+            "derived_time_seconds": {
+              "mae": 9.451157976815288,
+              "rmse": 24.706777404225974,
+              "bias": -8.064558465322904,
+              "median_ae": 2.715636794967847,
+              "p90_ae": 21.732099002556367
+            },
+            "macro_edge_mae_mph": 2.392015340814928,
+            "macro_physical_group_mae_mph": 2.4446939076101515
+          },
+          "baseline_global_train_median": {
+            "count": 1012,
+            "edges": 521,
+            "physical_groups": 420,
+            "speed_mph": {
+              "mae": 4.785091897233202,
+              "rmse": 5.707537312442636,
+              "bias": 2.3136590909090913,
+              "median_ae": 4.460000000000001,
+              "p90_ae": 9.0252
+            },
+            "derived_time_seconds": {
+              "mae": 16.795082200843538,
+              "rmse": 35.356209975316,
+              "bias": -15.19078234388721,
+              "median_ae": 4.616256948729107,
+              "p90_ae": 43.445641412827136
+            },
+            "macro_edge_mae_mph": 4.816401151631478,
+            "macro_physical_group_mae_mph": 4.898126984126984
+          }
+        },
+        "hour_13": {
+          "lightgbm": {
+            "count": 1026,
+            "edges": 524,
+            "physical_groups": 421,
+            "speed_mph": {
+              "mae": 2.2502726494539385,
+              "rmse": 3.0910878771002017,
+              "bias": 1.6491893777872266,
+              "median_ae": 1.664312916556991,
+              "p90_ae": 4.911490402995684
+            },
+            "derived_time_seconds": {
+              "mae": 9.65207375076329,
+              "rmse": 23.220314905946957,
+              "bias": -8.124248160709556,
+              "median_ae": 2.464105003466054,
+              "p90_ae": 22.66623987807884
+            },
+            "macro_edge_mae_mph": 2.242351690404464,
+            "macro_physical_group_mae_mph": 2.3103628027735446
+          },
+          "baseline_global_train_median": {
+            "count": 1026,
+            "edges": 524,
+            "physical_groups": 421,
+            "speed_mph": {
+              "mae": 4.83264424951267,
+              "rmse": 5.771489433558413,
+              "bias": 2.207439571150098,
+              "median_ae": 4.495000000000001,
+              "p90_ae": 9.3005
+            },
+            "derived_time_seconds": {
+              "mae": 17.15737051394091,
+              "rmse": 34.68912800907979,
+              "bias": -15.463794402455228,
+              "median_ae": 4.594394915725726,
+              "p90_ae": 45.36731637909746
+            },
+            "macro_edge_mae_mph": 4.842095419847328,
+            "macro_physical_group_mae_mph": 4.939107145684877
+          }
+        },
+        "hour_14": {
+          "lightgbm": {
+            "count": 1012,
+            "edges": 521,
+            "physical_groups": 418,
+            "speed_mph": {
+              "mae": 2.1490144480669846,
+              "rmse": 2.955799643547473,
+              "bias": 1.4237268016490605,
+              "median_ae": 1.620745765978083,
+              "p90_ae": 4.543823368427259
+            },
+            "derived_time_seconds": {
+              "mae": 9.120748727423146,
+              "rmse": 22.695607430977553,
+              "bias": -7.768075073427655,
+              "median_ae": 2.185076842598578,
+              "p90_ae": 23.218501755018906
+            },
+            "macro_edge_mae_mph": 2.147980750337912,
+            "macro_physical_group_mae_mph": 2.1882875963686916
+          },
+          "baseline_global_train_median": {
+            "count": 1012,
+            "edges": 521,
+            "physical_groups": 418,
+            "speed_mph": {
+              "mae": 4.8164772727272736,
+              "rmse": 5.704887730602128,
+              "bias": 2.054872529644269,
+              "median_ae": 4.539000000000001,
+              "p90_ae": 9.1826
+            },
+            "derived_time_seconds": {
+              "mae": 16.78067327233436,
+              "rmse": 34.25489973405614,
+              "bias": -15.008297457734132,
+              "median_ae": 4.344627000810142,
+              "p90_ae": 44.36378877775864
+            },
+            "macro_edge_mae_mph": 4.85835028790787,
+            "macro_physical_group_mae_mph": 4.954374003189793
+          }
+        },
+        "hour_15": {
+          "lightgbm": {
+            "count": 1019,
+            "edges": 524,
+            "physical_groups": 418,
+            "speed_mph": {
+              "mae": 2.3138125025720857,
+              "rmse": 3.190403450742445,
+              "bias": 1.6593301901921225,
+              "median_ae": 1.6886901438223862,
+              "p90_ae": 5.1797845007374335
+            },
+            "derived_time_seconds": {
+              "mae": 7.950342315201927,
+              "rmse": 17.208583041464717,
+              "bias": -6.309974666447677,
+              "median_ae": 2.8613387810437345,
+              "p90_ae": 18.95232982417187
+            },
+            "macro_edge_mae_mph": 2.297617771319673,
+            "macro_physical_group_mae_mph": 2.343310699307741
+          },
+          "baseline_global_train_median": {
+            "count": 1019,
+            "edges": 524,
+            "physical_groups": 418,
+            "speed_mph": {
+              "mae": 4.624587831207066,
+              "rmse": 5.46299715132344,
+              "bias": 2.4302993130520116,
+              "median_ae": 4.287000000000001,
+              "p90_ae": 8.7072
+            },
+            "derived_time_seconds": {
+              "mae": 15.170366806454997,
+              "rmse": 28.23329183253147,
+              "bias": -13.710076001706241,
+              "median_ae": 4.545748551692521,
+              "p90_ae": 40.8350300980474
+            },
+            "macro_edge_mae_mph": 4.64774713740458,
+            "macro_physical_group_mae_mph": 4.711867344497608
+          }
+        },
+        "hour_16": {
+          "lightgbm": {
+            "count": 1031,
+            "edges": 525,
+            "physical_groups": 419,
+            "speed_mph": {
+              "mae": 1.7729565807366523,
+              "rmse": 2.484968438721384,
+              "bias": 1.0182268779473276,
+              "median_ae": 1.3159325758761256,
+              "p90_ae": 3.823192761521753
+            },
+            "derived_time_seconds": {
+              "mae": 5.519037757520639,
+              "rmse": 12.13103720707882,
+              "bias": -3.5136902108027877,
+              "median_ae": 1.9807147677607162,
+              "p90_ae": 12.90606649934874
+            },
+            "macro_edge_mae_mph": 1.7859928892405306,
+            "macro_physical_group_mae_mph": 1.786316079647167
+          },
+          "baseline_global_train_median": {
+            "count": 1031,
+            "edges": 525,
+            "physical_groups": 419,
+            "speed_mph": {
+              "mae": 4.4334258001939855,
+              "rmse": 5.256590356545547,
+              "bias": 1.8917478176527642,
+              "median_ae": 4.146000000000001,
+              "p90_ae": 8.164
+            },
+            "derived_time_seconds": {
+              "mae": 12.914453908204457,
+              "rmse": 23.591721602474323,
+              "bias": -11.234394306045447,
+              "median_ae": 4.339583573481985,
+              "p90_ae": 35.18961229893825
+            },
+            "macro_edge_mae_mph": 4.4428961904761906,
+            "macro_physical_group_mae_mph": 4.512449284009547
+          }
+        },
+        "hour_17": {
+          "lightgbm": {
+            "count": 1019,
+            "edges": 519,
+            "physical_groups": 415,
+            "speed_mph": {
+              "mae": 1.7214186109872938,
+              "rmse": 2.4077186813124247,
+              "bias": 0.8079891126988863,
+              "median_ae": 1.229546308845336,
+              "p90_ae": 3.799933029663382
+            },
+            "derived_time_seconds": {
+              "mae": 6.0249482999083614,
+              "rmse": 14.956566324117146,
+              "bias": -4.168412619166081,
+              "median_ae": 1.8889272760386504,
+              "p90_ae": 14.146458031950852
+            },
+            "macro_edge_mae_mph": 1.7171093343128074,
+            "macro_physical_group_mae_mph": 1.7102177211920235
+          },
+          "baseline_global_train_median": {
+            "count": 1019,
+            "edges": 519,
+            "physical_groups": 415,
+            "speed_mph": {
+              "mae": 4.59697350343474,
+              "rmse": 5.491885679078786,
+              "bias": 1.8045731108930325,
+              "median_ae": 4.161999999999999,
+              "p90_ae": 8.6638
+            },
+            "derived_time_seconds": {
+              "mae": 13.753044483122704,
+              "rmse": 26.555876482076812,
+              "bias": -11.955944454818187,
+              "median_ae": 4.4717644627409445,
+              "p90_ae": 38.29539519207177
+            },
+            "macro_edge_mae_mph": 4.617793834296725,
+            "macro_physical_group_mae_mph": 4.7070545180722885
+          }
+        },
+        "hour_18": {
+          "lightgbm": {
+            "count": 1035,
+            "edges": 528,
+            "physical_groups": 423,
+            "speed_mph": {
+              "mae": 1.6466443855107191,
+              "rmse": 2.241853421403097,
+              "bias": 0.7467592307002657,
+              "median_ae": 1.2374029092256862,
+              "p90_ae": 3.6174957427494037
+            },
+            "derived_time_seconds": {
+              "mae": 5.696556467715222,
+              "rmse": 13.614167918190429,
+              "bias": -3.739234693841344,
+              "median_ae": 1.7565076625712148,
+              "p90_ae": 14.61823804520882
+            },
+            "macro_edge_mae_mph": 1.6678844805572508,
+            "macro_physical_group_mae_mph": 1.7000208571510762
+          },
+          "baseline_global_train_median": {
+            "count": 1035,
+            "edges": 528,
+            "physical_groups": 423,
+            "speed_mph": {
+              "mae": 4.412893719806764,
+              "rmse": 5.337509607544329,
+              "bias": 1.704138164251208,
+              "median_ae": 4.087,
+              "p90_ae": 8.433800000000002
+            },
+            "derived_time_seconds": {
+              "mae": 12.949606768843344,
+              "rmse": 24.99769292970648,
+              "bias": -11.226528097137864,
+              "median_ae": 4.1486411111938075,
+              "p90_ae": 35.78127524870714
+            },
+            "macro_edge_mae_mph": 4.42225,
+            "macro_physical_group_mae_mph": 4.508699468085107
+          }
+        },
+        "hour_19": {
+          "lightgbm": {
+            "count": 1029,
+            "edges": 522,
+            "physical_groups": 419,
+            "speed_mph": {
+              "mae": 1.5589008035909677,
+              "rmse": 2.1164865213532336,
+              "bias": 0.8652970622326034,
+              "median_ae": 1.142023919900291,
+              "p90_ae": 3.3760406271647407
+            },
+            "derived_time_seconds": {
+              "mae": 4.326165246015029,
+              "rmse": 9.546781851805314,
+              "bias": -3.159156707225773,
+              "median_ae": 1.5081010724568085,
+              "p90_ae": 10.730551149809951
+            },
+            "macro_edge_mae_mph": 1.572410053365862,
+            "macro_physical_group_mae_mph": 1.609682736528705
+          },
+          "baseline_global_train_median": {
+            "count": 1029,
+            "edges": 522,
+            "physical_groups": 419,
+            "speed_mph": {
+              "mae": 4.14406511175899,
+              "rmse": 5.053150131714307,
+              "bias": 0.8711827016520894,
+              "median_ae": 3.8019999999999996,
+              "p90_ae": 7.680000000000001
+            },
+            "derived_time_seconds": {
+              "mae": 9.918902494333915,
+              "rmse": 17.963639559787307,
+              "bias": -7.846692991967433,
+              "median_ae": 3.762168083153444,
+              "p90_ae": 27.56117356083168
+            },
+            "macro_edge_mae_mph": 4.164850574712643,
+            "macro_physical_group_mae_mph": 4.23034168655529
+          }
+        },
+        "hour_20": {
+          "lightgbm": {
+            "count": 461,
+            "edges": 461,
+            "physical_groups": 366,
+            "speed_mph": {
+              "mae": 1.4630197673817562,
+              "rmse": 1.9544053482133166,
+              "bias": -0.27089915993904884,
+              "median_ae": 1.1635513399647497,
+              "p90_ae": 3.0233061701249717
+            },
+            "derived_time_seconds": {
+              "mae": 3.3477922497701695,
+              "rmse": 7.8420755758247145,
+              "bias": -0.6979135994819528,
+              "median_ae": 0.8365718088452798,
+              "p90_ae": 8.954205697442426
+            },
+            "macro_edge_mae_mph": 1.4630197673817558,
+            "macro_physical_group_mae_mph": 1.5115678912361905
+          },
+          "baseline_global_train_median": {
+            "count": 461,
+            "edges": 461,
+            "physical_groups": 366,
+            "speed_mph": {
+              "mae": 4.306722342733188,
+              "rmse": 5.2679993265522835,
+              "bias": -1.4536334056399132,
+              "median_ae": 3.8520000000000003,
+              "p90_ae": 8.058
+            },
+            "derived_time_seconds": {
+              "mae": 7.026622304813123,
+              "rmse": 13.497493856865765,
+              "bias": -3.292678081088802,
+              "median_ae": 3.4382588402773404,
+              "p90_ae": 16.565296344165304
+            },
+            "macro_edge_mae_mph": 4.306722342733188,
+            "macro_physical_group_mae_mph": 4.365682604735884
+          }
+        },
+        "hour_21": {
+          "lightgbm": {
+            "count": 493,
+            "edges": 493,
+            "physical_groups": 393,
+            "speed_mph": {
+              "mae": 1.3258623962569251,
+              "rmse": 1.7773164605835352,
+              "bias": 0.09286458407014182,
+              "median_ae": 1.0532180559338968,
+              "p90_ae": 2.9831193526142106
+            },
+            "derived_time_seconds": {
+              "mae": 2.7295878158513465,
+              "rmse": 5.987884607269458,
+              "bias": -0.7491896085015554,
+              "median_ae": 0.8323486523702108,
+              "p90_ae": 6.916626384055955
+            },
+            "macro_edge_mae_mph": 1.3258623962569251,
+            "macro_physical_group_mae_mph": 1.3672587048167748
+          },
+          "baseline_global_train_median": {
+            "count": 493,
+            "edges": 493,
+            "physical_groups": 393,
+            "speed_mph": {
+              "mae": 4.467294117647059,
+              "rmse": 5.517832325654388,
+              "bias": -1.8387383367139958,
+              "median_ae": 4.134,
+              "p90_ae": 8.538
+            },
+            "derived_time_seconds": {
+              "mae": 6.487933348890795,
+              "rmse": 11.153870485036913,
+              "bias": -2.4157362356068215,
+              "median_ae": 3.764529384674889,
+              "p90_ae": 14.99151701293336
+            },
+            "macro_edge_mae_mph": 4.467294117647059,
+            "macro_physical_group_mae_mph": 4.4482555131467345
+          }
+        },
+        "hour_22": {
+          "lightgbm": {
+            "count": 485,
+            "edges": 485,
+            "physical_groups": 389,
+            "speed_mph": {
+              "mae": 1.4331999994394058,
+              "rmse": 1.9647056430045176,
+              "bias": -0.1911980630436739,
+              "median_ae": 1.1720357786968503,
+              "p90_ae": 2.920116760481958
+            },
+            "derived_time_seconds": {
+              "mae": 2.6558222578671806,
+              "rmse": 5.961549404439926,
+              "bias": -0.6389627553678919,
+              "median_ae": 0.8292578609091548,
+              "p90_ae": 6.827759789863818
+            },
+            "macro_edge_mae_mph": 1.4331999994394058,
+            "macro_physical_group_mae_mph": 1.4600812603217217
+          },
+          "baseline_global_train_median": {
+            "count": 485,
+            "edges": 485,
+            "physical_groups": 389,
+            "speed_mph": {
+              "mae": 4.875072164948454,
+              "rmse": 5.956536314155708,
+              "bias": -2.646738144329896,
+              "median_ae": 4.652999999999999,
+              "p90_ae": 9.012
+            },
+            "derived_time_seconds": {
+              "mae": 6.205079173084528,
+              "rmse": 10.297665633260607,
+              "bias": -1.308995627204776,
+              "median_ae": 3.979465167269618,
+              "p90_ae": 13.758042247914782
+            },
+            "macro_edge_mae_mph": 4.875072164948453,
+            "macro_physical_group_mae_mph": 4.78134940017138
+          }
+        },
+        "hour_23": {
+          "lightgbm": {
+            "count": 455,
+            "edges": 455,
+            "physical_groups": 364,
+            "speed_mph": {
+              "mae": 1.7683426709648227,
+              "rmse": 2.433356064306188,
+              "bias": -1.0290164670938762,
+              "median_ae": 1.3170583159249816,
+              "p90_ae": 3.627923194540974
+            },
+            "derived_time_seconds": {
+              "mae": 2.4451316023831233,
+              "rmse": 4.517115857425702,
+              "bias": 0.5742776860660317,
+              "median_ae": 0.8473885088864517,
+              "p90_ae": 6.965919034104593
+            },
+            "macro_edge_mae_mph": 1.7683426709648231,
+            "macro_physical_group_mae_mph": 1.7899150359581926
+          },
+          "baseline_global_train_median": {
+            "count": 455,
+            "edges": 455,
+            "physical_groups": 364,
+            "speed_mph": {
+              "mae": 5.591021978021978,
+              "rmse": 6.55963991959355,
+              "bias": -4.048454945054945,
+              "median_ae": 5.537000000000001,
+              "p90_ae": 9.6038
+            },
+            "derived_time_seconds": {
+              "mae": 5.691677610399319,
+              "rmse": 8.119104237106127,
+              "bias": 0.7478219935438997,
+              "median_ae": 4.376293167031515,
+              "p90_ae": 12.109292937764858
+            },
+            "macro_edge_mae_mph": 5.591021978021978,
+            "macro_physical_group_mae_mph": 5.480081501831502
+          }
+        },
+        "road_class_living_street": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_motorway": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_motorway_link": {
+          "lightgbm": {
+            "count": 34,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 2.8093763890731047,
+              "rmse": 3.6795753013212793,
+              "bias": 1.3323602151289684,
+              "median_ae": 2.309114454261282,
+              "p90_ae": 6.311957811993909
+            },
+            "derived_time_seconds": {
+              "mae": 1.1826223178061819,
+              "rmse": 1.9748099335672198,
+              "bias": -0.7976643697172379,
+              "median_ae": 0.5856075788216462,
+              "p90_ae": 2.9380406494880322
+            },
+            "macro_edge_mae_mph": 2.8093763890731047,
+            "macro_physical_group_mae_mph": 2.8093763890731047
+          },
+          "baseline_global_train_median": {
+            "count": 34,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 3.8708235294117648,
+              "rmse": 4.489733471717316,
+              "bias": -2.571823529411765,
+              "median_ae": 3.649,
+              "p90_ae": 6.539500000000001
+            },
+            "derived_time_seconds": {
+              "mae": 1.6240062397108141,
+              "rmse": 2.005538213777035,
+              "bias": 0.6370239674904246,
+              "median_ae": 1.378474617425578,
+              "p90_ae": 2.550369790654826
+            },
+            "macro_edge_mae_mph": 3.8708235294117648,
+            "macro_physical_group_mae_mph": 3.8708235294117648
+          }
+        },
+        "road_class_primary": {
+          "lightgbm": {
+            "count": 4008,
+            "edges": 100,
+            "physical_groups": 77,
+            "speed_mph": {
+              "mae": 2.144155933732325,
+              "rmse": 3.1233009854905096,
+              "bias": 1.1676779368002626,
+              "median_ae": 1.4585426808354196,
+              "p90_ae": 4.851598320064942
+            },
+            "derived_time_seconds": {
+              "mae": 4.6323921616075845,
+              "rmse": 15.845865648958785,
+              "bias": -3.6599382300339824,
+              "median_ae": 0.8439594943255457,
+              "p90_ae": 9.796678356903167
+            },
+            "macro_edge_mae_mph": 2.298846612838628,
+            "macro_physical_group_mae_mph": 2.3246732939731882
+          },
+          "baseline_global_train_median": {
+            "count": 4008,
+            "edges": 100,
+            "physical_groups": 77,
+            "speed_mph": {
+              "mae": 5.557094311377246,
+              "rmse": 6.4482961402819,
+              "bias": -2.2011541916167663,
+              "median_ae": 5.4110000000000005,
+              "p90_ae": 10.053999999999998
+            },
+            "derived_time_seconds": {
+              "mae": 8.738043590870042,
+              "rmse": 21.334819899910713,
+              "bias": -4.209482977658408,
+              "median_ae": 4.037889437826706,
+              "p90_ae": 18.727496330194924
+            },
+            "macro_edge_mae_mph": 5.58945167049313,
+            "macro_physical_group_mae_mph": 5.622262154256588
+          }
+        },
+        "road_class_primary_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_residential": {
+          "lightgbm": {
+            "count": 4769,
+            "edges": 152,
+            "physical_groups": 128,
+            "speed_mph": {
+              "mae": 1.6700195872991384,
+              "rmse": 2.186780222109849,
+              "bias": 0.45260736140026586,
+              "median_ae": 1.3203729905637696,
+              "p90_ae": 3.5588251887299998
+            },
+            "derived_time_seconds": {
+              "mae": 10.351542490194038,
+              "rmse": 22.77261328269589,
+              "bias": -6.707083066057586,
+              "median_ae": 4.736444584495466,
+              "p90_ae": 22.27067305516065
+            },
+            "macro_edge_mae_mph": 1.724806566835615,
+            "macro_physical_group_mae_mph": 1.7307838161970404
+          },
+          "baseline_global_train_median": {
+            "count": 4769,
+            "edges": 152,
+            "physical_groups": 128,
+            "speed_mph": {
+              "mae": 4.597417487942964,
+              "rmse": 5.427103934006179,
+              "bias": 3.720911302159782,
+              "median_ae": 4.4030000000000005,
+              "p90_ae": 8.696
+            },
+            "derived_time_seconds": {
+              "mae": 20.643022837324946,
+              "rmse": 35.58662995020663,
+              "bias": -19.209620381913503,
+              "median_ae": 11.93254885268584,
+              "p90_ae": 47.55229584162397
+            },
+            "macro_edge_mae_mph": 4.684922721792307,
+            "macro_physical_group_mae_mph": 4.761601343208155
+          }
+        },
+        "road_class_secondary": {
+          "lightgbm": {
+            "count": 10333,
+            "edges": 248,
+            "physical_groups": 191,
+            "speed_mph": {
+              "mae": 1.8355605031260436,
+              "rmse": 2.536420805580007,
+              "bias": 0.6513936423835548,
+              "median_ae": 1.3553931711794185,
+              "p90_ae": 3.9978649471447056
+            },
+            "derived_time_seconds": {
+              "mae": 3.2925002994573207,
+              "rmse": 8.876831315175473,
+              "bias": -2.172755661737768,
+              "median_ae": 0.8607754897125046,
+              "p90_ae": 8.113401134486692
+            },
+            "macro_edge_mae_mph": 1.8451948282265027,
+            "macro_physical_group_mae_mph": 1.8736651335624863
+          },
+          "baseline_global_train_median": {
+            "count": 10333,
+            "edges": 248,
+            "physical_groups": 191,
+            "speed_mph": {
+              "mae": 5.158323236233427,
+              "rmse": 6.133328162284261,
+              "bias": -2.122546985386625,
+              "median_ae": 4.815000000000001,
+              "p90_ae": 9.8688
+            },
+            "derived_time_seconds": {
+              "mae": 7.081331919929769,
+              "rmse": 14.456745188763959,
+              "bias": -2.633720786218124,
+              "median_ae": 3.8132377740141266,
+              "p90_ae": 15.389538019743345
+            },
+            "macro_edge_mae_mph": 5.164280438693992,
+            "macro_physical_group_mae_mph": 5.088558909080208
+          }
+        },
+        "road_class_secondary_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_tertiary": {
+          "lightgbm": {
+            "count": 440,
+            "edges": 12,
+            "physical_groups": 10,
+            "speed_mph": {
+              "mae": 1.9638626139252322,
+              "rmse": 2.6731525146420516,
+              "bias": 0.3406554799022296,
+              "median_ae": 1.5550753752338053,
+              "p90_ae": 4.114079391328976
+            },
+            "derived_time_seconds": {
+              "mae": 11.723784862629678,
+              "rmse": 23.220715047657638,
+              "bias": -7.84447091719955,
+              "median_ae": 4.620194430687368,
+              "p90_ae": 29.648065733773198
+            },
+            "macro_edge_mae_mph": 1.985180194474884,
+            "macro_physical_group_mae_mph": 1.963623938395393
+          },
+          "baseline_global_train_median": {
+            "count": 440,
+            "edges": 12,
+            "physical_groups": 10,
+            "speed_mph": {
+              "mae": 5.414963636363636,
+              "rmse": 6.255449157988723,
+              "bias": 4.738390909090909,
+              "median_ae": 5.430499999999999,
+              "p90_ae": 9.249
+            },
+            "derived_time_seconds": {
+              "mae": 24.290140972784677,
+              "rmse": 43.271707207947046,
+              "bias": -23.81417315398143,
+              "median_ae": 13.43017430836168,
+              "p90_ae": 51.74497331138437
+            },
+            "macro_edge_mae_mph": 5.429740656329133,
+            "macro_physical_group_mae_mph": 5.373564401697059
+          }
+        },
+        "road_class_tertiary_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_trunk": {
+          "lightgbm": {
+            "count": 429,
+            "edges": 10,
+            "physical_groups": 9,
+            "speed_mph": {
+              "mae": 3.692343207681857,
+              "rmse": 5.554695539025439,
+              "bias": 2.6572831311481258,
+              "median_ae": 2.267442250477778,
+              "p90_ae": 9.667262791170243
+            },
+            "derived_time_seconds": {
+              "mae": 2.3393974434836537,
+              "rmse": 5.362685436959127,
+              "bias": -2.060509956530803,
+              "median_ae": 0.6613345460975557,
+              "p90_ae": 5.76729101421662
+            },
+            "macro_edge_mae_mph": 3.6874329321954002,
+            "macro_physical_group_mae_mph": 3.670097586721734
+          },
+          "baseline_global_train_median": {
+            "count": 429,
+            "edges": 10,
+            "physical_groups": 9,
+            "speed_mph": {
+              "mae": 9.99055710955711,
+              "rmse": 11.365213400285654,
+              "bias": -8.952888111888113,
+              "median_ae": 9.713000000000001,
+              "p90_ae": 17.775599999999997
+            },
+            "derived_time_seconds": {
+              "mae": 5.90638061301841,
+              "rmse": 6.802437324472935,
+              "bias": 3.8944896380532907,
+              "median_ae": 5.675992242123173,
+              "p90_ae": 7.944306195532637
+            },
+            "macro_edge_mae_mph": 9.998736212624584,
+            "macro_physical_group_mae_mph": 10.372204318936875
+          }
+        },
+        "road_class_trunk_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_unclassified": {
+          "lightgbm": {
+            "count": 261,
+            "edges": 12,
+            "physical_groups": 12,
+            "speed_mph": {
+              "mae": 2.0881012948128093,
+              "rmse": 2.848982615074859,
+              "bias": 0.8867845295864226,
+              "median_ae": 1.5095019883934135,
+              "p90_ae": 4.657026052783678
+            },
+            "derived_time_seconds": {
+              "mae": 8.519395146059102,
+              "rmse": 16.3194032494241,
+              "bias": -5.451257793209325,
+              "median_ae": 3.478427978979889,
+              "p90_ae": 20.584865199746453
+            },
+            "macro_edge_mae_mph": 2.0403853477249636,
+            "macro_physical_group_mae_mph": 2.0403853477249636
+          },
+          "baseline_global_train_median": {
+            "count": 261,
+            "edges": 12,
+            "physical_groups": 12,
+            "speed_mph": {
+              "mae": 4.375563218390805,
+              "rmse": 5.100920322640909,
+              "bias": 3.8887586206896554,
+              "median_ae": 4.3420000000000005,
+              "p90_ae": 7.707000000000001
+            },
+            "derived_time_seconds": {
+              "mae": 15.517367807232409,
+              "rmse": 24.811071366927134,
+              "bias": -14.703551817216825,
+              "median_ae": 8.48130037993333,
+              "p90_ae": 35.36135635157539
+            },
+            "macro_edge_mae_mph": 4.206770735423105,
+            "macro_physical_group_mae_mph": 4.206770735423103
+          }
+        }
+      }
+    },
+    "edge_holdout": {
+      "splits": {
+        "train": {
+          "lightgbm": {
+            "count": 80564,
+            "edges": 356,
+            "physical_groups": 291,
+            "speed_mph": {
+              "mae": 1.478977846945044,
+              "rmse": 2.1438892449823967,
+              "bias": 0.11717623267969679,
+              "median_ae": 1.0431326151412676,
+              "p90_ae": 3.2942029263103003
+            },
+            "derived_time_seconds": {
+              "mae": 5.111992777235543,
+              "rmse": 14.837666413669053,
+              "bias": -1.9412600969717044,
+              "median_ae": 1.1518960920296495,
+              "p90_ae": 12.046889931645072
+            },
+            "macro_edge_mae_mph": 1.5389717489075228,
+            "macro_physical_group_mae_mph": 1.5580177041559629
+          },
+          "baseline_global_train_median": {
+            "count": 80564,
+            "edges": 356,
+            "physical_groups": 291,
+            "speed_mph": {
+              "mae": 5.065544933220794,
+              "rmse": 6.031114948940395,
+              "bias": -0.14315952534630808,
+              "median_ae": 4.7330000000000005,
+              "p90_ae": 9.606000000000002
+            },
+            "derived_time_seconds": {
+              "mae": 12.789309571563674,
+              "rmse": 29.072852730737903,
+              "bias": -9.444079328599532,
+              "median_ae": 4.37495076007733,
+              "p90_ae": 31.98206129063602
+            },
+            "macro_edge_mae_mph": 5.086854641168644,
+            "macro_physical_group_mae_mph": 5.0926226378377395
+          }
+        },
+        "val": {
+          "lightgbm": {
+            "count": 21341,
+            "edges": 93,
+            "physical_groups": 74,
+            "speed_mph": {
+              "mae": 2.968599989737732,
+              "rmse": 3.8690249369147116,
+              "bias": 0.37657065674115636,
+              "median_ae": 2.3428701621355152,
+              "p90_ae": 6.363779984064603
+            },
+            "derived_time_seconds": {
+              "mae": 7.464323707828354,
+              "rmse": 15.093908358128159,
+              "bias": -2.648886151481792,
+              "median_ae": 2.7924695648110003,
+              "p90_ae": 19.311323329839546
+            },
+            "macro_edge_mae_mph": 2.95557426273314,
+            "macro_physical_group_mae_mph": 2.927005877047868
+          },
+          "baseline_global_train_median": {
+            "count": 21341,
+            "edges": 93,
+            "physical_groups": 74,
+            "speed_mph": {
+              "mae": 5.289265123471252,
+              "rmse": 6.264460638354996,
+              "bias": 0.15265240616653414,
+              "median_ae": 5.036,
+              "p90_ae": 9.539000000000001
+            },
+            "derived_time_seconds": {
+              "mae": 11.895876352345308,
+              "rmse": 22.22874469908597,
+              "bias": -8.707261298261535,
+              "median_ae": 4.760334005614347,
+              "p90_ae": 31.33474928820196
+            },
+            "macro_edge_mae_mph": 5.2681037482617805,
+            "macro_physical_group_mae_mph": 5.376191805982402
+          }
+        },
+        "test": {
+          "lightgbm": {
+            "count": 20217,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 3.1470913164170224,
+              "rmse": 3.964502460477979,
+              "bias": 0.15336255405261492,
+              "median_ae": 2.675433430003533,
+              "p90_ae": 6.369907516712327
+            },
+            "derived_time_seconds": {
+              "mae": 8.226031472897075,
+              "rmse": 19.99843248243418,
+              "bias": -3.2578229777228467,
+              "median_ae": 2.6369004123719435,
+              "p90_ae": 19.809191471127836
+            },
+            "macro_edge_mae_mph": 3.1908942953463604,
+            "macro_physical_group_mae_mph": 3.1261319218942503
+          },
+          "baseline_global_train_median": {
+            "count": 20217,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 5.085212840678637,
+              "rmse": 6.113011471017701,
+              "bias": -0.5064031260820097,
+              "median_ae": 4.643000000000001,
+              "p90_ae": 9.887400000000003
+            },
+            "derived_time_seconds": {
+              "mae": 11.181087584943992,
+              "rmse": 27.05671159425516,
+              "bias": -7.682221685365951,
+              "median_ae": 4.3175899258946675,
+              "p90_ae": 26.012072069423088
+            },
+            "macro_edge_mae_mph": 5.079475225434636,
+            "macro_physical_group_mae_mph": 4.960907670679598
+          }
+        }
+      },
+      "floor_applied_counts": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      },
+      "test_groups": {
+        "length_le50m": {
+          "lightgbm": {
+            "count": 563,
+            "edges": 4,
+            "physical_groups": 3,
+            "speed_mph": {
+              "mae": 2.0361362450838962,
+              "rmse": 2.5760971873391805,
+              "bias": 0.8094733162773923,
+              "median_ae": 1.7098219492838957,
+              "p90_ae": 4.145784495398821
+            },
+            "derived_time_seconds": {
+              "mae": 0.3258678641625334,
+              "rmse": 0.5812204081228969,
+              "bias": -0.041774101839427286,
+              "median_ae": 0.17431761738930884,
+              "p90_ae": 0.7478104067990482
+            },
+            "macro_edge_mae_mph": 3.014623151125065,
+            "macro_physical_group_mae_mph": 3.351515571423361
+          },
+          "baseline_global_train_median": {
+            "count": 563,
+            "edges": 4,
+            "physical_groups": 3,
+            "speed_mph": {
+              "mae": 2.399905861456483,
+              "rmse": 2.873020728840663,
+              "bias": -0.6786554174067492,
+              "median_ae": 2.139999999999999,
+              "p90_ae": 4.5894
+            },
+            "derived_time_seconds": {
+              "mae": 0.37393067468922764,
+              "rmse": 0.6279744106106179,
+              "bias": -0.08536176488316383,
+              "median_ae": 0.2535211820039669,
+              "p90_ae": 0.7282829556854771
+            },
+            "macro_edge_mae_mph": 3.58458714667048,
+            "macro_physical_group_mae_mph": 4.024554699999144
+          }
+        },
+        "length_gt50_le150m": {
+          "lightgbm": {
+            "count": 15620,
+            "edges": 65,
+            "physical_groups": 45,
+            "speed_mph": {
+              "mae": 3.3148173739899973,
+              "rmse": 4.159738978169862,
+              "bias": 0.21621392186185664,
+              "median_ae": 2.8416477088070007,
+              "p90_ae": 6.634229898856568
+            },
+            "derived_time_seconds": {
+              "mae": 5.119159850247275,
+              "rmse": 10.233075789173201,
+              "bias": -2.2809524169306514,
+              "median_ae": 2.0152136495777606,
+              "p90_ae": 12.9966393436368
+            },
+            "macro_edge_mae_mph": 3.3513716799906224,
+            "macro_physical_group_mae_mph": 3.279168042246831
+          },
+          "baseline_global_train_median": {
+            "count": 15620,
+            "edges": 65,
+            "physical_groups": 45,
+            "speed_mph": {
+              "mae": 5.31264775928297,
+              "rmse": 6.330247881347821,
+              "bias": -1.5800471190781045,
+              "median_ae": 4.993999999999998,
+              "p90_ae": 10.011
+            },
+            "derived_time_seconds": {
+              "mae": 6.759168788883064,
+              "rmse": 12.547712412846167,
+              "bias": -2.7234869266528614,
+              "median_ae": 3.903770421255138,
+              "p90_ae": 14.943568884087925
+            },
+            "macro_edge_mae_mph": 5.304661257397951,
+            "macro_physical_group_mae_mph": 5.16959622942891
+          }
+        },
+        "length_gt150_le300m": {
+          "lightgbm": {
+            "count": 3717,
+            "edges": 18,
+            "physical_groups": 17,
+            "speed_mph": {
+              "mae": 2.592944497079764,
+              "rmse": 3.2425702505214296,
+              "bias": 0.07886420733826455,
+              "median_ae": 2.229612995516465,
+              "p90_ae": 5.345457554342428
+            },
+            "derived_time_seconds": {
+              "mae": 20.93300414571348,
+              "rmse": 40.53368014047366,
+              "bias": -10.258784429162384,
+              "median_ae": 10.947577403865104,
+              "p90_ae": 44.4948542143034
+            },
+            "macro_edge_mae_mph": 2.663537706364649,
+            "macro_physical_group_mae_mph": 2.6465674887549504
+          },
+          "baseline_global_train_median": {
+            "count": 3717,
+            "edges": 18,
+            "physical_groups": 17,
+            "speed_mph": {
+              "mae": 4.656946193166532,
+              "rmse": 5.655053064659151,
+              "bias": 3.7927578692493946,
+              "median_ae": 3.968,
+              "p90_ae": 9.670800000000002
+            },
+            "derived_time_seconds": {
+              "mae": 30.694908112729465,
+              "rmse": 57.048725006931036,
+              "bias": -28.98163945545599,
+              "median_ae": 13.467035975867361,
+              "p90_ae": 76.53407970577133
+            },
+            "macro_edge_mae_mph": 4.709729896731105,
+            "macro_physical_group_mae_mph": 4.666004917062002
+          }
+        },
+        "length_gt300m": {
+          "lightgbm": {
+            "count": 317,
+            "edges": 2,
+            "physical_groups": 2,
+            "speed_mph": {
+              "mae": 3.353244039909962,
+              "rmse": 3.833670681127112,
+              "bias": -3.235338927258639,
+              "median_ae": 3.249967088712771,
+              "p90_ae": 5.77296935496639
+            },
+            "derived_time_seconds": {
+              "mae": 26.35003599229412,
+              "rmse": 32.88096464452634,
+              "bias": 24.985773357621994,
+              "median_ae": 19.465094628807222,
+              "p90_ae": 51.80885489499433
+            },
+            "macro_edge_mae_mph": 3.0741308836858297,
+            "macro_physical_group_mae_mph": 3.0741308836858288
+          },
+          "baseline_global_train_median": {
+            "count": 317,
+            "edges": 2,
+            "physical_groups": 2,
+            "speed_mph": {
+              "mae": 3.6693186119873817,
+              "rmse": 4.367427645622493,
+              "bias": 2.2927003154574135,
+              "median_ae": 3.6180000000000003,
+              "p90_ae": 6.747800000000001
+            },
+            "derived_time_seconds": {
+              "mae": 19.452160244775214,
+              "rmse": 27.71351597811635,
+              "bias": -15.765922678758912,
+              "median_ae": 13.012207469901504,
+              "p90_ae": 42.51160773787487
+            },
+            "macro_edge_mae_mph": 4.078413302486988,
+            "macro_physical_group_mae_mph": 4.078413302486987
+          }
+        },
+        "peak": {
+          "lightgbm": {
+            "count": 4041,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.185006131623664,
+              "rmse": 3.8943715730168256,
+              "bias": 0.11075981717215597,
+              "median_ae": 2.8395191636032115,
+              "p90_ae": 6.304005256434728
+            },
+            "derived_time_seconds": {
+              "mae": 9.67377899000857,
+              "rmse": 20.11980190577193,
+              "bias": -3.3543943840359307,
+              "median_ae": 3.6823850436713084,
+              "p90_ae": 25.42278757805785
+            },
+            "macro_edge_mae_mph": 3.1997109048250025,
+            "macro_physical_group_mae_mph": 3.143111187840157
+          },
+          "baseline_global_train_median": {
+            "count": 4041,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.532491957436279,
+              "rmse": 5.432095565079958,
+              "bias": 1.5192422667656524,
+              "median_ae": 4.212999999999999,
+              "p90_ae": 8.956
+            },
+            "derived_time_seconds": {
+              "mae": 12.815449220313026,
+              "rmse": 26.785706155676024,
+              "bias": -10.896923222324482,
+              "median_ae": 4.178500874354254,
+              "p90_ae": 35.875600057157705
+            },
+            "macro_edge_mae_mph": 4.569125413260441,
+            "macro_physical_group_mae_mph": 4.568566850910293
+          }
+        },
+        "non_peak": {
+          "lightgbm": {
+            "count": 16176,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 3.1376196442947397,
+              "rmse": 3.981829352888998,
+              "bias": 0.16400533717167598,
+              "median_ae": 2.637993202550849,
+              "p90_ae": 6.387133213415535
+            },
+            "derived_time_seconds": {
+              "mae": 7.864363092787805,
+              "rmse": 19.967997471935472,
+              "bias": -3.233698036271859,
+              "median_ae": 2.378695044464031,
+              "p90_ae": 18.766398802749187
+            },
+            "macro_edge_mae_mph": 3.1836822856665394,
+            "macro_physical_group_mae_mph": 3.1145158967599182
+          },
+          "baseline_global_train_median": {
+            "count": 16176,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 5.223290553907023,
+              "rmse": 6.271583775454729,
+              "bias": -1.0124387982195842,
+              "median_ae": 4.7625,
+              "p90_ae": 10.095
+            },
+            "derived_time_seconds": {
+              "mae": 10.772800284713632,
+              "rmse": 27.123989993154964,
+              "bias": -6.879142499482579,
+              "median_ae": 4.335500883807985,
+              "p90_ae": 23.20494727317333
+            },
+            "macro_edge_mae_mph": 5.185785643381764,
+            "macro_physical_group_mae_mph": 5.035968788282628
+          }
+        },
+        "seen_physical_group": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "unseen_physical_group": {
+          "lightgbm": {
+            "count": 20217,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 3.1470913164170224,
+              "rmse": 3.964502460477979,
+              "bias": 0.15336255405261492,
+              "median_ae": 2.675433430003533,
+              "p90_ae": 6.369907516712327
+            },
+            "derived_time_seconds": {
+              "mae": 8.226031472897075,
+              "rmse": 19.99843248243418,
+              "bias": -3.2578229777228467,
+              "median_ae": 2.6369004123719435,
+              "p90_ae": 19.809191471127836
+            },
+            "macro_edge_mae_mph": 3.1908942953463604,
+            "macro_physical_group_mae_mph": 3.1261319218942503
+          },
+          "baseline_global_train_median": {
+            "count": 20217,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 5.085212840678637,
+              "rmse": 6.113011471017701,
+              "bias": -0.5064031260820097,
+              "median_ae": 4.643000000000001,
+              "p90_ae": 9.887400000000003
+            },
+            "derived_time_seconds": {
+              "mae": 11.181087584943992,
+              "rmse": 27.05671159425516,
+              "bias": -7.682221685365951,
+              "median_ae": 4.3175899258946675,
+              "p90_ae": 26.012072069423088
+            },
+            "macro_edge_mae_mph": 5.079475225434636,
+            "macro_physical_group_mae_mph": 4.960907670679598
+          }
+        },
+        "hour_00": {
+          "lightgbm": {
+            "count": 848,
+            "edges": 86,
+            "physical_groups": 63,
+            "speed_mph": {
+              "mae": 3.06548266538603,
+              "rmse": 3.916590338348999,
+              "bias": 0.027594108653252528,
+              "median_ae": 2.481543562900301,
+              "p90_ae": 6.217927132547284
+            },
+            "derived_time_seconds": {
+              "mae": 4.735462900317206,
+              "rmse": 8.462064500292476,
+              "bias": -0.6752715017687068,
+              "median_ae": 1.783528934770295,
+              "p90_ae": 13.784735451835123
+            },
+            "macro_edge_mae_mph": 3.1297808585023126,
+            "macro_physical_group_mae_mph": 3.1613947705800234
+          },
+          "baseline_global_train_median": {
+            "count": 848,
+            "edges": 86,
+            "physical_groups": 63,
+            "speed_mph": {
+              "mae": 4.892955188679245,
+              "rmse": 5.862162587747688,
+              "bias": -2.525073113207547,
+              "median_ae": 4.500499999999999,
+              "p90_ae": 9.148700000000002
+            },
+            "derived_time_seconds": {
+              "mae": 5.692339291013695,
+              "rmse": 8.923774249201138,
+              "bias": -0.6421891779789417,
+              "median_ae": 3.9069457970428747,
+              "p90_ae": 11.907238619270036
+            },
+            "macro_edge_mae_mph": 4.78723196583778,
+            "macro_physical_group_mae_mph": 4.705775349993457
+          }
+        },
+        "hour_01": {
+          "lightgbm": {
+            "count": 807,
+            "edges": 83,
+            "physical_groups": 62,
+            "speed_mph": {
+              "mae": 2.8379772183759173,
+              "rmse": 3.71029380520306,
+              "bias": -0.04152291325688024,
+              "median_ae": 2.237716313459682,
+              "p90_ae": 5.84003957213474
+            },
+            "derived_time_seconds": {
+              "mae": 3.71267707842515,
+              "rmse": 6.6646582524687235,
+              "bias": -0.4844205284590996,
+              "median_ae": 1.3103274451999187,
+              "p90_ae": 12.189022076522715
+            },
+            "macro_edge_mae_mph": 2.9388350135193426,
+            "macro_physical_group_mae_mph": 2.976968973167914
+          },
+          "baseline_global_train_median": {
+            "count": 807,
+            "edges": 83,
+            "physical_groups": 62,
+            "speed_mph": {
+              "mae": 5.641807930607188,
+              "rmse": 6.633708755107029,
+              "bias": -4.002635687732341,
+              "median_ae": 5.421999999999999,
+              "p90_ae": 10.035599999999997
+            },
+            "derived_time_seconds": {
+              "mae": 5.253465269164312,
+              "rmse": 6.987551716784664,
+              "bias": 1.068055894089066,
+              "median_ae": 4.330398421979343,
+              "p90_ae": 10.00526849611986
+            },
+            "macro_edge_mae_mph": 5.421565612667118,
+            "macro_physical_group_mae_mph": 5.302564930906381
+          }
+        },
+        "hour_02": {
+          "lightgbm": {
+            "count": 663,
+            "edges": 82,
+            "physical_groups": 61,
+            "speed_mph": {
+              "mae": 2.7916558026847205,
+              "rmse": 3.691846938106432,
+              "bias": -0.21556801663263445,
+              "median_ae": 2.1808868627716045,
+              "p90_ae": 5.832286162051055
+            },
+            "derived_time_seconds": {
+              "mae": 3.153519729341878,
+              "rmse": 5.952943315768029,
+              "bias": -0.3833496038780362,
+              "median_ae": 1.0000007161273006,
+              "p90_ae": 9.314962496331113
+            },
+            "macro_edge_mae_mph": 2.9586911651512806,
+            "macro_physical_group_mae_mph": 3.027435329983484
+          },
+          "baseline_global_train_median": {
+            "count": 663,
+            "edges": 82,
+            "physical_groups": 61,
+            "speed_mph": {
+              "mae": 6.62243438914027,
+              "rmse": 7.52987922901954,
+              "bias": -5.465707390648567,
+              "median_ae": 6.699,
+              "p90_ae": 11.067600000000004
+            },
+            "derived_time_seconds": {
+              "mae": 5.245318116573413,
+              "rmse": 6.510358715446372,
+              "bias": 2.185002948162957,
+              "median_ae": 4.638200317559155,
+              "p90_ae": 8.083057629381848
+            },
+            "macro_edge_mae_mph": 6.129369541231125,
+            "macro_physical_group_mae_mph": 5.948839617736545
+          }
+        },
+        "hour_03": {
+          "lightgbm": {
+            "count": 687,
+            "edges": 81,
+            "physical_groups": 61,
+            "speed_mph": {
+              "mae": 2.782490952993066,
+              "rmse": 3.672140770888315,
+              "bias": -0.26774542086022074,
+              "median_ae": 2.1872123944024136,
+              "p90_ae": 5.971222119860504
+            },
+            "derived_time_seconds": {
+              "mae": 3.0203001890097982,
+              "rmse": 5.851449078155321,
+              "bias": -0.2093370381091173,
+              "median_ae": 0.9497041355311904,
+              "p90_ae": 8.334240128943229
+            },
+            "macro_edge_mae_mph": 3.064688647576823,
+            "macro_physical_group_mae_mph": 3.045956499491119
+          },
+          "baseline_global_train_median": {
+            "count": 687,
+            "edges": 81,
+            "physical_groups": 61,
+            "speed_mph": {
+              "mae": 6.733147016011645,
+              "rmse": 7.698892945427468,
+              "bias": -5.67886462882096,
+              "median_ae": 6.738999999999995,
+              "p90_ae": 11.2746
+            },
+            "derived_time_seconds": {
+              "mae": 5.179389225853028,
+              "rmse": 6.336947613502684,
+              "bias": 2.414539204142553,
+              "median_ae": 4.631804638179274,
+              "p90_ae": 8.6407259860742
+            },
+            "macro_edge_mae_mph": 6.193788564658935,
+            "macro_physical_group_mae_mph": 6.015551248137109
+          }
+        },
+        "hour_04": {
+          "lightgbm": {
+            "count": 709,
+            "edges": 81,
+            "physical_groups": 61,
+            "speed_mph": {
+              "mae": 2.878041972093839,
+              "rmse": 3.8091837351050137,
+              "bias": -0.47962062026341945,
+              "median_ae": 2.306401944174528,
+              "p90_ae": 5.894802817003005
+            },
+            "derived_time_seconds": {
+              "mae": 2.725371169601554,
+              "rmse": 5.183685941001184,
+              "bias": -0.009783872469727437,
+              "median_ae": 0.9676086167276168,
+              "p90_ae": 7.8214656322333305
+            },
+            "macro_edge_mae_mph": 3.1158779729326556,
+            "macro_physical_group_mae_mph": 3.013993818563904
+          },
+          "baseline_global_train_median": {
+            "count": 709,
+            "edges": 81,
+            "physical_groups": 61,
+            "speed_mph": {
+              "mae": 7.192174894217208,
+              "rmse": 8.149592066248614,
+              "bias": -6.245675599435824,
+              "median_ae": 7.345000000000001,
+              "p90_ae": 11.6622
+            },
+            "derived_time_seconds": {
+              "mae": 5.161680459973003,
+              "rmse": 6.147097895214135,
+              "bias": 2.945485499432115,
+              "median_ae": 4.74332059061676,
+              "p90_ae": 7.959597149395539
+            },
+            "macro_edge_mae_mph": 6.524778299307004,
+            "macro_physical_group_mae_mph": 6.287476334776335
+          }
+        },
+        "hour_05": {
+          "lightgbm": {
+            "count": 719,
+            "edges": 77,
+            "physical_groups": 58,
+            "speed_mph": {
+              "mae": 2.935364570336633,
+              "rmse": 3.9209551452211224,
+              "bias": -0.5226451028991055,
+              "median_ae": 2.3139054094135787,
+              "p90_ae": 6.265728783457213
+            },
+            "derived_time_seconds": {
+              "mae": 2.848044062883604,
+              "rmse": 5.833047074075203,
+              "bias": -0.46057302804906497,
+              "median_ae": 0.9578594355519812,
+              "p90_ae": 7.607861908821455
+            },
+            "macro_edge_mae_mph": 3.123179786074576,
+            "macro_physical_group_mae_mph": 3.04815106750166
+          },
+          "baseline_global_train_median": {
+            "count": 719,
+            "edges": 77,
+            "physical_groups": 58,
+            "speed_mph": {
+              "mae": 7.32304728789986,
+              "rmse": 8.326244565258738,
+              "bias": -6.427342141863698,
+              "median_ae": 7.333999999999998,
+              "p90_ae": 12.2512
+            },
+            "derived_time_seconds": {
+              "mae": 5.246797971914759,
+              "rmse": 6.48850560141009,
+              "bias": 2.722914693679958,
+              "median_ae": 4.726310075419866,
+              "p90_ae": 7.187763648030578
+            },
+            "macro_edge_mae_mph": 6.787283870242311,
+            "macro_physical_group_mae_mph": 6.506345950816425
+          }
+        },
+        "hour_06": {
+          "lightgbm": {
+            "count": 770,
+            "edges": 79,
+            "physical_groups": 60,
+            "speed_mph": {
+              "mae": 2.8166503437473995,
+              "rmse": 3.797845785100188,
+              "bias": 0.13079588414416116,
+              "median_ae": 2.175762317430901,
+              "p90_ae": 5.967908546462914
+            },
+            "derived_time_seconds": {
+              "mae": 3.5848869269379775,
+              "rmse": 7.182703281859133,
+              "bias": -0.9901361512054189,
+              "median_ae": 1.026855812465942,
+              "p90_ae": 10.785405481716598
+            },
+            "macro_edge_mae_mph": 2.9339204554652567,
+            "macro_physical_group_mae_mph": 2.8651966117785315
+          },
+          "baseline_global_train_median": {
+            "count": 770,
+            "edges": 79,
+            "physical_groups": 60,
+            "speed_mph": {
+              "mae": 6.2515389610389605,
+              "rmse": 7.246447905922373,
+              "bias": -4.630292207792207,
+              "median_ae": 6.3075,
+              "p90_ae": 10.7543
+            },
+            "derived_time_seconds": {
+              "mae": 5.425530661371753,
+              "rmse": 7.685550471912031,
+              "bias": 0.9342679312138013,
+              "median_ae": 4.442811517765115,
+              "p90_ae": 8.437684833087356
+            },
+            "macro_edge_mae_mph": 5.9650817716039235,
+            "macro_physical_group_mae_mph": 5.600985971620972
+          }
+        },
+        "hour_07": {
+          "lightgbm": {
+            "count": 824,
+            "edges": 82,
+            "physical_groups": 62,
+            "speed_mph": {
+              "mae": 3.0314598150240597,
+              "rmse": 3.8980079905433596,
+              "bias": 0.3671048435261603,
+              "median_ae": 2.473164693382823,
+              "p90_ae": 6.190587627816523
+            },
+            "derived_time_seconds": {
+              "mae": 5.602816270513262,
+              "rmse": 12.393134497523839,
+              "bias": -1.9310179782461934,
+              "median_ae": 1.6560539987542962,
+              "p90_ae": 14.73221061546713
+            },
+            "macro_edge_mae_mph": 3.0696680120103657,
+            "macro_physical_group_mae_mph": 3.089502882499312
+          },
+          "baseline_global_train_median": {
+            "count": 824,
+            "edges": 82,
+            "physical_groups": 62,
+            "speed_mph": {
+              "mae": 5.391956310679611,
+              "rmse": 6.348302297709742,
+              "bias": -2.367567961165048,
+              "median_ae": 5.040999999999999,
+              "p90_ae": 9.768500000000001
+            },
+            "derived_time_seconds": {
+              "mae": 7.44931947846325,
+              "rmse": 14.759618957505182,
+              "bias": -2.7986493125421634,
+              "median_ae": 4.205976371569927,
+              "p90_ae": 16.241637028962764
+            },
+            "macro_edge_mae_mph": 5.277771177805934,
+            "macro_physical_group_mae_mph": 5.025734606432994
+          }
+        },
+        "hour_08": {
+          "lightgbm": {
+            "count": 871,
+            "edges": 86,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.1113149569763494,
+              "rmse": 3.9346241139857066,
+              "bias": 0.32160127850433784,
+              "median_ae": 2.5209211665794946,
+              "p90_ae": 6.525398541942323
+            },
+            "derived_time_seconds": {
+              "mae": 7.679652962401373,
+              "rmse": 17.364027612130393,
+              "bias": -2.920191524334608,
+              "median_ae": 2.358889304931239,
+              "p90_ae": 20.15172570944527
+            },
+            "macro_edge_mae_mph": 3.1681126902777943,
+            "macro_physical_group_mae_mph": 3.109285039632193
+          },
+          "baseline_global_train_median": {
+            "count": 871,
+            "edges": 86,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.855006888633754,
+              "rmse": 5.777765840821714,
+              "bias": -0.33189781859931056,
+              "median_ae": 4.615,
+              "p90_ae": 9.425
+            },
+            "derived_time_seconds": {
+              "mae": 10.479591318338066,
+              "rmse": 22.869212682015835,
+              "bias": -7.186304878890975,
+              "median_ae": 4.024762071718666,
+              "p90_ae": 26.615315757240538
+            },
+            "macro_edge_mae_mph": 4.900617103761871,
+            "macro_physical_group_mae_mph": 4.820443378409784
+          }
+        },
+        "hour_09": {
+          "lightgbm": {
+            "count": 880,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.2186289387864835,
+              "rmse": 3.965628605845517,
+              "bias": 0.388005746926195,
+              "median_ae": 2.749270647766827,
+              "p90_ae": 6.535088291372186
+            },
+            "derived_time_seconds": {
+              "mae": 10.128263518736771,
+              "rmse": 24.08800169920176,
+              "bias": -4.319434579953841,
+              "median_ae": 3.697367631970904,
+              "p90_ae": 24.77529528978897
+            },
+            "macro_edge_mae_mph": 3.289805043927446,
+            "macro_physical_group_mae_mph": 3.1690194349640883
+          },
+          "baseline_global_train_median": {
+            "count": 880,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.990111363636364,
+              "rmse": 5.86543699952992,
+              "bias": 0.9966068181818186,
+              "median_ae": 4.6605,
+              "p90_ae": 9.490100000000002
+            },
+            "derived_time_seconds": {
+              "mae": 14.181832770557742,
+              "rmse": 32.70066629178011,
+              "bias": -11.628426516390572,
+              "median_ae": 4.396701857022025,
+              "p90_ae": 37.715194513757424
+            },
+            "macro_edge_mae_mph": 5.008347670050257,
+            "macro_physical_group_mae_mph": 5.0077256476596315
+          }
+        },
+        "hour_10": {
+          "lightgbm": {
+            "count": 894,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.27325183042864,
+              "rmse": 4.061316927870249,
+              "bias": 0.368562755488724,
+              "median_ae": 2.890139998740157,
+              "p90_ae": 6.5136259199275575
+            },
+            "derived_time_seconds": {
+              "mae": 10.895081586971871,
+              "rmse": 23.73142664853761,
+              "bias": -4.769548502181121,
+              "median_ae": 3.7813454335473677,
+              "p90_ae": 27.115302814686107
+            },
+            "macro_edge_mae_mph": 3.2899749612156954,
+            "macro_physical_group_mae_mph": 3.184130819005235
+          },
+          "baseline_global_train_median": {
+            "count": 894,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.835022371364653,
+              "rmse": 5.753659868805771,
+              "bias": 1.6258053691275176,
+              "median_ae": 4.3425,
+              "p90_ae": 9.493
+            },
+            "derived_time_seconds": {
+              "mae": 15.318001644200661,
+              "rmse": 34.994883637265815,
+              "bias": -13.26439516174442,
+              "median_ae": 4.342987966740063,
+              "p90_ae": 39.32578389656209
+            },
+            "macro_edge_mae_mph": 4.904714777081157,
+            "macro_physical_group_mae_mph": 4.839190224358974
+          }
+        },
+        "hour_11": {
+          "lightgbm": {
+            "count": 903,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.5161303050724926,
+              "rmse": 4.3968222379041855,
+              "bias": 0.501289917426533,
+              "median_ae": 3.003099217720896,
+              "p90_ae": 6.939834284330812
+            },
+            "derived_time_seconds": {
+              "mae": 13.432010596608846,
+              "rmse": 33.055638017962046,
+              "bias": -6.788968754417619,
+              "median_ae": 4.498733744964618,
+              "p90_ae": 30.74681984517269
+            },
+            "macro_edge_mae_mph": 3.5167714002594668,
+            "macro_physical_group_mae_mph": 3.3812165553100693
+          },
+          "baseline_global_train_median": {
+            "count": 903,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.973962347729789,
+              "rmse": 5.95399624976307,
+              "bias": 2.2323654485049835,
+              "median_ae": 4.5600000000000005,
+              "p90_ae": 9.822000000000001
+            },
+            "derived_time_seconds": {
+              "mae": 18.626580928640667,
+              "rmse": 46.727730796422,
+              "bias": -16.895777838008556,
+              "median_ae": 4.612330809314152,
+              "p90_ae": 44.55480626920864
+            },
+            "macro_edge_mae_mph": 5.0331924134613795,
+            "macro_physical_group_mae_mph": 4.969423408984806
+          }
+        },
+        "hour_12": {
+          "lightgbm": {
+            "count": 911,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.5744748241639903,
+              "rmse": 4.464972043329515,
+              "bias": 0.41324878846831553,
+              "median_ae": 3.1015004556858266,
+              "p90_ae": 7.084959388584334
+            },
+            "derived_time_seconds": {
+              "mae": 13.870304680037062,
+              "rmse": 31.66249263133286,
+              "bias": -6.83864559494493,
+              "median_ae": 5.072319982300829,
+              "p90_ae": 31.133132241618384
+            },
+            "macro_edge_mae_mph": 3.5740569427530384,
+            "macro_physical_group_mae_mph": 3.4136662465015775
+          },
+          "baseline_global_train_median": {
+            "count": 911,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 5.026103183315038,
+              "rmse": 5.980816003895109,
+              "bias": 2.398465422612514,
+              "median_ae": 4.581000000000001,
+              "p90_ae": 9.825
+            },
+            "derived_time_seconds": {
+              "mae": 19.25143424046725,
+              "rmse": 45.436099620023,
+              "bias": -17.570230843378184,
+              "median_ae": 4.573025164040438,
+              "p90_ae": 45.829517075107695
+            },
+            "macro_edge_mae_mph": 5.058019925859581,
+            "macro_physical_group_mae_mph": 5.052015869352003
+          }
+        },
+        "hour_13": {
+          "lightgbm": {
+            "count": 914,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.477297621880576,
+              "rmse": 4.347785160899919,
+              "bias": 0.3107697807477683,
+              "median_ae": 3.053890553531314,
+              "p90_ae": 6.882638806230794
+            },
+            "derived_time_seconds": {
+              "mae": 13.866968889576338,
+              "rmse": 33.15206014542979,
+              "bias": -7.389749656036622,
+              "median_ae": 4.64585749530299,
+              "p90_ae": 30.308299675457462
+            },
+            "macro_edge_mae_mph": 3.4591134192181907,
+            "macro_physical_group_mae_mph": 3.352382140436085
+          },
+          "baseline_global_train_median": {
+            "count": 914,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.897502188183808,
+              "rmse": 5.893318742978844,
+              "bias": 2.217681619256018,
+              "median_ae": 4.471,
+              "p90_ae": 9.8301
+            },
+            "derived_time_seconds": {
+              "mae": 19.20701522430554,
+              "rmse": 44.97185104768191,
+              "bias": -17.51700662581096,
+              "median_ae": 4.450935446294853,
+              "p90_ae": 48.642880012342985
+            },
+            "macro_edge_mae_mph": 4.907339870793319,
+            "macro_physical_group_mae_mph": 4.898462110324344
+          }
+        },
+        "hour_14": {
+          "lightgbm": {
+            "count": 909,
+            "edges": 88,
+            "physical_groups": 65,
+            "speed_mph": {
+              "mae": 3.4314391205363206,
+              "rmse": 4.255855328409729,
+              "bias": 0.2758184409846539,
+              "median_ae": 2.9722488202185744,
+              "p90_ae": 6.895791019775958
+            },
+            "derived_time_seconds": {
+              "mae": 12.497659758033365,
+              "rmse": 28.645570374063297,
+              "bias": -5.759487830612047,
+              "median_ae": 4.138671779028156,
+              "p90_ae": 29.642249247757398
+            },
+            "macro_edge_mae_mph": 3.429966120812185,
+            "macro_physical_group_mae_mph": 3.310869819501182
+          },
+          "baseline_global_train_median": {
+            "count": 909,
+            "edges": 88,
+            "physical_groups": 65,
+            "speed_mph": {
+              "mae": 4.679306930693069,
+              "rmse": 5.665620960590896,
+              "bias": 2.1093113311331138,
+              "median_ae": 4.171999999999999,
+              "p90_ae": 9.538200000000002
+            },
+            "derived_time_seconds": {
+              "mae": 16.59178871740819,
+              "rmse": 37.602551195367475,
+              "bias": -14.926604633650534,
+              "median_ae": 4.345990494111401,
+              "p90_ae": 42.08751938777116
+            },
+            "macro_edge_mae_mph": 4.746060641315756,
+            "macro_physical_group_mae_mph": 4.710926117710449
+          }
+        },
+        "hour_15": {
+          "lightgbm": {
+            "count": 920,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.384271308002862,
+              "rmse": 4.131942818323662,
+              "bias": 0.34864279655936603,
+              "median_ae": 3.0210151211789062,
+              "p90_ae": 6.411481214856901
+            },
+            "derived_time_seconds": {
+              "mae": 12.506386407542548,
+              "rmse": 27.928479153903908,
+              "bias": -6.095203931107144,
+              "median_ae": 4.304811200949614,
+              "p90_ae": 31.992497603833005
+            },
+            "macro_edge_mae_mph": 3.388539141759818,
+            "macro_physical_group_mae_mph": 3.2734892355191407
+          },
+          "baseline_global_train_median": {
+            "count": 920,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.606145652173913,
+              "rmse": 5.601449044666925,
+              "bias": 2.1842804347826092,
+              "median_ae": 4.117,
+              "p90_ae": 9.3916
+            },
+            "derived_time_seconds": {
+              "mae": 16.64595366746998,
+              "rmse": 37.16829641042661,
+              "bias": -15.074137132350186,
+              "median_ae": 4.271184036183012,
+              "p90_ae": 43.246902609934445
+            },
+            "macro_edge_mae_mph": 4.653014329253123,
+            "macro_physical_group_mae_mph": 4.642610366372426
+          }
+        },
+        "hour_16": {
+          "lightgbm": {
+            "count": 918,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.328143360855418,
+              "rmse": 4.057482051604519,
+              "bias": 0.21071141805194285,
+              "median_ae": 3.0949508964631756,
+              "p90_ae": 6.358133420154722
+            },
+            "derived_time_seconds": {
+              "mae": 10.804445316899892,
+              "rmse": 23.296494495622802,
+              "bias": -4.787532947887637,
+              "median_ae": 4.137723667712655,
+              "p90_ae": 28.57211339429275
+            },
+            "macro_edge_mae_mph": 3.305720716706162,
+            "macro_physical_group_mae_mph": 3.223416941777961
+          },
+          "baseline_global_train_median": {
+            "count": 918,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.549807189542483,
+              "rmse": 5.50146046533409,
+              "bias": 1.8430359477124187,
+              "median_ae": 4.119000000000001,
+              "p90_ae": 9.155400000000002
+            },
+            "derived_time_seconds": {
+              "mae": 14.466491798876284,
+              "rmse": 31.30691129014253,
+              "bias": -12.696261705581138,
+              "median_ae": 4.314673328835727,
+              "p90_ae": 39.273385838578
+            },
+            "macro_edge_mae_mph": 4.572072554361348,
+            "macro_physical_group_mae_mph": 4.537270242011278
+          }
+        },
+        "hour_17": {
+          "lightgbm": {
+            "count": 927,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.30895699230926,
+              "rmse": 4.039026290590981,
+              "bias": 0.23141040876554508,
+              "median_ae": 2.939281177569871,
+              "p90_ae": 6.381545059570789
+            },
+            "derived_time_seconds": {
+              "mae": 10.804385282967248,
+              "rmse": 20.876391535814275,
+              "bias": -4.842038327339303,
+              "median_ae": 4.084435599147431,
+              "p90_ae": 28.08042583163674
+            },
+            "macro_edge_mae_mph": 3.2960661451719235,
+            "macro_physical_group_mae_mph": 3.2268097460770866
+          },
+          "baseline_global_train_median": {
+            "count": 927,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.638382955771306,
+              "rmse": 5.592774096250772,
+              "bias": 1.9848705501618127,
+              "median_ae": 4.351000000000001,
+              "p90_ae": 9.3224
+            },
+            "derived_time_seconds": {
+              "mae": 14.426320765693347,
+              "rmse": 28.451804234969213,
+              "bias": -12.756229749762353,
+              "median_ae": 4.546685873979334,
+              "p90_ae": 41.53054432289085
+            },
+            "macro_edge_mae_mph": 4.655806342157204,
+            "macro_physical_group_mae_mph": 4.65395989424615
+          }
+        },
+        "hour_18": {
+          "lightgbm": {
+            "count": 933,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 3.1228438424497633,
+              "rmse": 3.8173934141301973,
+              "bias": 0.046048360561983304,
+              "median_ae": 2.8652598726070853,
+              "p90_ae": 6.092499347422969
+            },
+            "derived_time_seconds": {
+              "mae": 9.846396461990597,
+              "rmse": 20.309765799536038,
+              "bias": -3.200746599238829,
+              "median_ae": 4.066091879583052,
+              "p90_ae": 26.00830397812697
+            },
+            "macro_edge_mae_mph": 3.120054460442173,
+            "macro_physical_group_mae_mph": 3.026064907125758
+          },
+          "baseline_global_train_median": {
+            "count": 933,
+            "edges": 89,
+            "physical_groups": 66,
+            "speed_mph": {
+              "mae": 4.355600214362273,
+              "rmse": 5.277180102872792,
+              "bias": 1.8502111468381568,
+              "median_ae": 4.008000000000001,
+              "p90_ae": 8.823000000000002
+            },
+            "derived_time_seconds": {
+              "mae": 12.935221383348724,
+              "rmse": 27.17876120813052,
+              "bias": -11.346768434189823,
+              "median_ae": 4.1228052371551955,
+              "p90_ae": 38.13125381200857
+            },
+            "macro_edge_mae_mph": 4.365926378552784,
+            "macro_physical_group_mae_mph": 4.291053242955875
+          }
+        },
+        "hour_19": {
+          "lightgbm": {
+            "count": 908,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.1207883761534734,
+              "rmse": 3.8065959634866577,
+              "bias": -0.007574232587139008,
+              "median_ae": 2.8543654670225047,
+              "p90_ae": 5.9579707132254605
+            },
+            "derived_time_seconds": {
+              "mae": 8.345681256720944,
+              "rmse": 17.27668523225388,
+              "bias": -2.4821621815727446,
+              "median_ae": 3.2569267775434687,
+              "p90_ae": 19.66015981842898
+            },
+            "macro_edge_mae_mph": 3.1586698949538774,
+            "macro_physical_group_mae_mph": 3.0765949069741536
+          },
+          "baseline_global_train_median": {
+            "count": 908,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.165446035242291,
+              "rmse": 5.1529816817600915,
+              "bias": 1.126084801762115,
+              "median_ae": 3.6550000000000002,
+              "p90_ae": 8.608600000000001
+            },
+            "derived_time_seconds": {
+              "mae": 10.459957380007497,
+              "rmse": 22.32293601508781,
+              "bias": -8.544091601252653,
+              "median_ae": 3.9441839544166033,
+              "p90_ae": 27.181354309076777
+            },
+            "macro_edge_mae_mph": 4.215195393591083,
+            "macro_physical_group_mae_mph": 4.07702945121285
+          }
+        },
+        "hour_20": {
+          "lightgbm": {
+            "count": 829,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.0047874223024893,
+              "rmse": 3.72128368350518,
+              "bias": 0.1912369578740815,
+              "median_ae": 2.6794688515108067,
+              "p90_ae": 5.9635518843990445
+            },
+            "derived_time_seconds": {
+              "mae": 7.244717544572141,
+              "rmse": 13.364543803973536,
+              "bias": -2.2123607249180335,
+              "median_ae": 2.7471978262933288,
+              "p90_ae": 19.742831176629696
+            },
+            "macro_edge_mae_mph": 3.0488134992444498,
+            "macro_physical_group_mae_mph": 2.9361718295704096
+          },
+          "baseline_global_train_median": {
+            "count": 829,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.1764559710494575,
+              "rmse": 5.127269809875128,
+              "bias": 0.6033655006031367,
+              "median_ae": 3.6519999999999992,
+              "p90_ae": 8.818400000000002
+            },
+            "derived_time_seconds": {
+              "mae": 9.040807214806923,
+              "rmse": 17.319332508978974,
+              "bias": -6.696946072030942,
+              "median_ae": 3.7742053395641726,
+              "p90_ae": 23.64626310276232
+            },
+            "macro_edge_mae_mph": 4.231963528553185,
+            "macro_physical_group_mae_mph": 4.032961218341503
+          }
+        },
+        "hour_21": {
+          "lightgbm": {
+            "count": 833,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 2.912022505780241,
+              "rmse": 3.5794393319747884,
+              "bias": 0.28072852882341276,
+              "median_ae": 2.5825228573613632,
+              "p90_ae": 5.833418916023976
+            },
+            "derived_time_seconds": {
+              "mae": 6.555313785089063,
+              "rmse": 12.89376847339727,
+              "bias": -2.222914690120974,
+              "median_ae": 2.421547515275563,
+              "p90_ae": 16.214193117672327
+            },
+            "macro_edge_mae_mph": 2.918918258599503,
+            "macro_physical_group_mae_mph": 2.859293523929924
+          },
+          "baseline_global_train_median": {
+            "count": 833,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.157085234093637,
+              "rmse": 5.141457346147773,
+              "bias": -0.014487394957982696,
+              "median_ae": 3.519,
+              "p90_ae": 8.985200000000008
+            },
+            "derived_time_seconds": {
+              "mae": 8.287078388838774,
+              "rmse": 16.43552518542139,
+              "bias": -5.5745452397274695,
+              "median_ae": 3.6042809546617622,
+              "p90_ae": 19.8401220756326
+            },
+            "macro_edge_mae_mph": 4.157048722860793,
+            "macro_physical_group_mae_mph": 4.001020665640783
+          }
+        },
+        "hour_22": {
+          "lightgbm": {
+            "count": 824,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 2.9932247847754576,
+              "rmse": 3.6794789265652934,
+              "bias": 0.1956285943837645,
+              "median_ae": 2.6593739352722565,
+              "p90_ae": 5.994839923502203
+            },
+            "derived_time_seconds": {
+              "mae": 6.057211649795623,
+              "rmse": 12.44483477304099,
+              "bias": -2.122590159224583,
+              "median_ae": 2.326043764176323,
+              "p90_ae": 15.160660800733078
+            },
+            "macro_edge_mae_mph": 3.0506066517732506,
+            "macro_physical_group_mae_mph": 2.957655664404462
+          },
+          "baseline_global_train_median": {
+            "count": 824,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.2333009708737865,
+              "rmse": 5.2116245023872825,
+              "bias": -0.7052354368932033,
+              "median_ae": 3.4890000000000008,
+              "p90_ae": 9.066600000000001
+            },
+            "derived_time_seconds": {
+              "mae": 7.486749847701819,
+              "rmse": 15.389756238282233,
+              "bias": -4.308745475843488,
+              "median_ae": 3.556369948591149,
+              "p90_ae": 17.501762809176917
+            },
+            "macro_edge_mae_mph": 4.2516897190293745,
+            "macro_physical_group_mae_mph": 4.060392154113248
+          }
+        },
+        "hour_23": {
+          "lightgbm": {
+            "count": 816,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 3.174867682176394,
+              "rmse": 3.9816527580721095,
+              "bias": 0.14314770173978816,
+              "median_ae": 2.600145003868284,
+              "p90_ae": 6.573396927078642
+            },
+            "derived_time_seconds": {
+              "mae": 6.087088984385319,
+              "rmse": 11.87968374345394,
+              "bias": -2.0657403563244525,
+              "median_ae": 2.1413403466799954,
+              "p90_ae": 16.18087283787771
+            },
+            "macro_edge_mae_mph": 3.1471475787306957,
+            "macro_physical_group_mae_mph": 3.1112672300779436
+          },
+          "baseline_global_train_median": {
+            "count": 816,
+            "edges": 87,
+            "physical_groups": 64,
+            "speed_mph": {
+              "mae": 4.597954656862746,
+              "rmse": 5.5950143450069305,
+              "bias": -1.4209424019607841,
+              "median_ae": 3.984000000000001,
+              "p90_ae": 9.562000000000001
+            },
+            "derived_time_seconds": {
+              "mae": 7.107267621876117,
+              "rmse": 13.389376759485419,
+              "bias": -3.14227729199592,
+              "median_ae": 3.768699766239422,
+              "p90_ae": 16.164207179621865
+            },
+            "macro_edge_mae_mph": 4.553736161284438,
+            "macro_physical_group_mae_mph": 4.275325625763125
+          }
+        },
+        "road_class_living_street": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_motorway": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_motorway_link": {
+          "lightgbm": {
+            "count": 1,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 5.932780859331332,
+              "rmse": 5.932780859331332,
+              "bias": 5.932780859331332,
+              "median_ae": 5.932780859331332,
+              "p90_ae": 5.932780859331332
+            },
+            "derived_time_seconds": {
+              "mae": 1.9647271584197448,
+              "rmse": 1.9647271584197448,
+              "bias": -1.9647271584197448,
+              "median_ae": 1.9647271584197448,
+              "p90_ae": 1.9647271584197448
+            },
+            "macro_edge_mae_mph": 5.932780859331332,
+            "macro_physical_group_mae_mph": 5.932780859331332
+          },
+          "baseline_global_train_median": {
+            "count": 1,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 6.934,
+              "rmse": 6.934,
+              "bias": 6.934,
+              "median_ae": 6.934,
+              "p90_ae": 6.934
+            },
+            "derived_time_seconds": {
+              "mae": 2.134910218212415,
+              "rmse": 2.134910218212415,
+              "bias": -2.134910218212415,
+              "median_ae": 2.134910218212415,
+              "p90_ae": 2.134910218212415
+            },
+            "macro_edge_mae_mph": 6.934,
+            "macro_physical_group_mae_mph": 6.934
+          }
+        },
+        "road_class_primary": {
+          "lightgbm": {
+            "count": 2818,
+            "edges": 14,
+            "physical_groups": 10,
+            "speed_mph": {
+              "mae": 3.7837353711909807,
+              "rmse": 4.46147923728753,
+              "bias": -1.3596822580167256,
+              "median_ae": 3.6624039096480008,
+              "p90_ae": 6.96753404634931
+            },
+            "derived_time_seconds": {
+              "mae": 10.529625639133135,
+              "rmse": 23.960188377612152,
+              "bias": -5.418359814158868,
+              "median_ae": 3.4950184046530324,
+              "p90_ae": 28.34126780153375
+            },
+            "macro_edge_mae_mph": 3.7499896563760613,
+            "macro_physical_group_mae_mph": 3.640876045964936
+          },
+          "baseline_global_train_median": {
+            "count": 2818,
+            "edges": 14,
+            "physical_groups": 10,
+            "speed_mph": {
+              "mae": 5.989098651525905,
+              "rmse": 6.817380192920079,
+              "bias": -0.8602775017743076,
+              "median_ae": 5.8809999999999985,
+              "p90_ae": 10.453800000000001
+            },
+            "derived_time_seconds": {
+              "mae": 13.738260521039814,
+              "rmse": 28.68536628864967,
+              "bias": -9.39348388579847,
+              "median_ae": 4.896646108106569,
+              "p90_ae": 40.94857901508652
+            },
+            "macro_edge_mae_mph": 5.846747973273496,
+            "macro_physical_group_mae_mph": 5.890627433213067
+          }
+        },
+        "road_class_primary_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_residential": {
+          "lightgbm": {
+            "count": 3306,
+            "edges": 17,
+            "physical_groups": 15,
+            "speed_mph": {
+              "mae": 2.6405927906068185,
+              "rmse": 3.2953739197912495,
+              "bias": -0.17959199971435927,
+              "median_ae": 2.3160953024383737,
+              "p90_ae": 5.42549931757773
+            },
+            "derived_time_seconds": {
+              "mae": 15.821278291952678,
+              "rmse": 33.014714960655155,
+              "bias": -3.2780932484572562,
+              "median_ae": 8.622078081056333,
+              "p90_ae": 30.131368316007407
+            },
+            "macro_edge_mae_mph": 2.749759703037956,
+            "macro_physical_group_mae_mph": 2.6737863725509396
+          },
+          "baseline_global_train_median": {
+            "count": 3306,
+            "edges": 17,
+            "physical_groups": 15,
+            "speed_mph": {
+              "mae": 4.55926739261948,
+              "rmse": 5.470283668659971,
+              "bias": 3.9665480943738665,
+              "median_ae": 4.1080000000000005,
+              "p90_ae": 9.0075
+            },
+            "derived_time_seconds": {
+              "mae": 23.17487372362472,
+              "rmse": 48.801466105143206,
+              "bias": -22.196987151217453,
+              "median_ae": 10.558757568216432,
+              "p90_ae": 49.75802068510036
+            },
+            "macro_edge_mae_mph": 4.6502978826851304,
+            "macro_physical_group_mae_mph": 4.632193944894163
+          }
+        },
+        "road_class_secondary": {
+          "lightgbm": {
+            "count": 13440,
+            "edges": 53,
+            "physical_groups": 36,
+            "speed_mph": {
+              "mae": 3.0895324464181786,
+              "rmse": 3.894600415496477,
+              "bias": 0.5480586405297503,
+              "median_ae": 2.6024078677545512,
+              "p90_ae": 6.310932002730416
+            },
+            "derived_time_seconds": {
+              "mae": 5.882010541463816,
+              "rmse": 14.261353326291133,
+              "bias": -2.9124583950549026,
+              "median_ae": 1.796073935775575,
+              "p90_ae": 15.127298803153225
+            },
+            "macro_edge_mae_mph": 3.1117557318773685,
+            "macro_physical_group_mae_mph": 3.0552328456025477
+          },
+          "baseline_global_train_median": {
+            "count": 13440,
+            "edges": 53,
+            "physical_groups": 36,
+            "speed_mph": {
+              "mae": 4.9879923363095235,
+              "rmse": 6.001006099383361,
+              "bias": -1.500624479166666,
+              "median_ae": 4.498,
+              "p90_ae": 9.8381
+            },
+            "derived_time_seconds": {
+              "mae": 7.795813408920474,
+              "rmse": 18.176998353028967,
+              "bias": -3.8580732843376264,
+              "median_ae": 3.753253090927042,
+              "p90_ae": 16.461702436576847
+            },
+            "macro_edge_mae_mph": 4.994325672512626,
+            "macro_physical_group_mae_mph": 4.793506221396474
+          }
+        },
+        "road_class_secondary_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_tertiary": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_tertiary_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_trunk": {
+          "lightgbm": {
+            "count": 257,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 6.859293408728928,
+              "rmse": 8.422211654164402,
+              "bias": 1.9797097766070741,
+              "median_ae": 5.845425765031395,
+              "p90_ae": 14.207419714125828
+            },
+            "derived_time_seconds": {
+              "mae": 5.166327715041817,
+              "rmse": 8.885501730800119,
+              "bias": -4.094341294177248,
+              "median_ae": 1.5111660110400527,
+              "p90_ae": 16.91774138025503
+            },
+            "macro_edge_mae_mph": 6.859293408728929,
+            "macro_physical_group_mae_mph": 6.859293408728929
+          },
+          "baseline_global_train_median": {
+            "count": 257,
+            "edges": 1,
+            "physical_groups": 1,
+            "speed_mph": {
+              "mae": 10.269610894941634,
+              "rmse": 11.848997441377003,
+              "bias": -6.5233307392996105,
+              "median_ae": 8.517999999999999,
+              "p90_ae": 19.921999999999997
+            },
+            "derived_time_seconds": {
+              "mae": 6.781271140335173,
+              "rmse": 8.338607300689425,
+              "bias": 0.12903492281296447,
+              "median_ae": 5.687251832644115,
+              "p90_ae": 13.689781925187146
+            },
+            "macro_edge_mae_mph": 10.269610894941634,
+            "macro_physical_group_mae_mph": 10.269610894941634
+          }
+        },
+        "road_class_trunk_link": {
+          "lightgbm": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          },
+          "baseline_global_train_median": {
+            "count": 0,
+            "edges": 0,
+            "physical_groups": 0,
+            "speed_mph": null,
+            "derived_time_seconds": null
+          }
+        },
+        "road_class_unclassified": {
+          "lightgbm": {
+            "count": 395,
+            "edges": 3,
+            "physical_groups": 3,
+            "speed_mph": {
+              "mae": 2.380485659437046,
+              "rmse": 3.0361397583155383,
+              "bias": -0.8981767411105654,
+              "median_ae": 1.964769035149823,
+              "p90_ae": 4.799775033533654
+            },
+            "derived_time_seconds": {
+              "mae": 9.985100192631812,
+              "rmse": 16.725218595495203,
+              "bias": 1.1153376313327827,
+              "median_ae": 6.810376959692711,
+              "p90_ae": 21.978172859701598
+            },
+            "macro_edge_mae_mph": 2.342898029118374,
+            "macro_physical_group_mae_mph": 2.342898029118374
+          },
+          "baseline_global_train_median": {
+            "count": 395,
+            "edges": 3,
+            "physical_groups": 3,
+            "speed_mph": {
+              "mae": 2.9688329113924055,
+              "rmse": 3.7159884839243285,
+              "bias": 2.3059670886075954,
+              "median_ae": 2.396000000000001,
+              "p90_ae": 6.2136000000000005
+            },
+            "derived_time_seconds": {
+              "mae": 10.624919536819254,
+              "rmse": 19.44619927856827,
+              "bias": -9.20486284654547,
+              "median_ae": 5.793689844532956,
+              "p90_ae": 27.082863230573295
+            },
+            "macro_edge_mae_mph": 3.086962631365216,
+            "macro_physical_group_mae_mph": 3.0869626313652154
+          }
+        }
+      }
+    }
+  },
+  "test_prediction_passes": {
+    "temporal": {
+      "lightgbm": 1,
+      "baseline_global_train_median": 1
+    },
+    "edge_holdout": {
+      "lightgbm": 1,
+      "baseline_global_train_median": 1
+    }
+  },
+  "peak_definition": {
+    "peak_weekdays_monday_0": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "peak_hours": [
+      7,
+      8,
+      9,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "speed_unit": "mph",
+  "time_unit": "seconds, derived from observed/predicted mean speed with identical length",
+  "no_statistical_independence_claim": true
+}

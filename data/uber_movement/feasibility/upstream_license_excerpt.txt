@@ -1,0 +1,9 @@
+Source: https://registry.npmjs.org/movement-data-toolkit
+Package: movement-data-toolkit
+
+The code in this package is licensed under the MIT License, see LICENSE file at the root of this project.
+
+Data specific to Uber Movement – including speeds or travel times – is licensed under the [Creative Commons, Attribution Non Commercial License](https://creativecommons.org/licenses/by-nc/3.0/us/)
+
+Data from OpenStreetMap – including road geometries or other OSM metadata and identifiers – is licensed under the [Open Data Commons Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/) by the [OpenStreetMap Foundation (OSMF)](https://osmfoundation.org/).
+

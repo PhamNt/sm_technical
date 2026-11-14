@@ -1,0 +1,14 @@
+{
+  "max_duration_seconds": 14400,
+  "max_straight_line_speed_kmh": 150,
+  "train_fraction": 0.70,
+  "validation_fraction": 0.15,
+  "grid_cells_per_axis": 4,
+  "rules_rationale": {
+    "duration": "Keep positive durations up to 4 hours: a fixed generous urban-trip envelope, not a data-fitted quantile. Long genuine trips can be excluded.",
+    "speed": "Reject straight-line average speeds above 150 km/h, a generous urban vehicle plausibility ceiling; this is a lower bound on road speed.",
+    "coordinates": "Finite WGS84 bounds; reject (0,0) sentinel at either endpoint. No geographic clipping before the fixed Phase 1 bbox.",
+    "timestamps": "Parse both timestamps; require dropoff >= pickup. Local NYC wall time is retained without timezone conversion; dropoff is QC only.",
+    "short_trips": "No minimum distance, speed, passenger-count, or data-fitted duration trimming. Zero displacement trips remain and are reported."
+  }
+}

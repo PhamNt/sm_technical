@@ -1,0 +1,1939 @@
+{
+  "algorithm": "alns_online_v1",
+  "configuration": {
+    "version": "alns_online_v1",
+    "search_seed": 9101,
+    "max_iterations": 40,
+    "no_improvement_limit": 12,
+    "max_evaluation_requests": 4000,
+    "max_removed_tasks": 4,
+    "removal_fraction": 0.5,
+    "reaction": 0.2,
+    "minimum_operator_weight": 0.1,
+    "rewards": {
+      "new_best": 6.0,
+      "current_improvement": 3.0,
+      "accepted": 1.0,
+      "rejected": 0.1
+    },
+    "worse_acceptance_probability": 0.05,
+    "acceptance": "Accept lexicographically better current candidates; accept equal scores with deterministic canonical tie; diversify with probability 0.05 only if U is unchanged. Best-so-far is always compared by the exact shared lexicographic objective",
+    "budget_policy": "Deterministic per-observation iteration/evaluation-request limits including cache hits; no wall-clock stopping. Greedy initialization is reported separately from search",
+    "pilot_additional_cases": [
+      {
+        "tasks": 60,
+        "deadline_minutes": 15,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      },
+      {
+        "tasks": 140,
+        "deadline_minutes": 30,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      }
+    ],
+    "pilot_selection": "Fixed before ALNS outcomes: original 30/60/100 plus the two listed cells of the unchanged predeclared grid. Do not filter unsuccessful cells or tune parameters using actual execution KPIs"
+  },
+  "pairs": [
+    {
+      "scenario_id": "load_30",
+      "scenario_sha256": "bd521b6274945bb55c01bdef36fcb09d543ca3f8d2dc6ff710d1cbd558f80345",
+      "tasks": 30,
+      "greedy_kpi": {
+        "total_tasks": 30,
+        "released_tasks": 30,
+        "completed_tasks": 30,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 30,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 22370.20514842476,
+        "total_simulated_actual_travel_seconds": 25813.543535999994,
+        "total_travel_distance_m": 116157.28618347175,
+        "committed_predicted_leg_seconds": 22370.205148424764,
+        "number_of_trips": 29,
+        "completed_trips": 29,
+        "unfinished_trips": 0,
+        "waiting_seconds": 5715.351115000001,
+        "picked_quantity": 91,
+        "delivered_quantity": 91,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          25813.543535999994
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "alns_kpi": {
+        "total_tasks": 30,
+        "released_tasks": 30,
+        "completed_tasks": 30,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 30,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 22370.20514842476,
+        "total_simulated_actual_travel_seconds": 25813.543535999994,
+        "total_travel_distance_m": 116157.28618347175,
+        "committed_predicted_leg_seconds": 22370.205148424764,
+        "number_of_trips": 29,
+        "completed_trips": 29,
+        "unfinished_trips": 0,
+        "waiting_seconds": 5715.351115000001,
+        "picked_quantity": 91,
+        "delivered_quantity": 91,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          25813.543535999994
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "greedy_runtime": {
+        "planner_seconds": 9.562223298009485,
+        "initialization_seconds": 0.025535800028592348,
+        "engine_advance_seconds": 8.01197619177401,
+        "event_advance_calls": 1103,
+        "total_execution_seconds": 17.829378500115126
+      },
+      "alns_runtime": {
+        "planner_seconds": 9.774117498192936,
+        "greedy_initialization_seconds": 9.181007700506598,
+        "alns_search_seconds": 0.009566000662744045,
+        "initialization_seconds": 0.062625200022012,
+        "engine_advance_seconds": 8.20199220534414,
+        "event_advance_calls": 1103,
+        "total_execution_seconds": 18.277923699934036
+      },
+      "search_totals": {
+        "iterations": 24,
+        "attempted_iterations": 24,
+        "evaluation_requests": 276,
+        "shared_evaluations": 82,
+        "evaluation_cache_hits": 194,
+        "accepted": 24,
+        "current_improvements": 0,
+        "best_improvements": 0,
+        "planning_searches": 60,
+        "strictly_improved_snapshots": 0,
+        "initial_not_worse_violations": 0,
+        "operator_usage": {
+          "destroy": {
+            "random": 10,
+            "worst_contribution": 8,
+            "related": 6
+          },
+          "repair": {
+            "greedy": 12,
+            "regret2": 12
+          }
+        },
+        "final_weights_by_search": [
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          }
+        ]
+      },
+      "replay_sha256": "2fec79a324b69a71e32a277cfbecf90de54ff50723a51d4d1ac32eaa8899c348",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      }
+    },
+    {
+      "scenario_id": "load_60",
+      "scenario_sha256": "999a386de743373ae3c8c4be1c5420301b22fe0405124636c94dcd19528ea306",
+      "tasks": 60,
+      "greedy_kpi": {
+        "total_tasks": 60,
+        "released_tasks": 60,
+        "completed_tasks": 60,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 60,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 41292.48296243967,
+        "total_simulated_actual_travel_seconds": 50777.973318000004,
+        "total_travel_distance_m": 216249.8044856749,
+        "committed_predicted_leg_seconds": 41292.48296243968,
+        "number_of_trips": 47,
+        "completed_trips": 47,
+        "unfinished_trips": 0,
+        "waiting_seconds": 10653.646687999997,
+        "picked_quantity": 173,
+        "delivered_quantity": 173,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          50777.973318000004
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "alns_kpi": {
+        "total_tasks": 60,
+        "released_tasks": 60,
+        "completed_tasks": 60,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 60,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 41292.48296243967,
+        "total_simulated_actual_travel_seconds": 50777.973318000004,
+        "total_travel_distance_m": 216249.8044856749,
+        "committed_predicted_leg_seconds": 41292.48296243968,
+        "number_of_trips": 47,
+        "completed_trips": 47,
+        "unfinished_trips": 0,
+        "waiting_seconds": 10653.646687999997,
+        "picked_quantity": 173,
+        "delivered_quantity": 173,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          50777.973318000004
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "greedy_runtime": {
+        "planner_seconds": 12.439649799838662,
+        "initialization_seconds": 0.030912499874830246,
+        "engine_advance_seconds": 13.842201796825975,
+        "event_advance_calls": 2090,
+        "total_execution_seconds": 27.03430479997769
+      },
+      "alns_runtime": {
+        "planner_seconds": 13.955561299808323,
+        "greedy_initialization_seconds": 12.949588898103684,
+        "alns_search_seconds": 0.07276739925146103,
+        "initialization_seconds": 0.054681799840182066,
+        "engine_advance_seconds": 16.338553399778903,
+        "event_advance_calls": 2090,
+        "total_execution_seconds": 31.15522429998964
+      },
+      "search_totals": {
+        "iterations": 144,
+        "attempted_iterations": 144,
+        "evaluation_requests": 1774,
+        "shared_evaluations": 399,
+        "evaluation_cache_hits": 1375,
+        "accepted": 135,
+        "current_improvements": 1,
+        "best_improvements": 0,
+        "planning_searches": 78,
+        "strictly_improved_snapshots": 0,
+        "initial_not_worse_violations": 0,
+        "operator_usage": {
+          "destroy": {
+            "random": 53,
+            "worst_contribution": 54,
+            "related": 37
+          },
+          "repair": {
+            "greedy": 67,
+            "regret2": 77
+          }
+        },
+        "final_weights_by_search": [
+          {
+            "destroy": {
+              "random": 0.8200000000000001,
+              "worst_contribution": 1.0,
+              "related": 0.6760000000000002
+            },
+            "repair": {
+              "greedy": 0.6760000000000002,
+              "regret2": 0.926272
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8200000000000001,
+              "worst_contribution": 1.0,
+              "related": 0.8200000000000001
+            },
+            "repair": {
+              "greedy": 0.8848,
+              "regret2": 0.8200000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.7638400000000001,
+              "worst_contribution": 1.3410176000000003,
+              "related": 0.8200000000000001
+            },
+            "repair": {
+              "greedy": 0.7350860800000001,
+              "regret2": 1.3262720000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          }
+        ]
+      },
+      "replay_sha256": "7b75d9e67191a62d95580dc6683dd053d617d1dbfc07f23bfd297e4ce0b804ef",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      }
+    },
+    {
+      "scenario_id": "load_100",
+      "scenario_sha256": "88e829fe1682b88ea43e1f715ad4fb26f420b337edc61c907d688b29bee273af",
+      "tasks": 100,
+      "greedy_kpi": {
+        "total_tasks": 100,
+        "released_tasks": 100,
+        "completed_tasks": 100,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 100,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 49675.29014671568,
+        "total_simulated_actual_travel_seconds": 62069.576342,
+        "total_travel_distance_m": 263372.19106484286,
+        "committed_predicted_leg_seconds": 49675.29014671568,
+        "number_of_trips": 49,
+        "completed_trips": 49,
+        "unfinished_trips": 0,
+        "waiting_seconds": 8951.702235999996,
+        "picked_quantity": 327,
+        "delivered_quantity": 327,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          62069.576342
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "alns_kpi": {
+        "total_tasks": 100,
+        "released_tasks": 100,
+        "completed_tasks": 100,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 100,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 49076.07401442387,
+        "total_simulated_actual_travel_seconds": 60757.16484600001,
+        "total_travel_distance_m": 258970.83185074746,
+        "committed_predicted_leg_seconds": 49076.074014423866,
+        "number_of_trips": 52,
+        "completed_trips": 52,
+        "unfinished_trips": 0,
+        "waiting_seconds": 9665.656683999998,
+        "picked_quantity": 327,
+        "delivered_quantity": 327,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          60757.16484600001
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "greedy_runtime": {
+        "planner_seconds": 15.661046198103577,
+        "initialization_seconds": 0.04840969992801547,
+        "engine_advance_seconds": 24.071874506771564,
+        "event_advance_calls": 2669,
+        "total_execution_seconds": 41.234237500000745
+      },
+      "alns_runtime": {
+        "planner_seconds": 18.626509402878582,
+        "greedy_initialization_seconds": 15.836688501294702,
+        "alns_search_seconds": 1.6088595013134181,
+        "initialization_seconds": 0.06410760013386607,
+        "engine_advance_seconds": 24.7943531004712,
+        "event_advance_calls": 2626,
+        "total_execution_seconds": 44.931799500249326
+      },
+      "search_totals": {
+        "iterations": 510,
+        "attempted_iterations": 510,
+        "evaluation_requests": 11586,
+        "shared_evaluations": 6088,
+        "evaluation_cache_hits": 5498,
+        "accepted": 451,
+        "current_improvements": 25,
+        "best_improvements": 21,
+        "planning_searches": 69,
+        "strictly_improved_snapshots": 15,
+        "initial_not_worse_violations": 0,
+        "operator_usage": {
+          "destroy": {
+            "random": 180,
+            "worst_contribution": 163,
+            "related": 167
+          },
+          "repair": {
+            "greedy": 233,
+            "regret2": 277
+          }
+        },
+        "final_weights_by_search": [
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.5181440000000002,
+              "worst_contribution": 0.8200000000000001,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 0.9273741824000001,
+              "regret2": 1.4000000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8848,
+              "worst_contribution": 0.8200000000000001,
+              "related": 1.2124800000000002
+            },
+            "repair": {
+              "greedy": 0.9587520000000003,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8560000000000001,
+              "worst_contribution": 1.4000000000000001,
+              "related": 0.8848
+            },
+            "repair": {
+              "greedy": 0.7408000000000001,
+              "regret2": 1.4000000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.5160960000000003,
+              "worst_contribution": 1.2656000000000003,
+              "related": 0.8258176000000002
+            },
+            "repair": {
+              "greedy": 0.9528140800000002,
+              "regret2": 1.1611015372800007
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 0.90784,
+              "related": 0.746272
+            },
+            "repair": {
+              "greedy": 0.90784,
+              "regret2": 0.7728140800000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.1836800000000003,
+              "worst_contribution": 1.0,
+              "related": 0.72784
+            },
+            "repair": {
+              "greedy": 0.8560000000000001,
+              "regret2": 0.8971751936
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.926272,
+              "worst_contribution": 0.8848,
+              "related": 1.2097152000000002
+            },
+            "repair": {
+              "greedy": 0.9410176000000001,
+              "regret2": 1.252248395350016
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 0.8200000000000001
+            },
+            "repair": {
+              "greedy": 0.9528140800000002,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.5120000000000002
+            },
+            "repair": {
+              "greedy": 1.2621440000000002,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8200000000000001,
+              "worst_contribution": 0.6901120000000002,
+              "related": 1.2621440000000002
+            },
+            "repair": {
+              "greedy": 0.90784,
+              "regret2": 0.9162560000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.6126400000000002,
+              "worst_contribution": 1.2621440000000002,
+              "related": 0.8200000000000001
+            },
+            "repair": {
+              "greedy": 0.6401036800000003,
+              "regret2": 1.4096000000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.1469440000000002,
+              "worst_contribution": 1.0,
+              "related": 1.2124800000000002
+            },
+            "repair": {
+              "greedy": 0.8848,
+              "regret2": 1.1826095104000003
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 0.7048000000000001,
+              "related": 1.2621440000000002
+            },
+            "repair": {
+              "greedy": 0.7048000000000001,
+              "regret2": 1.1677721600000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0856000000000003,
+              "worst_contribution": 0.6126400000000002,
+              "related": 1.1374400000000002
+            },
+            "repair": {
+              "greedy": 0.9299520000000002,
+              "regret2": 0.8313868800000003
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.90784,
+              "worst_contribution": 0.6760000000000002,
+              "related": 0.8200000000000001
+            },
+            "repair": {
+              "greedy": 0.7408000000000001,
+              "regret2": 0.7926400000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8560000000000001,
+              "worst_contribution": 1.0,
+              "related": 1.1469440000000002
+            },
+            "repair": {
+              "greedy": 1.2097152000000002,
+              "regret2": 0.6760000000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 0.7408000000000001,
+              "related": 0.7638400000000001
+            },
+            "repair": {
+              "greedy": 0.5749120000000001,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.32,
+              "worst_contribution": 1.256,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.2048,
+              "regret2": 1.2048
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.2296000000000002,
+              "worst_contribution": 0.8560000000000001,
+              "related": 1.1795162112
+            },
+            "repair": {
+              "greedy": 0.7048576000000002,
+              "regret2": 1.2536715059200003
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.3230720000000002,
+              "worst_contribution": 0.602272,
+              "related": 1.2944
+            },
+            "repair": {
+              "greedy": 0.7963200000000001,
+              "regret2": 1.1058642329600001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.4096000000000002,
+              "worst_contribution": 0.8488576000000001,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 0.926272,
+              "regret2": 1.1795162112
+            }
+          }
+        ]
+      },
+      "replay_sha256": "b75fd60f2b4b99c02f91387beee6ee0a62acaf4d5a060f0222d330b4dceec23d",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      }
+    },
+    {
+      "scenario_id": "pilot_n60_d15_g11001_t7301",
+      "scenario_sha256": "8cd773c9c8cafcf563ffdaa700c27f0d64d683508c5121681291f939bdf120c8",
+      "tasks": 60,
+      "greedy_kpi": {
+        "total_tasks": 60,
+        "released_tasks": 60,
+        "completed_tasks": 60,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 56,
+        "late_completed_tasks": 4,
+        "total_lateness_seconds": 1075.582039,
+        "total_predicted_travel_seconds": 38737.83070134804,
+        "total_simulated_actual_travel_seconds": 46412.665154,
+        "total_travel_distance_m": 196703.10006623666,
+        "committed_predicted_leg_seconds": 38737.83070134806,
+        "number_of_trips": 49,
+        "completed_trips": 49,
+        "unfinished_trips": 0,
+        "waiting_seconds": 11361.293912000005,
+        "picked_quantity": 178,
+        "delivered_quantity": 178,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          1075.582039,
+          46412.665154
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "alns_kpi": {
+        "total_tasks": 60,
+        "released_tasks": 60,
+        "completed_tasks": 60,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 56,
+        "late_completed_tasks": 4,
+        "total_lateness_seconds": 1075.582039,
+        "total_predicted_travel_seconds": 38737.83070134804,
+        "total_simulated_actual_travel_seconds": 46412.665154,
+        "total_travel_distance_m": 196703.10006623666,
+        "committed_predicted_leg_seconds": 38737.83070134806,
+        "number_of_trips": 49,
+        "completed_trips": 49,
+        "unfinished_trips": 0,
+        "waiting_seconds": 11361.293912000005,
+        "picked_quantity": 178,
+        "delivered_quantity": 178,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          1075.582039,
+          46412.665154
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "greedy_runtime": {
+        "planner_seconds": 15.199976501055062,
+        "initialization_seconds": 0.03250599978491664,
+        "engine_advance_seconds": 16.194317193236202,
+        "event_advance_calls": 1956,
+        "total_execution_seconds": 32.07903590006754
+      },
+      "alns_runtime": {
+        "planner_seconds": 14.002997000701725,
+        "greedy_initialization_seconds": 13.166746503207833,
+        "alns_search_seconds": 0.04240649892017245,
+        "initialization_seconds": 0.03240359993651509,
+        "engine_advance_seconds": 13.857111997902393,
+        "event_advance_calls": 1956,
+        "total_execution_seconds": 28.564285200089216
+      },
+      "search_totals": {
+        "iterations": 156,
+        "attempted_iterations": 156,
+        "evaluation_requests": 1782,
+        "shared_evaluations": 381,
+        "evaluation_cache_hits": 1401,
+        "accepted": 142,
+        "current_improvements": 0,
+        "best_improvements": 0,
+        "planning_searches": 87,
+        "strictly_improved_snapshots": 0,
+        "initial_not_worse_violations": 0,
+        "operator_usage": {
+          "destroy": {
+            "random": 47,
+            "worst_contribution": 55,
+            "related": 54
+          },
+          "repair": {
+            "greedy": 68,
+            "regret2": 88
+          }
+        },
+        "final_weights_by_search": [
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.7408000000000001,
+              "worst_contribution": 1.0,
+              "related": 0.6901120000000002
+            },
+            "repair": {
+              "greedy": 0.6717260800000002,
+              "regret2": 0.8560000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.6760000000000002,
+              "worst_contribution": 0.5608000000000002,
+              "related": 0.5248576000000001
+            },
+            "repair": {
+              "greedy": 0.39491200000000015,
+              "regret2": 0.5389120000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          }
+        ]
+      },
+      "replay_sha256": "2abadc7d1c12e7a66f373e987f48880796410cfc46ef0a277b1c7b94bd641ff8",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      }
+    },
+    {
+      "scenario_id": "pilot_n140_d30_g11001_t7301",
+      "scenario_sha256": "c645cf067cd2d01ee428d2b26f634d13d62c1065c088b2e4f9d6a543fca71bb7",
+      "tasks": 140,
+      "greedy_kpi": {
+        "total_tasks": 140,
+        "released_tasks": 140,
+        "completed_tasks": 140,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 73,
+        "late_completed_tasks": 67,
+        "total_lateness_seconds": 114310.706912,
+        "total_predicted_travel_seconds": 65674.09959793401,
+        "total_simulated_actual_travel_seconds": 78695.135479,
+        "total_travel_distance_m": 343393.0123999336,
+        "committed_predicted_leg_seconds": 65674.09959793404,
+        "number_of_trips": 54,
+        "completed_trips": 54,
+        "unfinished_trips": 0,
+        "waiting_seconds": 3904.9692079999995,
+        "picked_quantity": 418,
+        "delivered_quantity": 418,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          114310.706912,
+          78695.135479
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "alns_kpi": {
+        "total_tasks": 140,
+        "released_tasks": 140,
+        "completed_tasks": 140,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 87,
+        "late_completed_tasks": 53,
+        "total_lateness_seconds": 44680.214187,
+        "total_predicted_travel_seconds": 58634.06493758951,
+        "total_simulated_actual_travel_seconds": 71014.00702,
+        "total_travel_distance_m": 312230.34658909484,
+        "committed_predicted_leg_seconds": 58634.06493758953,
+        "number_of_trips": 54,
+        "completed_trips": 54,
+        "unfinished_trips": 0,
+        "waiting_seconds": 4743.226442000001,
+        "picked_quantity": 418,
+        "delivered_quantity": 418,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          44680.214187,
+          71014.00702
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "greedy_runtime": {
+        "planner_seconds": 26.279727400746197,
+        "initialization_seconds": 0.0694046001881361,
+        "engine_advance_seconds": 33.497125011403114,
+        "event_advance_calls": 3246,
+        "total_execution_seconds": 62.45256400015205
+      },
+      "alns_runtime": {
+        "planner_seconds": 44.000303401611745,
+        "greedy_initialization_seconds": 22.752560801338404,
+        "alns_search_seconds": 19.340260098688304,
+        "initialization_seconds": 0.07734020007774234,
+        "engine_advance_seconds": 30.219679488800466,
+        "event_advance_calls": 3096,
+        "total_execution_seconds": 76.5177203998901
+      },
+      "search_totals": {
+        "iterations": 1033,
+        "attempted_iterations": 1034,
+        "evaluation_requests": 70534,
+        "shared_evaluations": 56485,
+        "evaluation_cache_hits": 14049,
+        "accepted": 803,
+        "current_improvements": 127,
+        "best_improvements": 117,
+        "planning_searches": 60,
+        "strictly_improved_snapshots": 35,
+        "initial_not_worse_violations": 0,
+        "operator_usage": {
+          "destroy": {
+            "random": 368,
+            "worst_contribution": 309,
+            "related": 357
+          },
+          "repair": {
+            "greedy": 500,
+            "regret2": 534
+          }
+        },
+        "final_weights_by_search": [
+          {
+            "destroy": {
+              "random": 1.2097152000000002,
+              "worst_contribution": 1.2097152000000002,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.1073741824,
+              "regret2": 1.3276800000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8560000000000001,
+              "worst_contribution": 1.0,
+              "related": 0.8200000000000001
+            },
+            "repair": {
+              "greedy": 0.72784,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8848,
+              "worst_contribution": 1.0,
+              "related": 1.0945152000000002
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0468582400000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.1421947699200004,
+              "worst_contribution": 1.4096000000000002,
+              "related": 1.1476800000000003
+            },
+            "repair": {
+              "greedy": 1.2097152000000002,
+              "regret2": 1.0208560246456324
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.9320000000000002,
+              "worst_contribution": 1.0,
+              "related": 0.8932160000000001
+            },
+            "repair": {
+              "greedy": 1.2857152000000003,
+              "regret2": 0.46864000000000017
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.368,
+              "worst_contribution": 0.7926400000000002,
+              "related": 0.9410176000000001
+            },
+            "repair": {
+              "greedy": 0.7751296000000003,
+              "regret2": 1.224395264
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0608000000000002,
+              "worst_contribution": 0.8560000000000001,
+              "related": 1.5324800000000003
+            },
+            "repair": {
+              "greedy": 1.4136763392000005,
+              "regret2": 0.8200000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.6760000000000002,
+              "worst_contribution": 1.0,
+              "related": 1.2031616
+            },
+            "repair": {
+              "greedy": 1.1699840000000001,
+              "regret2": 0.7610176000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.4464358457344004,
+              "worst_contribution": 0.8672896000000001,
+              "related": 1.1139717177344002
+            },
+            "repair": {
+              "greedy": 1.3120569133793336,
+              "regret2": 0.9535756984975363
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.7638400000000001,
+              "worst_contribution": 1.0,
+              "related": 0.6760000000000002
+            },
+            "repair": {
+              "greedy": 0.7048000000000001,
+              "regret2": 0.7822512640000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.2022400000000002,
+              "worst_contribution": 1.0,
+              "related": 0.8848
+            },
+            "repair": {
+              "greedy": 0.8938316800000001,
+              "regret2": 1.2124800000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8200000000000001,
+              "worst_contribution": 0.8258176000000002,
+              "related": 0.9934400000000003
+            },
+            "repair": {
+              "greedy": 0.8782400000000002,
+              "regret2": 0.7926400000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.4096000000000002,
+              "worst_contribution": 0.9305809920000001,
+              "related": 0.926272
+            },
+            "repair": {
+              "greedy": 0.8843162112000001,
+              "regret2": 1.0387134259200002
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.7408000000000001,
+              "worst_contribution": 1.0,
+              "related": 1.0591616000000001
+            },
+            "repair": {
+              "greedy": 0.6486400000000001,
+              "regret2": 1.0237721600000003
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0519450112000002,
+              "worst_contribution": 1.0,
+              "related": 0.7048576000000002
+            },
+            "repair": {
+              "greedy": 0.8519513031475204,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.9079616000000003,
+              "worst_contribution": 0.8848,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 0.7048576000000002,
+              "regret2": 0.9877721600000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.1374400000000002,
+              "worst_contribution": 0.8790860800000002,
+              "related": 1.1506672640000004
+            },
+            "repair": {
+              "greedy": 1.0556706136719363,
+              "regret2": 0.8560000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 0.8200000000000001,
+              "related": 1.32
+            },
+            "repair": {
+              "greedy": 1.112,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.3320000000000003,
+              "worst_contribution": 0.8200000000000001,
+              "related": 0.72784
+            },
+            "repair": {
+              "greedy": 0.7285721600000002,
+              "regret2": 0.8560000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0309142466560002,
+              "worst_contribution": 2.0206960025600003,
+              "related": 1.0916848640000003
+            },
+            "repair": {
+              "greedy": 1.088303890574869,
+              "regret2": 1.503415497148178
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8560000000000001,
+              "worst_contribution": 0.6543875867443203,
+              "related": 1.5946982400000003
+            },
+            "repair": {
+              "greedy": 1.0727317672755203,
+              "regret2": 0.6067729879040001
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8200000000000001,
+              "worst_contribution": 0.90784,
+              "related": 0.5608000000000002
+            },
+            "repair": {
+              "greedy": 0.5933232640000001,
+              "regret2": 0.8848
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.7391369216000012,
+              "worst_contribution": 0.8560000000000001,
+              "related": 0.5721868800000003
+            },
+            "repair": {
+              "greedy": 0.6777063379763202,
+              "regret2": 1.6516672000000008
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.2597322752000002,
+              "worst_contribution": 1.0109025689600002,
+              "related": 1.656869320294401
+            },
+            "repair": {
+              "greedy": 1.2076861769187328,
+              "regret2": 1.1703667900088324
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.7048000000000001,
+              "worst_contribution": 1.0443340800000003,
+              "related": 0.9840559001600004
+            },
+            "repair": {
+              "greedy": 0.6688576,
+              "regret2": 0.8343777658175492
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.422126306552841,
+              "worst_contribution": 1.1230013395763203,
+              "related": 1.3359692800000005
+            },
+            "repair": {
+              "greedy": 0.8037441988325543,
+              "regret2": 1.3272134557319393
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0176688640000002,
+              "worst_contribution": 1.2097152000000002,
+              "related": 0.6760000000000002
+            },
+            "repair": {
+              "greedy": 1.0002653093888,
+              "regret2": 0.5248576000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.4000000000000001,
+              "worst_contribution": 1.3796992000000003,
+              "related": 1.134217728
+            },
+            "repair": {
+              "greedy": 1.0377198110310404,
+              "regret2": 1.7276800000000003
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0816746541875204,
+              "worst_contribution": 1.3768584089600002,
+              "related": 1.7770716524380166
+            },
+            "repair": {
+              "greedy": 1.3052441230145875,
+              "regret2": 1.4288584089600003
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8200000000000001,
+              "worst_contribution": 0.6760000000000002,
+              "related": 1.1507328
+            },
+            "repair": {
+              "greedy": 0.8954264576000002,
+              "regret2": 0.8560000000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.8604720365568006,
+              "worst_contribution": 0.9706672640000004,
+              "related": 1.3071803392000003
+            },
+            "repair": {
+              "greedy": 1.6141222912000006,
+              "regret2": 1.2886770380696453
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.2632795428454404,
+              "worst_contribution": 0.8466206924800004,
+              "related": 1.4286177280000003
+            },
+            "repair": {
+              "greedy": 1.1688893860085765,
+              "regret2": 1.0878888928701846
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.2595104594329602,
+              "worst_contribution": 1.0,
+              "related": 0.90784
+            },
+            "repair": {
+              "greedy": 0.8201036800000003,
+              "regret2": 1.190911134407066
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.8406177689600005,
+              "worst_contribution": 1.52654744010752,
+              "related": 1.4116530819760134
+            },
+            "repair": {
+              "greedy": 1.5337905912768106,
+              "regret2": 1.2929600496292482
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.6111383894379785,
+              "worst_contribution": 0.8839415111680002,
+              "related": 0.5684326912000002
+            },
+            "repair": {
+              "greedy": 1.2314442113024002,
+              "regret2": 1.232092566886723
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0317085348280408,
+              "worst_contribution": 1.5718112665600004,
+              "related": 1.5324913459200005
+            },
+            "repair": {
+              "greedy": 1.1769548614393928,
+              "regret2": 1.4604556878233055
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0653032161280003,
+              "worst_contribution": 1.0,
+              "related": 1.6232945459200006
+            },
+            "repair": {
+              "greedy": 1.0662700032000003,
+              "regret2": 1.3376381165568003
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.7372800000000004,
+              "worst_contribution": 1.3276800000000002,
+              "related": 1.4539340800000005
+            },
+            "repair": {
+              "greedy": 1.8015962112000008,
+              "regret2": 1.264241152
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.5898240000000003,
+              "worst_contribution": 0.6956680089600004,
+              "related": 1.1175552000000002
+            },
+            "repair": {
+              "greedy": 0.8650278457344003,
+              "regret2": 1.1405667749888004
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.7048000000000001,
+              "worst_contribution": 1.0,
+              "related": 0.8200000000000001
+            },
+            "repair": {
+              "greedy": 0.8200000000000001,
+              "regret2": 0.7638400000000001
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.6126400000000002,
+              "worst_contribution": 0.7408000000000001,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 0.8200000000000001,
+              "regret2": 0.5389120000000002
+            }
+          },
+          {
+            "destroy": {
+              "random": 0.8848,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 0.90784,
+              "regret2": 1.0
+            }
+          },
+          {
+            "destroy": {
+              "random": 1.0,
+              "worst_contribution": 1.0,
+              "related": 1.0
+            },
+            "repair": {
+              "greedy": 1.0,
+              "regret2": 1.0
+            }
+          }
+        ]
+      },
+      "replay_sha256": "5c94b74f5a4a4017f45d2e90c387d2ceb41f97224a227bc9aac1e04c15f4cc2b",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      }
+    }
+  ],
+  "aggregate": {
+    "cases": 5,
+    "lexicographic_win_tie_loss": [
+      2,
+      3,
+      0
+    ],
+    "actual_travel_delta_seconds_mean": -1798.7079909999986,
+    "actual_travel_delta_seconds_median": 0.0,
+    "greedy_planner_seconds_mean": 15.828524639550597,
+    "alns_planner_seconds_mean": 20.071897720638663,
+    "all_tasks_completed_cases": {
+      "greedy": 5,
+      "alns": 5
+    },
+    "scope": "Descriptive pilot across heterogeneous selected cells, not a full-grid estimate or statistical significance claim"
+  },
+  "input_sha256": {
+    "simulation/domain.py": "3dca5af7eeafd015fe9f3d08fd6cf66e96bda285268b5f7a76ea26e5e3c7569c",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "simulation/scenarios.py": "a00b311102809c2efecc82cce893b9a5446fd663da734dc6958c8c124617d596",
+    "simulation/checks.py": "8e39486cbe1f870f12f72add05659202785397cdb4f5ed7adbe067832c3c7732",
+    "simulation/traffic.py": "dd90bea023f5c3a1a5738c893a928e45da33f5b92af0fd0a1833a8d730f11c31",
+    "simulation/traffic_v2.py": "a3ba3cebfdc854f2fb40a7411d780364d03673108115dc09c05fa6092ffec378",
+    "simulation/calibrate_traffic_v2.py": "f05181028bb2e73cae1e5aa5c1e47470edab3f556523c1b3a74e94d49bf77cb3",
+    "simulation/checks_traffic_v2.py": "ecb5ddd72595fae6ec2de0a9bf8505b426e7937575b6617b86d42b1712dc1880",
+    "backend/routing/service.py": "d462a0eb58b05fd09ca902de104d7dfa164dc84faa03f77d87b45cb732ee847f",
+    "backend/routing/fastest.py": "6b79f56bc582e0c2c04f95d0444b2288f3cd6c983f804225f9d8dced0e041ca7",
+    "config/simulation.json": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe",
+    "config/road.json": "5bd1a9ab45c86092589d80d5f6fc9346c40a564792c0c7a3b64a70ed56c028bb",
+    "config/traffic_v2.json": "d755030ea4b3c557082d2795e293cff165b69943d359e24282cc71ce01c5d921",
+    "data/road/manhattan_working.graphml": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "data/scenarios/logistics_scenarios.json": "e09620e3517c8de438944f33a823c475d279496c7e836b37c5046c2e5fa42646",
+    "data/scenarios/default_locations.json": "3d34b533a93c1f03800bd6e50391ba3e23bf7ea0dd43612bd9e420cecc2a98b6",
+    "data/scenarios/simulation_checks.json": "6f70ff8b43a0f53795a1f73a9f8a6f352dadb7e577674f252755fd2d5db69338",
+    "data/simulation/traffic_v2/calibration.json": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+    "data/simulation/traffic_v2/checks.json": "53b400169d32335ca4ddbc23386d5d8ccc7a8994658979dd01ee47e03ec3eaa5",
+    "data/uber_movement/phase3d/edge_features.parquet": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "data/uber_movement/phase3d/observations.parquet": "e1493f21f1dfaad91dfaa714cd2431f32599464146487ae47a8ee81814b7b745",
+    "data/uber_movement/phase3d/mapping.parquet": "163118a26c93e41e2870ea05fe1d69a81081b50141fbd77e95813e2940fd572e",
+    "data/uber_movement/phase3d/metadata.json": "68eae6b65a9b7955febb383aa0471dac4989feef904905d6b3a59c4acfac25bc",
+    "ml/artifacts/edge_speed_lightgbm.txt": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+    "ml/artifacts/edge_speed_metadata.json": "e7795dd3aefeec1952575ce2947e40229604abb06f0252302c31562016bd1b03",
+    "ml/artifacts/edge_speed_metrics.json": "f6e9e31cccb0aba8eaf03cd3fda08dbdcb79c94f9c3c9db5cef0a424164a0364",
+    "simulation/greedy.py": "c3493c1081a8f7d39baffd5005e0ea013f92186245b5fc6a841e8cca9f7ac60f",
+    "simulation/run_greedy.py": "7e6668389cba764bfc886bf2af5cfd9484fb27c5c90322fe7a5682dfff78a65a",
+    "data/simulation/greedy/load_100_v2.json": "4444d56b4c5c1682adb3fde194b64b86afacba3255f47ae62928842e44a8409d",
+    "data/simulation/greedy/load_30_v2.json": "c36a3d106f03f6145c0fa7a27cfdffaf560144b813c5fd9cb9e38db4d6b4cbc6",
+    "data/simulation/greedy/load_60_v2.json": "10bb845601213810b7f2c7ada400307d785bc294a46d65e258879c8de7b5621e",
+    "data/simulation/greedy/summary_v2.json": "82107005318d254eb390e5b7958e4902189a24f6f543f88446b32fb3fc9abb7e",
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "simulation/greedy_fleet.py": "07cabe13ae9265c2362d43d931dd143bbd806c6bafde9e5795eb01c75b03b08f",
+    "simulation/run_greedy_fleet.py": "e40916f37c8d5e3390280157f13def361299fec1c1db5a3e80cf049c277ef0c2",
+    "config/dispatch_contract.json": "58a82c3e734264aec44e706f4827003140d2540eb6abaf17e3f90a12032285a2",
+    "config/dispatch_experiments.json": "ca20ad57463c90addfd374c73317effcbb32e4c0dd5554e610a8b38542586394",
+    "data/simulation/greedy_fleet_v2/load_100_v2.json": "20b866879941975822c4b57d32eac69edf9c215a7d4cfe1729baf99673c6c1cc",
+    "data/simulation/greedy_fleet_v2/load_30_v2.json": "954a5a5f913e6f13346c71a9f3c0a01fdd30b62db8fd174250dcf2a8ccb53a65",
+    "data/simulation/greedy_fleet_v2/load_60_v2.json": "1acc375d48f4ce42659f22aca357021f2ef7121aedd968881a3b5a2a6906b670",
+    "data/simulation/greedy_fleet_v2/summary_v2.json": "dec773c0da111170625ec161b2d1d4116db5b96a2a969fe631cbe5c57eaca843"
+  },
+  "code_sha256": {
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/run_alns.py": "82dfa1362c90e5957fe8e44aac5415cba0f978f053e095092efc2a514cf3e1b6",
+    "config/alns.json": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e"
+  },
+  "artifact_sha256": {
+    "load_30.json": "f081cce42eba13751fbc5b5d749b645f16c63fa90e2864b17f5fa5ea13565827",
+    "load_60.json": "d051a9e68931e2f5f56bbbe56b2cf699bcd52f8f19e3ff4032876cfeae7fa864",
+    "load_100.json": "3bab2084268bf4cff39c871da5fd151cfcb9d7d5fc3fe187631c03a924f9f18a",
+    "pilot_n60_d15_g11001_t7301.json": "fec6dd0b7f5b1fe95284af0458f013fd2a00e9edc862aeee1dd421da17ac8d78",
+    "pilot_n140_d30_g11001_t7301.json": "1b3ae6e25b15dd47bbb79dfc0106d87af32c859220eadaa5977f75deabaae53e"
+  },
+  "protected_unchanged": true,
+  "shared_initialization_seconds": 0.23040609993040562,
+  "suite_seconds_including_replays": 562.9716337998398,
+  "computational_fairness": "Same simulation clock/observations/world/evaluator. ALNS receives extra fixed search budget; measured thinking time does not advance simulated time. Runtime is not matched to Greedy",
+  "full_300_case_benchmark_run": false
+}

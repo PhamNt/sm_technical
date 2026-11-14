@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "traffic": {
+    "traffic_version": "v2",
+    "seed": 7301,
+    "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+    "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+    "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+    "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+  },
+  "edge_time_probes": 135,
+  "world_instances": 2,
+  "speed_and_traversal_identical_reverse_access_order": true,
+  "fifo_checks": 135,
+  "probe_rule": "sorted directed edges stride 41, offsets 0/3599/3600/14400/28799 seconds after local 08:00",
+  "probe_sha256": "dcf0b7e1e16a03b3682e25c0f4ee96c7c0f4ba256f45b445ab05303c9e758e73",
+  "previous_pilot_regression": [
+    {
+      "cell": [
+        60,
+        15
+      ],
+      "algorithm": "greedy",
+      "same_as_previous_pilot": true,
+      "digest": "19771e58d4e91b9ba36c7a1f514084c2a2f0aca5ec01608c0dbe9ff35e1d7c8d"
+    },
+    {
+      "cell": [
+        60,
+        15
+      ],
+      "algorithm": "alns",
+      "same_as_previous_pilot": true,
+      "digest": "2abadc7d1c12e7a66f373e987f48880796410cfc46ef0a277b1c7b94bd641ff8"
+    },
+    {
+      "cell": [
+        140,
+        30
+      ],
+      "algorithm": "greedy",
+      "same_as_previous_pilot": true,
+      "digest": "341edcecbd86bc3e9756d0bb8bd45ae792daaa45e114686b4e907f01e1d17625"
+    },
+    {
+      "cell": [
+        140,
+        30
+      ],
+      "algorithm": "alns",
+      "same_as_previous_pilot": true,
+      "digest": "5c94b74f5a4a4017f45d2e90c387d2ceb41f97224a227bc9aac1e04c15f4cc2b"
+    }
+  ],
+  "source_sha256": "dff004ad2d58c9d640693fae6ed9f642fae6171395a9f31201ac39e3ccc09765"
+}

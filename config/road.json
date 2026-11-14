@@ -1,0 +1,9 @@
+{
+  "area": "Midtown Manhattan",
+  "bbox": {"west": -74.0110, "south": 40.7385, "east": -73.9754, "north": 40.7655},
+  "network_type": "drive",
+  "simplify": true,
+  "retain_all": true,
+  "truncate_by_edge": false,
+  "note": "Fixed Phase 1 study area, approximately 3 x 3 km. Taxi coverage must be assessed in Phase 2. Boundary includes waterfront; land area is smaller than bbox."
+}

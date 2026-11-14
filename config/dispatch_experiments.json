@@ -1,0 +1,15 @@
+{
+  "status": "preregistered_proposal_not_generated_or_benchmarked",
+  "original_regression_scenarios": ["load_30", "load_60", "load_100"],
+  "additional_workloads": [60, 100, 140, 180],
+  "intended_load_groups": {"light": [60], "medium": [100], "high": [140, 180]},
+  "group_caveat": "Exogenous intended levels; realized utilization and feasibility must be reported, not used to select favorable cells",
+  "ready_to_deadline_minutes": [15, 30, 60],
+  "task_generation_seeds": [11001, 11002, 11003, 11004, 11005],
+  "traffic_seeds": [7301, 7302, 7303, 7304, 7305],
+  "release_rule": "Uniform integer seconds over 08:00-14:00 New York; no algorithm-dependent rejection sampling",
+  "held_fixed": "Original graph/model/locations, Traffic V2 calibration, 4 shippers capacity 10, quantity 1..5, ready delay 0..1200 seconds, service durations, horizon 17:00",
+  "design": "Full crossed 4 workloads x 3 deadlines x 5 demand seeds x 5 traffic seeds = 300 paired cases per algorithm; preserve all cells including infeasible ones",
+  "fairness": "Same demand realization and absolute-time traffic world, same observation boundary and shared evaluator/validator, fixed equal future search budgets, report all U,L,T and runtime; no tuning by executed KPI or cherry-picking wins",
+  "not_run": true
+}

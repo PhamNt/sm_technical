@@ -1,0 +1,393 @@
+{
+  "created_at_utc": "2026-11-10T07:38:48.885989+00:00",
+  "training_source_sha256": {
+    "data/taxi/metadata.json": "976d359ec2fbe3dcd80ecf9e104c2304f207f987540f16f7657e0e99e1ffc67f",
+    "data\\taxi\\train.parquet": "6a264996c02094eef53a73fc3c95a71970ef43a131e27b837d4e57f27d532f03",
+    "data\\taxi\\val.parquet": "adfc1d7a9fc0aeb4d430005d2e911e5623b5a539bc1e0d4cdfb5eecf8f113fb8",
+    "data\\taxi\\test.parquet": "5c3577f2c8038d8918e173e1574e956fea485c1becc2686d699044f3052dacb8",
+    "config\\road.json": "5bd1a9ab45c86092589d80d5f6fc9346c40a564792c0c7a3b64a70ed56c028bb",
+    "config\\taxi.json": "3948afb858107ef2e4ec02d5a4e124cccd6a12ec333afd5e6aacaf191818ea8d",
+    "data\\road\\manhattan_working.graphml": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "data\\road\\manhattan.graphml": "7d01e77c9829d925653c8778b2d4ec3f984a31d1fc62bb5d3a82ef54af5ffd67",
+    "data\\road\\metadata.json": "4885e917815390c1b69cd43c8c00518c43e01e300fb95fe5ec064e23b3a790dd",
+    "ml/preprocess.py": "56a5ec55f63dea3b05d88e4469cd10ddb94aa26edb9f0fcad09108459aa3156e",
+    "requirements.lock.txt": "2987ea9d5f0db7304959b8da42b88ba329c778317492f924699f46433e20e39f",
+    "data\\taxi\\raw\\train.csv": "fc8c777a4ab99a362d8b6b6f2038ff8a2c4625b9593248a47352d0d26fa99927"
+  },
+  "feature_names": [
+    "pickup_latitude",
+    "pickup_longitude",
+    "dropoff_latitude",
+    "dropoff_longitude",
+    "pickup_hour",
+    "pickup_day_of_week",
+    "pickup_month",
+    "haversine_distance_m",
+    "bearing_degrees"
+  ],
+  "feature_types": {
+    "pickup_latitude": "float64",
+    "pickup_longitude": "float64",
+    "dropoff_latitude": "float64",
+    "dropoff_longitude": "float64",
+    "pickup_hour": "int8",
+    "pickup_day_of_week": "int8",
+    "pickup_month": "int8",
+    "haversine_distance_m": "float64",
+    "bearing_degrees": "float64"
+  },
+  "target": {
+    "name": "trip_duration_seconds",
+    "dtype": "float64",
+    "unit": "seconds",
+    "source_column": "trip_duration"
+  },
+  "bbox": {
+    "west": -74.011,
+    "south": 40.7385,
+    "east": -73.9754,
+    "north": 40.7655
+  },
+  "temporal_splits": {
+    "train": {
+      "rows": 139330,
+      "pickup_min": "2016-01-01 00:01:14",
+      "pickup_max": "2016-05-04 20:46:38"
+    },
+    "val": {
+      "rows": 29857,
+      "pickup_min": "2016-05-04 20:46:57",
+      "pickup_max": "2016-06-02 12:43:13"
+    },
+    "test": {
+      "rows": 29857,
+      "pickup_min": "2016-06-02 12:44:39",
+      "pickup_max": "2016-06-30 23:57:06"
+    }
+  },
+  "training_years": [
+    2016
+  ],
+  "training_months": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "selection": {
+    "criterion": "VALIDATION MAE in seconds; first candidate wins ties",
+    "test_used": false,
+    "configuration": {
+      "seed": 42,
+      "n_jobs": 4,
+      "early_stopping_rounds": 60,
+      "base_parameters": {
+        "objective": "regression_l1",
+        "metric": "mae",
+        "n_estimators": 1200,
+        "learning_rate": 0.04,
+        "verbosity": -1,
+        "deterministic": true,
+        "force_col_wise": true
+      },
+      "candidates": [
+        {
+          "num_leaves": 31,
+          "min_child_samples": 50,
+          "reg_lambda": 1.0
+        },
+        {
+          "num_leaves": 63,
+          "min_child_samples": 100,
+          "reg_lambda": 5.0
+        },
+        {
+          "num_leaves": 31,
+          "min_child_samples": 100,
+          "reg_lambda": 10.0,
+          "learning_rate": 0.025
+        }
+      ],
+      "prediction_floor_seconds": 1.0,
+      "baseline_min_distance_m_exclusive": 10.0,
+      "baseline_max_speed_kmh": 150.0,
+      "peak_weekdays_monday_0": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    "trials": [
+      {
+        "candidate_index": 0,
+        "parameters": {
+          "objective": "regression_l1",
+          "metric": "mae",
+          "n_estimators": 1200,
+          "learning_rate": 0.04,
+          "verbosity": -1,
+          "deterministic": true,
+          "force_col_wise": true,
+          "num_leaves": 31,
+          "min_child_samples": 50,
+          "reg_lambda": 1.0,
+          "random_state": 42,
+          "n_jobs": 4
+        },
+        "best_iteration": 1192,
+        "validation": {
+          "count": 29857,
+          "mae_s": 156.80695637396536,
+          "rmse_s": 275.7146266320169,
+          "wape_percent": 28.09726743318241,
+          "median_ae_s": 96.32532350147574,
+          "p90_ae_s": 339.379686722112,
+          "bias_s": -60.006359374551394
+        },
+        "floor_applied_count": 13
+      },
+      {
+        "candidate_index": 1,
+        "parameters": {
+          "objective": "regression_l1",
+          "metric": "mae",
+          "n_estimators": 1200,
+          "learning_rate": 0.04,
+          "verbosity": -1,
+          "deterministic": true,
+          "force_col_wise": true,
+          "num_leaves": 63,
+          "min_child_samples": 100,
+          "reg_lambda": 5.0,
+          "random_state": 42,
+          "n_jobs": 4
+        },
+        "best_iteration": 1195,
+        "validation": {
+          "count": 29857,
+          "mae_s": 155.03827321041442,
+          "rmse_s": 273.3158375657329,
+          "wape_percent": 27.78034805026715,
+          "median_ae_s": 95.14224809390493,
+          "p90_ae_s": 334.81441108890624,
+          "bias_s": -57.871841248185135
+        },
+        "floor_applied_count": 14
+      },
+      {
+        "candidate_index": 2,
+        "parameters": {
+          "objective": "regression_l1",
+          "metric": "mae",
+          "n_estimators": 1200,
+          "learning_rate": 0.025,
+          "verbosity": -1,
+          "deterministic": true,
+          "force_col_wise": true,
+          "num_leaves": 31,
+          "min_child_samples": 100,
+          "reg_lambda": 10.0,
+          "random_state": 42,
+          "n_jobs": 4
+        },
+        "best_iteration": 1200,
+        "validation": {
+          "count": 29857,
+          "mae_s": 157.7337757491363,
+          "rmse_s": 277.0038107837555,
+          "wape_percent": 28.26333845738065,
+          "median_ae_s": 96.83052152955281,
+          "p90_ae_s": 341.12480005118357,
+          "bias_s": -61.27415088933853
+        },
+        "floor_applied_count": 18
+      }
+    ],
+    "chosen": {
+      "candidate_index": 1,
+      "parameters": {
+        "objective": "regression_l1",
+        "metric": "mae",
+        "n_estimators": 1200,
+        "learning_rate": 0.04,
+        "verbosity": -1,
+        "deterministic": true,
+        "force_col_wise": true,
+        "num_leaves": 63,
+        "min_child_samples": 100,
+        "reg_lambda": 5.0,
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "best_iteration": 1195,
+      "validation": {
+        "count": 29857,
+        "mae_s": 155.03827321041442,
+        "rmse_s": 273.3158375657329,
+        "wape_percent": 27.78034805026715,
+        "median_ae_s": 95.14224809390493,
+        "p90_ae_s": 334.81441108890624,
+        "bias_s": -57.871841248185135
+      },
+      "floor_applied_count": 14
+    },
+    "refit_on_train_plus_val": false
+  },
+  "best_iteration": 1195,
+  "model_sha256": "2cf9384ca282e799a799f9419ac894cf2004f0dd75ec3d40f981ce80e4144880",
+  "baseline": {
+    "speed_m_per_s": 2.7234740117221845,
+    "fit_rows": 138117,
+    "definition": "Median TRAIN haversine_distance_m / trip_duration_seconds, distance >10m, 0<speed<=150km/h; ETA=max(1s,distance/speed). Whole-trip straight-line baseline, not road-network time.",
+    "floor_seconds": 1.0
+  },
+  "prediction_policy": {
+    "floor_seconds": 1.0,
+    "nonfinite": "raise ValueError; no fallback",
+    "finite_below_floor": "Explicit floor applied during all evaluations and inference; changed counts reported"
+  },
+  "inference_timezone_policy": "Features use America/New_York local wall time. Aware datetimes convert to New York; naive datetimes are interpreted in New York. Reject ambiguous/nonexistent naive DST times; use an aware datetime with explicit offset to disambiguate a repeated hour. Dates beyond the training year/months are allowed with a distribution-shift warning.",
+  "out_of_bbox_policy": "Reject either endpoint outside fixed bbox with ValueError",
+  "inference_threads": 4,
+  "versions": {
+    "python": "3.12.7",
+    "lightgbm": "4.6.0",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  },
+  "code_sha256": {
+    "ml/train_eta.py": "35dd3ec809d2488fd1b7553e543d56600b3a157a8fe2d381cf73889d25dcf04f",
+    "ml/eta.py": "ef51fd97bdb2fa2ba461ad1f894e629ec5671111aac6cf3fc4919ff4cb8c5e5d",
+    "config/eta.json": "6559fdf299221523b15d24a37e22c41b50d3e9b3eaaf2c4470ffec514b15fd5c",
+    "requirements-eta.txt": "97dfad88c104ab744e5258aeb67ebc60a4b719a69b4743fd8612c4ea053c8c9c"
+  },
+  "limitations": [
+    "Predicts observed taxi whole-trip seconds, not per-OSM-edge times or simulator actual travel time.",
+    "Taxi 2016 differs from collection vehicles and current conditions. All TEST trips are June; TRAIN ends in May.",
+    "Very short/stationary trips may reflect waiting or GPS noise. No test group removed.",
+    "Sparse grid pair-hours and future dates are out of temporal/domain support; positive output is not an accuracy guarantee.",
+    "Phase 5 must define simulation actual travel time independently; this TEST cannot become a second independent simulator benchmark."
+  ],
+  "status": "final_test_evaluated",
+  "metrics": {
+    "train": {
+      "lightgbm": {
+        "count": 139330,
+        "mae_s": 125.6918899388158,
+        "rmse_s": 233.94243523132693,
+        "wape_percent": 24.10761406413233,
+        "median_ae_s": 75.16069538815509,
+        "p90_ae_s": 276.46613300832263,
+        "bias_s": -43.55553183092345
+      },
+      "baseline": {
+        "count": 139330,
+        "mae_s": 195.47632776816607,
+        "rmse_s": 302.48454095636663,
+        "wape_percent": 37.492219034996715,
+        "median_ae_s": 134.9371954746617,
+        "p90_ae_s": 423.797623318305,
+        "bias_s": -49.0555121849745
+      }
+    },
+    "val": {
+      "lightgbm": {
+        "count": 29857,
+        "mae_s": 155.03827321041442,
+        "rmse_s": 273.3158375657329,
+        "wape_percent": 27.78034805026715,
+        "median_ae_s": 95.14224809390493,
+        "p90_ae_s": 334.81441108890624,
+        "bias_s": -57.871841248185135
+      },
+      "baseline": {
+        "count": 29857,
+        "mae_s": 223.03914984069468,
+        "rmse_s": 346.0987945605175,
+        "wape_percent": 39.96500401549862,
+        "median_ae_s": 149.68301648351485,
+        "p90_ae_s": 491.051882616825,
+        "bias_s": -77.22446961476821
+      }
+    },
+    "test": {
+      "lightgbm": {
+        "count": 29857,
+        "mae_s": 162.1518621968483,
+        "rmse_s": 294.7986877258467,
+        "wape_percent": 28.197332946047766,
+        "median_ae_s": 96.00236225334567,
+        "p90_ae_s": 358.55785110718153,
+        "bias_s": -75.15534268403235
+      },
+      "baseline": {
+        "count": 29857,
+        "mae_s": 231.6806686994502,
+        "rmse_s": 365.7931418980057,
+        "wape_percent": 40.28801682555306,
+        "median_ae_s": 153.56219821852244,
+        "p90_ae_s": 516.4584549660808,
+        "bias_s": -97.18685052264853
+      }
+    }
+  },
+  "metrics_sha256": "1e0b86a8a557f863165da38f20759f99b5acaed2fdbed4f27caf9a56fea7c4d9",
+  "batch_inference_benchmark": {
+    "100": {
+      "seconds_each_run": [
+        0.012085499707609415,
+        0.009057000279426575,
+        0.011059900280088186
+      ],
+      "median_seconds": 0.011059900280088186,
+      "rows": 100,
+      "repeats": 3,
+      "warmup_runs": 1
+    },
+    "1000": {
+      "seconds_each_run": [
+        0.06678729970008135,
+        0.0711408001370728,
+        0.08265959983691573
+      ],
+      "median_seconds": 0.0711408001370728,
+      "rows": 1000,
+      "repeats": 3,
+      "warmup_runs": 1
+    },
+    "10000": {
+      "seconds_each_run": [
+        0.6037018001079559,
+        0.6056484999135137,
+        0.6645623999647796
+      ],
+      "median_seconds": 0.6056484999135137,
+      "rows": 10000,
+      "repeats": 3,
+      "warmup_runs": 1
+    }
+  },
+  "inference_example": {
+    "input": {
+      "pickup_latitude": 40.7513313293457,
+      "pickup_longitude": -73.98229217529297,
+      "dropoff_latitude": 40.75033950805664,
+      "dropoff_longitude": -73.99134063720703,
+      "departure_datetime": "2016-01-01 00:01:14"
+    },
+    "predicted_eta_seconds": 266.75416604899283
+  }
+}

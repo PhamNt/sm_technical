@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "tests": {
+    "command": ".venv/Scripts/python -m pytest tests cache/test_phase6_final_audit.py -q",
+    "passed": 228,
+    "failed": 0,
+    "seconds": 35.27,
+    "warnings": "one preexisting StarletteDeprecationWarning"
+  },
+  "complete_pairs": 12,
+  "repeated_pairs": 3,
+  "algorithms_repeated_per_pair": 2,
+  "protected_sha256_unchanged": true,
+  "max_attempted_iterations": 40,
+  "max_evaluation_requests": 4000,
+  "stop_reasons": {
+    "trivial_neighborhood": 408,
+    "no_improvement_limit": 390,
+    "evaluation_request_limit": 50,
+    "iteration_limit": 9
+  },
+  "best_differs_from_final_current_decisions": 43,
+  "artifact_sha256": {
+    "diagnostics.json": "0a7a3d831d328ba3c3a908683ba631b7777d197082a85fbf2cf5281b429dcc7f",
+    "manifest.json": "da48a3c3d890b5184a536f6a97096e0f5a4eb85758a623a1178f3c9a1a70fa75",
+    "n100_d15.json": "ac9484d7d6a77ec41be4b479d26631f07c068cb77cb09903c76316709a9946bb",
+    "n100_d30.json": "0cf3565e3b8020c6c4b3fa7ad021e3e66bc4400a01adaa41388383cd6aed8b21",
+    "n100_d60.json": "d51ac522bae20fb235a9e92ddaadbc1509e552448877fac1dcd5438e2d4477ca",
+    "n140_d15.json": "3a0d7ee1d652d6ba99ef2ccfb434deb1f019ed38f02c5e6b8556401eeb0f6e34",
+    "n140_d30.json": "7a2c5cca9a2aa54c25d2e87f5b0cfd2fc4f539909afec25a6ec503bc2e6ee454",
+    "n140_d60.json": "654a338eb0815b0dd3efa30fa1c02348abf586b6f043af1abf45fe711d86d3b9",
+    "n180_d15.json": "a63cb9fd9338699571e8bdda04fe6704858187567f09f2bb4f9ca749a93d3116",
+    "n180_d30.json": "7675cdb63b289a001eb07a0d757cf5e1583425f991390b175cbb7fb6821373b1",
+    "n180_d60.json": "9666f972fedb7f331610d7f5ae1a18b65d486497faa571e04544566712d7c462",
+    "n60_d15.json": "1418ad0b333a256629ef3994afe554205fa13c596cf1ab154ad740ef6c29612b",
+    "n60_d30.json": "b303fc89c53d59326dd6557613f105b558e9e18ce20ad464a37d33b90f33502e",
+    "n60_d60.json": "0cb82779827d2be7054989781377d461c897d94f86e773b5b3e4450f31807a5f",
+    "pairs.csv": "a2d75fb4eb3cf5b4e5ba2f01d317b82a2238f3f47c12fba666d0ff0a01dda398",
+    "summary.json": "3aa0ece2f25d18edd229dc44735d56eba43adaee7faedaeda2b07789baf9e9c2",
+    "traffic_identity_check.json": "887442de7ea15f30c6b9e34f6dc9bab334d06e3b4c9225ce23aee64b5bd31835"
+  }
+}

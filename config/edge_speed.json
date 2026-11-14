@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "architecture": "One shared LightGBM edge-speed model for all directed edges; no routing speed fallback",
+  "target": "observed_speed_mps",
+  "mph_to_mps": 0.44704,
+  "historical_window": ["2019-03-01T00:00:00Z", "2019-03-12T00:00:00Z"],
+  "mapping_max_hausdorff_m": 8.0,
+  "mapping_max_endpoint_drift_m": 5.0,
+  "mapping_length_ratio": [0.9, 1.1],
+  "temporal_validation_start": "2019-03-08",
+  "temporal_test_start": "2019-03-10",
+  "edge_holdout_fractions": [0.70, 0.15, 0.15],
+  "physical_grouping": "Conservative connected groups: shared OSM ways OR unordered endpoints OR near-parallel geometries within 30m with >=80% overlap of both lines. Groups may span several physical segments to prevent leakage.",
+  "group_parallel_buffer_m": 30.0,
+  "group_parallel_min_overlap": 0.8,
+  "group_parallel_max_angle_degrees": 15.0,
+  "road_class_min_train_groups_for_support": 3,
+  "road_class_min_train_edges_for_support": 10
+}

@@ -1,0 +1,25 @@
+{
+  "workers": 2,
+  "coordinator_pid": 32344,
+  "completed_pairs": 268,
+  "worker_pids": [
+    9156,
+    17188
+  ],
+  "observed_worker_working_set_bytes": [
+    339914752,
+    352280576
+  ],
+  "session_id": 61846,
+  "started_at_utc": "2026-11-11T11:30:14.4968083Z",
+  "policy": "Foreground supervised PTY; periodic checkpoint/error monitoring; no detached unmanaged task",
+  "observed_at_utc": "2026-11-11T13:51:23.3015079Z",
+  "status": "STOPPED_AFTER_USER_INTERRUPTION",
+  "shutdown_confirmed_at_utc": "2026-11-11T14:43:46.377227+00:00",
+  "pair_statuses": {
+    "REUSED": 48,
+    "COMPLETED": 220,
+    "INCOMPLETE": 2,
+    "PENDING": 30
+  }
+}

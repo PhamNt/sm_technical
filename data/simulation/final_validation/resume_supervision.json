@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-11-11T14:49:23.1290448Z",
+  "policy": "Existing locked runner, two workers, no rerun of verified pairs",
+  "owned_processes": [
+    {
+      "working_set_bytes": 267890688,
+      "pid": 6996,
+      "started_at_utc": "2026-11-11T14:47:06.4257523Z"
+    },
+    {
+      "working_set_bytes": 256724992,
+      "pid": 32148,
+      "started_at_utc": "2026-11-11T14:48:43.5071758Z"
+    },
+    {
+      "working_set_bytes": 255012864,
+      "pid": 38312,
+      "started_at_utc": "2026-11-11T14:48:43.1873963Z"
+    }
+  ],
+  "session_id": 52150,
+  "completed_before_resume": 268,
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "completion_observed_at_utc": "2026-11-11T15:38:35.885471+00:00",
+  "completed_pairs": 300
+}

@@ -1,0 +1,504 @@
+{
+  "provenance": {
+    "research_code_sha256": "dd5fbe43d9de6bf62a1caae03e215b9281ba7a5767a20afd58b4d6d6aef9a603",
+    "risk_version": "c16abcb85979d4348f58644683e2e896c9ab5f19b5aaad7f8fb6472900b4eb0e",
+    "source_documents": {
+      "n100_d15_g11004_t7304": {
+        "path": "data/simulation/final_validation/pairs/n100_d15_g11004_t7304.json",
+        "sha256": "98bd02eec44940309a1ad0b139180ebdf5e08c8eccf5d5215e417875d004a71b"
+      },
+      "n140_d15_g11004_t7304": {
+        "path": "data/simulation/final_validation/pairs/n140_d15_g11004_t7304.json",
+        "sha256": "cc3674e9a59daeb864f36be2fc5e455e9bac30b1ee69ff42611ce7dc47f5c4ee"
+      }
+    },
+    "step1_train_only": true,
+    "pilot_outcomes_used_for_fit": false
+  },
+  "scope": "Tiny selected-state candidate feasibility pilot; dependent observations, no significance, generalization or dispatch benefit claim",
+  "task_candidate_observations": 29,
+  "supported_rows": 29,
+  "selected_rows": 10,
+  "metrics": {
+    "all": {
+      "n": 29,
+      "late": 12,
+      "brier_and_calibration_status": "N/A: pilot below 100 rows or fewer than 5 per class",
+      "models": {
+        "slack_only_calibration": {
+          "brier": null,
+          "calibration": null
+        },
+        "global_residual_probability": {
+          "brier": null,
+          "calibration": null
+        },
+        "group_residual_probability": {
+          "brier": null,
+          "calibration": null
+        }
+      }
+    },
+    "selected": {
+      "n": 10,
+      "late": 2,
+      "brier_and_calibration_status": "N/A: pilot below 100 rows or fewer than 5 per class",
+      "models": {
+        "slack_only_calibration": {
+          "brier": null,
+          "calibration": null
+        },
+        "global_residual_probability": {
+          "brier": null,
+          "calibration": null
+        },
+        "group_residual_probability": {
+          "brier": null,
+          "calibration": null
+        }
+      }
+    },
+    "nonselected": {
+      "n": 19,
+      "late": 10,
+      "brier_and_calibration_status": "N/A: pilot below 100 rows or fewer than 5 per class",
+      "models": {
+        "slack_only_calibration": {
+          "brier": null,
+          "calibration": null
+        },
+        "global_residual_probability": {
+          "brier": null,
+          "calibration": null
+        },
+        "group_residual_probability": {
+          "brier": null,
+          "calibration": null
+        }
+      }
+    }
+  },
+  "same_anchor_candidate_pairs": [
+    {
+      "state_id": "n100_d15_g11004_t7304:d4",
+      "candidate_a": "b7c4f3165e1683c8",
+      "candidate_b": "bb6d21cadf26623d",
+      "labels": [
+        0,
+        0
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.11150442477876106,
+            0.11150442477876106
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.08399309784815266,
+            0.08399309784815266
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.0015022533800701052,
+            0.0015022533800701052
+          ],
+          "status": "outcome_tie_not_informative"
+        }
+      }
+    },
+    {
+      "state_id": "n100_d15_g11004_t7304:d4",
+      "candidate_a": "b7c4f3165e1683c8",
+      "candidate_b": "acab59dc9e918553",
+      "labels": [
+        0,
+        1
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.11150442477876106,
+            0.7458100558659218
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.08399309784815266,
+            0.6042935444579781
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.0015022533800701052,
+            0.7155921353452218
+          ],
+          "status": "concordant"
+        }
+      }
+    },
+    {
+      "state_id": "n100_d15_g11004_t7304:d4",
+      "candidate_a": "bb6d21cadf26623d",
+      "candidate_b": "acab59dc9e918553",
+      "labels": [
+        0,
+        1
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.11150442477876106,
+            0.7458100558659218
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.08399309784815266,
+            0.6042935444579781
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.0015022533800701052,
+            0.7155921353452218
+          ],
+          "status": "concordant"
+        }
+      }
+    },
+    {
+      "state_id": "n100_d15_g11004_t7304:d13",
+      "candidate_a": "4fd1f1af1d8f9a9a",
+      "candidate_b": "bd9efd33b472c85c",
+      "labels": [
+        0,
+        1
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.36607142857142855,
+            1.0
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.3028826634185952,
+            1.0
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.0825,
+            1.0
+          ],
+          "status": "concordant"
+        }
+      }
+    },
+    {
+      "state_id": "n100_d15_g11004_t7304:d13",
+      "candidate_a": "4fd1f1af1d8f9a9a",
+      "candidate_b": "0a8692b5816d3da7",
+      "labels": [
+        0,
+        0
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.36607142857142855,
+            0.36607142857142855
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.3028826634185952,
+            0.3028826634185952
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.0825,
+            0.06955810147299508
+          ],
+          "status": "outcome_tie_not_informative"
+        }
+      }
+    },
+    {
+      "state_id": "n100_d15_g11004_t7304:d13",
+      "candidate_a": "bd9efd33b472c85c",
+      "candidate_b": "0a8692b5816d3da7",
+      "labels": [
+        1,
+        0
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            1.0,
+            0.36607142857142855
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            1.0,
+            0.3028826634185952
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            1.0,
+            0.06955810147299508
+          ],
+          "status": "concordant"
+        }
+      }
+    },
+    {
+      "state_id": "n140_d15_g11004_t7304:d4",
+      "candidate_a": "5ea7e23583b6f137",
+      "candidate_b": "019d95a6b77a58f5",
+      "labels": [
+        0,
+        1
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.183206106870229,
+            1.0
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.14124035728786033,
+            0.9999492488834755
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.2585987261146497,
+            0.9997167138810198
+          ],
+          "status": "concordant"
+        }
+      }
+    },
+    {
+      "state_id": "n140_d15_g11004_t7304:d4",
+      "candidate_a": "5ea7e23583b6f137",
+      "candidate_b": "2e34ba7e13be6c5e",
+      "labels": [
+        0,
+        1
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.183206106870229,
+            0.9984756097560976
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.14124035728786033,
+            0.997208688591149
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.2585987261146497,
+            0.9903682719546743
+          ],
+          "status": "concordant"
+        }
+      }
+    },
+    {
+      "state_id": "n140_d15_g11004_t7304:d4",
+      "candidate_a": "019d95a6b77a58f5",
+      "candidate_b": "2e34ba7e13be6c5e",
+      "labels": [
+        1,
+        1
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            1.0,
+            0.9984756097560976
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.9999492488834755,
+            0.997208688591149
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.9997167138810198,
+            0.9903682719546743
+          ],
+          "status": "outcome_tie_not_informative"
+        }
+      }
+    },
+    {
+      "state_id": "n140_d15_g11004_t7304:d5",
+      "candidate_a": "cd3f83f0fcf17a4e",
+      "candidate_b": "c59966c2a28312c8",
+      "labels": [
+        0,
+        1
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.4329896907216495,
+            0.9184397163120568
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.33495736906211937,
+            0.9192042224928948
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.1010498687664042,
+            0.972488038277512
+          ],
+          "status": "concordant"
+        }
+      }
+    },
+    {
+      "state_id": "n140_d15_g11004_t7304:d5",
+      "candidate_a": "cd3f83f0fcf17a4e",
+      "candidate_b": "7c98250463427015",
+      "labels": [
+        0,
+        0
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.4329896907216495,
+            0.4329896907216495
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.33495736906211937,
+            0.33495736906211937
+          ],
+          "status": "outcome_tie_not_informative"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.1010498687664042,
+            0.0761904761904762
+          ],
+          "status": "outcome_tie_not_informative"
+        }
+      }
+    },
+    {
+      "state_id": "n140_d15_g11004_t7304:d5",
+      "candidate_a": "c59966c2a28312c8",
+      "candidate_b": "7c98250463427015",
+      "labels": [
+        1,
+        0
+      ],
+      "both_supported": true,
+      "models": {
+        "slack_only_calibration": {
+          "probabilities": [
+            0.9184397163120568,
+            0.4329896907216495
+          ],
+          "status": "concordant"
+        },
+        "global_residual_probability": {
+          "probabilities": [
+            0.9192042224928948,
+            0.33495736906211937
+          ],
+          "status": "concordant"
+        },
+        "group_residual_probability": {
+          "probabilities": [
+            0.972488038277512,
+            0.0761904761904762
+          ],
+          "status": "concordant"
+        }
+      }
+    }
+  ],
+  "severe_group_errors_prespecified_p_0_2_or_0_8": [],
+  "ranking_counts": {
+    "slack_only_calibration": {
+      "outcome_tie_not_informative": 4,
+      "concordant": 8
+    },
+    "global_residual_probability": {
+      "outcome_tie_not_informative": 4,
+      "concordant": 8
+    },
+    "group_residual_probability": {
+      "outcome_tie_not_informative": 4,
+      "concordant": 8
+    }
+  },
+  "policy_bias": "States selected by historical ALNS and near-deadline forecasts; bounded randomized alternatives reduce neither all selection bias nor establish applicability to arbitrary candidates",
+  "timing_seconds": {
+    "replay_and_full_fork_control": 140.97372710006312,
+    "candidate_feature_build": 0.011522400192916393,
+    "risk_scoring": 0.011569199152290821,
+    "all_branch_forks_and_execution": 30.69192909868434,
+    "total_wall": 171.84885059995577,
+    "scope": "Descriptive on one host with warm/cold predicted routing caches mixed; not optimizer throughput or controlled speedup"
+  },
+  "decision": "CONDITIONAL GO: valid tiny counterfactual method and feature adapter; sample/ranking evidence insufficient for universal candidate calibration or complex ML/integration"
+}

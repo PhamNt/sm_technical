@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "cells": [
+    [
+      60,
+      15
+    ],
+    [
+      60,
+      30
+    ],
+    [
+      60,
+      60
+    ],
+    [
+      100,
+      15
+    ],
+    [
+      100,
+      30
+    ],
+    [
+      100,
+      60
+    ],
+    [
+      140,
+      15
+    ],
+    [
+      140,
+      30
+    ],
+    [
+      140,
+      60
+    ],
+    [
+      180,
+      15
+    ],
+    [
+      180,
+      30
+    ],
+    [
+      180,
+      60
+    ]
+  ],
+  "repeat_cells": [
+    [
+      60,
+      15
+    ],
+    [
+      140,
+      30
+    ],
+    [
+      180,
+      15
+    ]
+  ],
+  "demand_seed": 11001,
+  "traffic_seed": 7301,
+  "search_seed": 9101,
+  "configuration": {
+    "version": "alns_online_v1",
+    "search_seed": 9101,
+    "max_iterations": 40,
+    "no_improvement_limit": 12,
+    "max_evaluation_requests": 4000,
+    "max_removed_tasks": 4,
+    "removal_fraction": 0.5,
+    "reaction": 0.2,
+    "minimum_operator_weight": 0.1,
+    "rewards": {
+      "new_best": 6.0,
+      "current_improvement": 3.0,
+      "accepted": 1.0,
+      "rejected": 0.1
+    },
+    "worse_acceptance_probability": 0.05,
+    "acceptance": "Accept lexicographically better current candidates; accept equal scores with deterministic canonical tie; diversify with probability 0.05 only if U is unchanged. Best-so-far is always compared by the exact shared lexicographic objective",
+    "budget_policy": "Deterministic per-observation iteration/evaluation-request limits including cache hits; no wall-clock stopping. Greedy initialization is reported separately from search",
+    "pilot_additional_cases": [
+      {
+        "tasks": 60,
+        "deadline_minutes": 15,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      },
+      {
+        "tasks": 140,
+        "deadline_minutes": 30,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      }
+    ],
+    "pilot_selection": "Fixed before ALNS outcomes: original 30/60/100 plus the two listed cells of the unchanged predeclared grid. Do not filter unsuccessful cells or tune parameters using actual execution KPIs"
+  },
+  "protected_sha256": {
+    "simulation/domain.py": "3dca5af7eeafd015fe9f3d08fd6cf66e96bda285268b5f7a76ea26e5e3c7569c",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "simulation/scenarios.py": "a00b311102809c2efecc82cce893b9a5446fd663da734dc6958c8c124617d596",
+    "simulation/checks.py": "8e39486cbe1f870f12f72add05659202785397cdb4f5ed7adbe067832c3c7732",
+    "simulation/traffic.py": "dd90bea023f5c3a1a5738c893a928e45da33f5b92af0fd0a1833a8d730f11c31",
+    "simulation/traffic_v2.py": "a3ba3cebfdc854f2fb40a7411d780364d03673108115dc09c05fa6092ffec378",
+    "simulation/calibrate_traffic_v2.py": "f05181028bb2e73cae1e5aa5c1e47470edab3f556523c1b3a74e94d49bf77cb3",
+    "simulation/checks_traffic_v2.py": "ecb5ddd72595fae6ec2de0a9bf8505b426e7937575b6617b86d42b1712dc1880",
+    "backend/routing/service.py": "d462a0eb58b05fd09ca902de104d7dfa164dc84faa03f77d87b45cb732ee847f",
+    "backend/routing/fastest.py": "6b79f56bc582e0c2c04f95d0444b2288f3cd6c983f804225f9d8dced0e041ca7",
+    "config/simulation.json": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe",
+    "config/road.json": "5bd1a9ab45c86092589d80d5f6fc9346c40a564792c0c7a3b64a70ed56c028bb",
+    "config/traffic_v2.json": "d755030ea4b3c557082d2795e293cff165b69943d359e24282cc71ce01c5d921",
+    "data/road/manhattan_working.graphml": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "data/scenarios/logistics_scenarios.json": "e09620e3517c8de438944f33a823c475d279496c7e836b37c5046c2e5fa42646",
+    "data/scenarios/default_locations.json": "3d34b533a93c1f03800bd6e50391ba3e23bf7ea0dd43612bd9e420cecc2a98b6",
+    "data/scenarios/simulation_checks.json": "6f70ff8b43a0f53795a1f73a9f8a6f352dadb7e577674f252755fd2d5db69338",
+    "data/simulation/traffic_v2/calibration.json": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+    "data/simulation/traffic_v2/checks.json": "53b400169d32335ca4ddbc23386d5d8ccc7a8994658979dd01ee47e03ec3eaa5",
+    "data/uber_movement/phase3d/edge_features.parquet": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "data/uber_movement/phase3d/observations.parquet": "e1493f21f1dfaad91dfaa714cd2431f32599464146487ae47a8ee81814b7b745",
+    "data/uber_movement/phase3d/mapping.parquet": "163118a26c93e41e2870ea05fe1d69a81081b50141fbd77e95813e2940fd572e",
+    "data/uber_movement/phase3d/metadata.json": "68eae6b65a9b7955febb383aa0471dac4989feef904905d6b3a59c4acfac25bc",
+    "ml/artifacts/edge_speed_lightgbm.txt": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+    "ml/artifacts/edge_speed_metadata.json": "e7795dd3aefeec1952575ce2947e40229604abb06f0252302c31562016bd1b03",
+    "ml/artifacts/edge_speed_metrics.json": "f6e9e31cccb0aba8eaf03cd3fda08dbdcb79c94f9c3c9db5cef0a424164a0364",
+    "simulation/greedy.py": "c3493c1081a8f7d39baffd5005e0ea013f92186245b5fc6a841e8cca9f7ac60f",
+    "simulation/run_greedy.py": "7e6668389cba764bfc886bf2af5cfd9484fb27c5c90322fe7a5682dfff78a65a",
+    "data/simulation/greedy/load_100_v2.json": "4444d56b4c5c1682adb3fde194b64b86afacba3255f47ae62928842e44a8409d",
+    "data/simulation/greedy/load_30_v2.json": "c36a3d106f03f6145c0fa7a27cfdffaf560144b813c5fd9cb9e38db4d6b4cbc6",
+    "data/simulation/greedy/load_60_v2.json": "10bb845601213810b7f2c7ada400307d785bc294a46d65e258879c8de7b5621e",
+    "data/simulation/greedy/summary_v2.json": "82107005318d254eb390e5b7958e4902189a24f6f543f88446b32fb3fc9abb7e",
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "simulation/greedy_fleet.py": "07cabe13ae9265c2362d43d931dd143bbd806c6bafde9e5795eb01c75b03b08f",
+    "simulation/run_greedy_fleet.py": "e40916f37c8d5e3390280157f13def361299fec1c1db5a3e80cf049c277ef0c2",
+    "config/dispatch_contract.json": "58a82c3e734264aec44e706f4827003140d2540eb6abaf17e3f90a12032285a2",
+    "config/dispatch_experiments.json": "ca20ad57463c90addfd374c73317effcbb32e4c0dd5554e610a8b38542586394",
+    "data/simulation/greedy_fleet_v2/load_100_v2.json": "20b866879941975822c4b57d32eac69edf9c215a7d4cfe1729baf99673c6c1cc",
+    "data/simulation/greedy_fleet_v2/load_30_v2.json": "954a5a5f913e6f13346c71a9f3c0a01fdd30b62db8fd174250dcf2a8ccb53a65",
+    "data/simulation/greedy_fleet_v2/load_60_v2.json": "1acc375d48f4ce42659f22aca357021f2ef7121aedd968881a3b5a2a6906b670",
+    "data/simulation/greedy_fleet_v2/summary_v2.json": "dec773c0da111170625ec161b2d1d4116db5b96a2a969fe631cbe5c57eaca843",
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/run_alns.py": "82dfa1362c90e5957fe8e44aac5415cba0f978f053e095092efc2a514cf3e1b6",
+    "config/alns.json": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "data/simulation/alns_online_v1/load_100.json": "3bab2084268bf4cff39c871da5fd151cfcb9d7d5fc3fe187631c03a924f9f18a",
+    "data/simulation/alns_online_v1/load_30.json": "f081cce42eba13751fbc5b5d749b645f16c63fa90e2864b17f5fa5ea13565827",
+    "data/simulation/alns_online_v1/load_60.json": "d051a9e68931e2f5f56bbbe56b2cf699bcd52f8f19e3ff4032876cfeae7fa864",
+    "data/simulation/alns_online_v1/pilot_n140_d30_g11001_t7301.json": "1b3ae6e25b15dd47bbb79dfc0106d87af32c859220eadaa5977f75deabaae53e",
+    "data/simulation/alns_online_v1/pilot_n60_d15_g11001_t7301.json": "fec6dd0b7f5b1fe95284af0458f013fd2a00e9edc862aeee1dd421da17ac8d78",
+    "data/simulation/alns_online_v1/summary.json": "5594a4909a5271c44c2e08ec5055e8887c3a1c1ecfdab6bfd0a71421bdaacf34",
+    "simulation/validate_alns_experiments.py": "c18196e516d2358cf0f80c567b6ec5b794a06698042976dfaed5e39d6faa5f79"
+  },
+  "fairness": "Same serialized demand, world, model, objective and constraints. Extra ALNS search budget; thinking time does not advance simulation. Serial Greedy then ALNS, shared RoutingService caches; wall-clock timings descriptive, not cold-cache or equal-compute comparisons.",
+  "full_300_pairs_run": false
+}

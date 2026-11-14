@@ -1,0 +1,113 @@
+{
+  "purpose": "Dashboard probability for selected committed trips, decision strictly before deadline; not optimizer research continuation",
+  "features": [
+    "predicted_slack_seconds",
+    "stop_position",
+    "trip_stop_count",
+    "trip_predicted_travel_seconds",
+    "trip_predicted_waiting_seconds",
+    "task_quantity",
+    "trip_total_parcels"
+  ],
+  "configurations": {
+    "logistic_regression": [
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      }
+    ],
+    "spline_logistic": [
+      {
+        "C": 0.1,
+        "n_knots": 4
+      },
+      {
+        "C": 1.0,
+        "n_knots": 4
+      }
+    ],
+    "catboost": [
+      {
+        "depth": 4,
+        "iterations": 300,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 5.0
+      },
+      {
+        "depth": 5,
+        "iterations": 500,
+        "learning_rate": 0.04,
+        "l2_leaf_reg": 5.0
+      }
+    ]
+  },
+  "selection_rule": {
+    "configuration_selection": "Lowest overall VAL early-warning Brier, tie by declared config order; no TEST access",
+    "reference": "group_residual, also compare slack_calibrated",
+    "minimum_val_brier_improvement": 0.001,
+    "maximum_algorithm_val_brier_regression": 0.002,
+    "maximum_near_deadline_val_brier_regression": 0.005,
+    "maximum_val_ece10_regression": 0.01,
+    "maximum_single_row_p95_ms": 20.0,
+    "near_best_brier_tolerance": 0.0005,
+    "near_best_preference": [
+      "slack_calibrated",
+      "group_residual",
+      "logistic_regression",
+      "spline_logistic",
+      "catboost"
+    ],
+    "fallback": "Keep group residual if no model passes meaningful-improvement/calibration/robustness/cost gates",
+    "validation_calibration_policy": "No additional VAL-fitted calibrator: VAL is reserved for model/iteration selection. Frozen slack isotonic is TRAIN fitted; LR/GAM/CatBoost raw probabilities are evaluated for calibration."
+  },
+  "random_seed": 91011,
+  "versions": {
+    "python": "3.12.7",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "catboost": "1.2.8",
+    "joblib": "1.6.0"
+  },
+  "code_sha256": "a0dd3785f9cc6ff6841c2727a3133936c6a7305dc6f95b591ff8f2866a8f9041",
+  "split_counts_early_warning": {
+    "train": 19704,
+    "val": 2279,
+    "test": 2238,
+    "excluded_cross_block": 31399
+  },
+  "fit_policy": "Preprocessing/estimators TRAIN only. CatBoost early stopping on VAL Logloss (patience 40). Family/config and final choice VAL only. No additional VAL-fitted calibrator.",
+  "test_policy": "Historical development TEST evaluated once after selection is serialized; not independent final holdout",
+  "new_confirmation": {
+    "status": "NOT_RUN",
+    "reason": "Existing 300-case runner locks original grid; isolated fresh-seed runs need a separate bounded plan and compute budget. No new simulation in this step.",
+    "proposed_scope": {
+      "demand_seeds": [
+        21001,
+        21002
+      ],
+      "traffic_seeds": [
+        8301,
+        8302
+      ],
+      "workloads": [
+        60,
+        100
+      ],
+      "deadline_minutes": [
+        30
+      ],
+      "algorithms": [
+        "greedy",
+        "alns"
+      ],
+      "paired_cases": 8,
+      "runs": 16,
+      "workers": 1
+    },
+    "safe_reuse": "Use fresh Scenario/Tasks, RoutingService and existing pure run_greedy_fleet/run_alns functions, separate outputs, preserve world pairing and invariants. Do not invoke the locked final_validation writer.",
+    "before_execution": "Confirm seed registry/no reserved final-seed collision, freeze chosen model/thresholds, preserve source hashes, separate confirmation from development. This plan has not been executed."
+  }
+}

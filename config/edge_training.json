@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "n_jobs": 4,
+  "early_stopping_rounds": 60,
+  "base_parameters": {
+    "objective": "regression_l1",
+    "metric": "None",
+    "n_estimators": 1200,
+    "learning_rate": 0.04,
+    "verbosity": -1,
+    "deterministic": true,
+    "force_col_wise": true
+  },
+  "candidates": [
+    {"num_leaves": 31, "min_child_samples": 50, "reg_lambda": 1.0},
+    {"num_leaves": 63, "min_child_samples": 100, "reg_lambda": 5.0},
+    {"num_leaves": 31, "min_child_samples": 100, "reg_lambda": 10.0, "learning_rate": 0.025}
+  ],
+  "positive_policy": "Reject nonfinite raw predictions; floor finite values below minimum positive TRAIN speed (mph). No threshold search or road-class fallback.",
+  "peak_weekdays_monday_0": [0, 1, 2, 3, 4],
+  "peak_hours": [7, 8, 9, 16, 17, 18, 19],
+  "support_min_edges_per_class_or_cell": 10,
+  "support_min_groups_per_class_or_cell": 3,
+  "benchmark_date": "2019-03-04"
+}

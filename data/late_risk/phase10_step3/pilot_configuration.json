@@ -1,0 +1,48 @@
+{
+  "version": "phase10_step3_v1",
+  "cases_fixed_before_candidate_outcomes": [
+    "n100_d15_g11004_t7304",
+    "n140_d15_g11004_t7304"
+  ],
+  "logging_policy": "alns",
+  "source_split": "Step 1 VAL; previously inspected historical development, not final confirmation",
+  "sampling_seed": 91003,
+  "states_per_case_max": 2,
+  "candidate_count_per_state_max": 3,
+  "candidate_evaluation_limit_per_state": 24,
+  "state_scan_pool_limit_per_case": 12,
+  "state_sampling": "First submission in batch; selected anchor not overdue and forecast slack [0,600]; closest to 150 seconds; seeded pool then earliest feasible states in replay",
+  "candidate_sampling": "Original plus bounded seeded reorder, singleton-anchor and insertion variants; same anchor and original idle shipper; shared evaluator validates",
+  "repeats_per_candidate": 2,
+  "repeat_order": "Forward then reverse candidate order",
+  "continuation": "No new dispatch after tested submission. Existing commitments and candidate execute until 17:00; other tasks pending. Only candidate-task outcomes analyzed; no full-day KPI comparison.",
+  "scoring": "Original Step 1 TRAIN only, stored isotonic knots, no refit on pilot; all models abstain on failed scope/range/group-support checks",
+  "support": {
+    "numeric_marginal_ranges": [
+      "predicted_slack_seconds",
+      "stop_position",
+      "trip_stop_count",
+      "trip_predicted_travel_seconds",
+      "trip_predicted_waiting_seconds",
+      "task_quantity",
+      "trip_total_parcels",
+      "shipper_capacity"
+    ],
+    "minimum_train_group_rows": 200,
+    "joint_support_not_proven": true
+  },
+  "metric_minimum": {
+    "rows": 100,
+    "positive_and_negative_each": 5,
+    "smaller": "Brier/calibration N/A; dependent anchor-pair ranks descriptive only"
+  },
+  "exactness_gate": "Full live replay must equal every field of historical Engine.result; all branches fork complete live state, never a public replay snapshot",
+  "integration_design": {
+    "interface": "score_risk(observable_context, validated_solution, risk_version) -> task_scores, support_flags, provenance",
+    "cache_key": "observation cutoff + commitment identity + canonical full plan and starts + graph/model/snapshot + risk version",
+    "placement": "After shared feasibility/scheduling, before optional equal-U/L/T tie-break or heuristic insertion ordering; keep original best-objective selection",
+    "budget": "Count/cache risk calls separately; any additional latency and evaluation-budget effect need a separate experiment",
+    "unsupported_future_trips": "Return probability=null and reason; do not silently extrapolate or alter feasibility",
+    "production_status": "Design only; research feature/scoring adapter is not called by production"
+  }
+}

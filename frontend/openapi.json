@@ -1,0 +1,3048 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SmartLogistics NYC",
+    "version": "dashboard-v1"
+  },
+  "paths": {
+    "/dashboard/contract": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Contract",
+        "operationId": "contract_dashboard_contract_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dashboard/scenarios": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Scenarios",
+        "operationId": "scenarios_dashboard_scenarios_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScenarioCatalog"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dashboard/scenarios/{scenario_id}": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Scenario",
+        "operationId": "scenario_dashboard_scenarios__scenario_id__get",
+        "parameters": [
+          {
+            "name": "scenario_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Scenario Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScenarioInfo"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/graph": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Graph",
+        "operationId": "graph_dashboard_graph_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeoCollection"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dashboard/locations": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Locations",
+        "operationId": "locations_dashboard_locations_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeoCollection"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dashboard/replays": {
+      "post": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Prepare",
+        "operationId": "prepare_dashboard_replays_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReplayRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReplayJob"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dashboard/replays/{replay_id}": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Replay",
+        "operationId": "replay_dashboard_replays__replay_id__get",
+        "parameters": [
+          {
+            "name": "replay_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Replay Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReplayJob"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/replays/{replay_id}/snapshot": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Snapshot",
+        "operationId": "snapshot_dashboard_replays__replay_id__snapshot_get",
+        "parameters": [
+          {
+            "name": "replay_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Replay Id"
+            }
+          },
+          {
+            "name": "at",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "At"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/replays/{replay_id}/risk": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Risk",
+        "operationId": "risk_dashboard_replays__replay_id__risk_get",
+        "parameters": [
+          {
+            "name": "replay_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Replay Id"
+            }
+          },
+          {
+            "name": "at",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "At"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LateRiskResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/replays/{replay_id}/events": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Events",
+        "operationId": "events_dashboard_replays__replay_id__events_get",
+        "parameters": [
+          {
+            "name": "replay_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Replay Id"
+            }
+          },
+          {
+            "name": "until",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Until"
+            }
+          },
+          {
+            "name": "after_index",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": -1,
+              "default": -1,
+              "title": "After Index"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 500,
+              "minimum": 1,
+              "default": 200,
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EventPage"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/replays/{replay_id}/event-times": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Event Times",
+        "operationId": "event_times_dashboard_replays__replay_id__event_times_get",
+        "parameters": [
+          {
+            "name": "replay_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Replay Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EventTimes"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/experiments": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Experiments",
+        "operationId": "experiments_dashboard_experiments_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Experiments"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dashboard/replays/{replay_id}/trips": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Trips",
+        "operationId": "trips_dashboard_replays__replay_id__trips_get",
+        "parameters": [
+          {
+            "name": "replay_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Replay Id"
+            }
+          },
+          {
+            "name": "at",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "At"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TripView"
+                  },
+                  "title": "Response Trips Dashboard Replays  Replay Id  Trips Get"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/replays/{replay_id}/routes": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Routes",
+        "operationId": "routes_dashboard_replays__replay_id__routes_get",
+        "parameters": [
+          {
+            "name": "replay_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Replay Id"
+            }
+          },
+          {
+            "name": "at",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "At"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeoCollection"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/scenarios/{scenario_id}/results/{algorithm}": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Result",
+        "operationId": "result_dashboard_scenarios__scenario_id__results__algorithm__get",
+        "parameters": [
+          {
+            "name": "scenario_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Scenario Id"
+            }
+          },
+          {
+            "name": "algorithm",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "greedy_fleet_v2",
+                "alns_online_v1"
+              ],
+              "type": "string",
+              "title": "Algorithm"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RunResult"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/dashboard/comparisons/{scenario_id}": {
+      "get": {
+        "tags": [
+          "dashboard-v1"
+        ],
+        "summary": "Comparison",
+        "operationId": "comparison_dashboard_comparisons__scenario_id__get",
+        "parameters": [
+          {
+            "name": "scenario_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Scenario Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Comparison"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/locations": {
+      "get": {
+        "summary": "Locations",
+        "operationId": "locations_locations_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/locations/{location_id}": {
+      "get": {
+        "summary": "Location",
+        "operationId": "location_locations__location_id__get",
+        "parameters": [
+          {
+            "name": "location_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Location Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/routing/route": {
+      "post": {
+        "summary": "Route",
+        "operationId": "route_routing_route_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RouteRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Comparison": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id"
+          },
+          "comparable": {
+            "type": "boolean",
+            "title": "Comparable"
+          },
+          "matching_inputs": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Matching Inputs"
+          },
+          "outcome_alns": {
+            "type": "string",
+            "enum": [
+              "win",
+              "tie",
+              "loss"
+            ],
+            "title": "Outcome Alns"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/RunResult"
+            },
+            "type": "array",
+            "title": "Results"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "comparable",
+          "matching_inputs",
+          "outcome_alns",
+          "results"
+        ],
+        "title": "Comparison"
+      },
+      "ErrorDetail": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "errors": {
+            "anyOf": [
+              {
+                "items": {
+                  "additionalProperties": {
+                    "$ref": "#/components/schemas/JsonValue"
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code",
+          "message"
+        ],
+        "title": "ErrorDetail"
+      },
+      "ErrorResponse": {
+        "properties": {
+          "detail": {
+            "$ref": "#/components/schemas/ErrorDetail"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "detail"
+        ],
+        "title": "ErrorResponse"
+      },
+      "EventPage": {
+        "properties": {
+          "replay_id": {
+            "type": "string",
+            "title": "Replay Id"
+          },
+          "until": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Until"
+          },
+          "events": {
+            "items": {
+              "$ref": "#/components/schemas/EventView"
+            },
+            "type": "array",
+            "title": "Events"
+          },
+          "next_after_index": {
+            "type": "integer",
+            "title": "Next After Index"
+          },
+          "has_more": {
+            "type": "boolean",
+            "title": "Has More"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "replay_id",
+          "until",
+          "events",
+          "next_after_index",
+          "has_more"
+        ],
+        "title": "EventPage"
+      },
+      "EventTimes": {
+        "properties": {
+          "replay_id": {
+            "type": "string",
+            "title": "Replay Id"
+          },
+          "scope": {
+            "type": "string",
+            "const": "historical_event_navigation",
+            "title": "Scope",
+            "default": "historical_event_navigation"
+          },
+          "times": {
+            "items": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "type": "array",
+            "title": "Times"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "replay_id",
+          "times"
+        ],
+        "title": "EventTimes"
+      },
+      "EventView": {
+        "properties": {
+          "index": {
+            "type": "integer",
+            "title": "Index"
+          },
+          "time": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Time"
+          },
+          "elapsed_seconds": {
+            "type": "number",
+            "title": "Elapsed Seconds"
+          },
+          "event": {
+            "type": "string",
+            "title": "Event"
+          },
+          "details": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/JsonValue"
+            },
+            "type": "object",
+            "title": "Details"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "index",
+          "time",
+          "elapsed_seconds",
+          "event",
+          "details"
+        ],
+        "title": "EventView"
+      },
+      "ExperimentCase": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id"
+          },
+          "tasks": {
+            "type": "integer",
+            "title": "Tasks"
+          },
+          "deadline_minutes": {
+            "type": "integer",
+            "title": "Deadline Minutes"
+          },
+          "demand_seed": {
+            "type": "integer",
+            "title": "Demand Seed"
+          },
+          "traffic_seed": {
+            "type": "integer",
+            "title": "Traffic Seed"
+          },
+          "execution_origin": {
+            "type": "string",
+            "title": "Execution Origin"
+          },
+          "outcome_alns": {
+            "type": "string",
+            "enum": [
+              "win",
+              "tie",
+              "loss"
+            ],
+            "title": "Outcome Alns"
+          },
+          "greedy": {
+            "$ref": "#/components/schemas/ExperimentRun"
+          },
+          "alns": {
+            "$ref": "#/components/schemas/ExperimentRun"
+          },
+          "provenance": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Provenance"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "tasks",
+          "deadline_minutes",
+          "demand_seed",
+          "traffic_seed",
+          "execution_origin",
+          "outcome_alns",
+          "greedy",
+          "alns",
+          "provenance"
+        ],
+        "title": "ExperimentCase"
+      },
+      "ExperimentGroup": {
+        "properties": {
+          "key": {
+            "type": "string",
+            "title": "Key"
+          },
+          "cases": {
+            "type": "integer",
+            "title": "Cases"
+          },
+          "wins": {
+            "type": "integer",
+            "title": "Wins"
+          },
+          "ties": {
+            "type": "integer",
+            "title": "Ties"
+          },
+          "losses": {
+            "type": "integer",
+            "title": "Losses"
+          },
+          "mean_greedy_lateness_seconds": {
+            "type": "number",
+            "title": "Mean Greedy Lateness Seconds"
+          },
+          "mean_alns_lateness_seconds": {
+            "type": "number",
+            "title": "Mean Alns Lateness Seconds"
+          },
+          "mean_greedy_travel_seconds": {
+            "type": "number",
+            "title": "Mean Greedy Travel Seconds"
+          },
+          "mean_alns_travel_seconds": {
+            "type": "number",
+            "title": "Mean Alns Travel Seconds"
+          },
+          "mean_greedy_planner_seconds": {
+            "type": "number",
+            "title": "Mean Greedy Planner Seconds"
+          },
+          "mean_alns_planner_seconds": {
+            "type": "number",
+            "title": "Mean Alns Planner Seconds"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "key",
+          "cases",
+          "wins",
+          "ties",
+          "losses",
+          "mean_greedy_lateness_seconds",
+          "mean_alns_lateness_seconds",
+          "mean_greedy_travel_seconds",
+          "mean_alns_travel_seconds",
+          "mean_greedy_planner_seconds",
+          "mean_alns_planner_seconds"
+        ],
+        "title": "ExperimentGroup"
+      },
+      "ExperimentRun": {
+        "properties": {
+          "metrics": {
+            "$ref": "#/components/schemas/Metrics"
+          },
+          "planner_runtime_seconds": {
+            "type": "number",
+            "title": "Planner Runtime Seconds"
+          },
+          "total_runtime_seconds": {
+            "type": "number",
+            "title": "Total Runtime Seconds"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "metrics",
+          "planner_runtime_seconds",
+          "total_runtime_seconds"
+        ],
+        "title": "ExperimentRun"
+      },
+      "Experiments": {
+        "properties": {
+          "scope": {
+            "type": "string",
+            "const": "verified_historical_experiments",
+            "title": "Scope",
+            "default": "verified_historical_experiments"
+          },
+          "case_count": {
+            "type": "integer",
+            "title": "Case Count"
+          },
+          "wins": {
+            "type": "integer",
+            "title": "Wins"
+          },
+          "ties": {
+            "type": "integer",
+            "title": "Ties"
+          },
+          "losses": {
+            "type": "integer",
+            "title": "Losses"
+          },
+          "by_workload": {
+            "items": {
+              "$ref": "#/components/schemas/ExperimentGroup"
+            },
+            "type": "array",
+            "title": "By Workload"
+          },
+          "by_deadline": {
+            "items": {
+              "$ref": "#/components/schemas/ExperimentGroup"
+            },
+            "type": "array",
+            "title": "By Deadline"
+          },
+          "cases": {
+            "items": {
+              "$ref": "#/components/schemas/ExperimentCase"
+            },
+            "type": "array",
+            "title": "Cases"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "case_count",
+          "wins",
+          "ties",
+          "losses",
+          "by_workload",
+          "by_deadline",
+          "cases",
+          "limitations"
+        ],
+        "title": "Experiments"
+      },
+      "GeoCollection": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "const": "FeatureCollection",
+            "title": "Type",
+            "default": "FeatureCollection"
+          },
+          "features": {
+            "items": {
+              "$ref": "#/components/schemas/GeoFeature"
+            },
+            "type": "array",
+            "title": "Features"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "features"
+        ],
+        "title": "GeoCollection"
+      },
+      "GeoFeature": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "const": "Feature",
+            "title": "Type",
+            "default": "Feature"
+          },
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "geometry": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/JsonValue"
+            },
+            "type": "object",
+            "title": "Geometry"
+          },
+          "properties": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/JsonValue"
+            },
+            "type": "object",
+            "title": "Properties"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "geometry",
+          "properties"
+        ],
+        "title": "GeoFeature"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "JsonValue": {},
+      "LateRiskResponse": {
+        "properties": {
+          "replay_id": {
+            "type": "string",
+            "title": "Replay Id"
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "model_version": {
+            "type": "string",
+            "title": "Model Version"
+          },
+          "tasks": {
+            "items": {
+              "$ref": "#/components/schemas/LateRiskTask"
+            },
+            "type": "array",
+            "title": "Tasks"
+          },
+          "provenance": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Provenance"
+          },
+          "support_scope": {
+            "type": "string",
+            "title": "Support Scope"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "replay_id",
+          "at",
+          "model_version",
+          "tasks",
+          "provenance",
+          "support_scope",
+          "warnings"
+        ],
+        "title": "LateRiskResponse"
+      },
+      "LateRiskTask": {
+        "properties": {
+          "task_id": {
+            "type": "string",
+            "title": "Task Id"
+          },
+          "trip_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Trip Id"
+          },
+          "shipper_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Shipper Id"
+          },
+          "scored_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Scored At"
+          },
+          "predicted_pickup_completion": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Predicted Pickup Completion"
+          },
+          "deadline": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Deadline"
+          },
+          "slack_seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slack Seconds"
+          },
+          "late_probability": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 1.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Late Probability"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "scored",
+              "overdue_at_commit",
+              "unsupported"
+            ],
+            "title": "Status"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "model_version": {
+            "type": "string",
+            "title": "Model Version"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "task_id",
+          "trip_id",
+          "shipper_id",
+          "scored_at",
+          "predicted_pickup_completion",
+          "deadline",
+          "slack_seconds",
+          "late_probability",
+          "status",
+          "reason",
+          "model_version",
+          "source"
+        ],
+        "title": "LateRiskTask"
+      },
+      "Metrics": {
+        "properties": {
+          "released_tasks": {
+            "type": "integer",
+            "title": "Released Tasks"
+          },
+          "pickup_completed_tasks": {
+            "type": "integer",
+            "title": "Pickup Completed Tasks"
+          },
+          "unpicked_released_tasks": {
+            "type": "integer",
+            "title": "Unpicked Released Tasks"
+          },
+          "realized_objective_U_L_T": {
+            "anyOf": [
+              {
+                "prefixItems": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 3,
+                "minItems": 3
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Realized Objective U L T"
+          },
+          "on_time_pickup_tasks": {
+            "type": "integer",
+            "title": "On Time Pickup Tasks"
+          },
+          "late_pickup_tasks": {
+            "type": "integer",
+            "title": "Late Pickup Tasks"
+          },
+          "pickup_lateness_seconds": {
+            "type": "number",
+            "title": "Pickup Lateness Seconds"
+          },
+          "executed_travel_seconds": {
+            "type": "number",
+            "title": "Executed Travel Seconds"
+          },
+          "executed_distance_meters": {
+            "type": "number",
+            "title": "Executed Distance Meters"
+          },
+          "picked_parcels": {
+            "type": "integer",
+            "title": "Picked Parcels"
+          },
+          "depot_unloaded_parcels": {
+            "type": "integer",
+            "title": "Depot Unloaded Parcels"
+          },
+          "onboard_parcels": {
+            "type": "integer",
+            "title": "Onboard Parcels"
+          },
+          "started_trips": {
+            "type": "integer",
+            "title": "Started Trips"
+          },
+          "completed_trips": {
+            "type": "integer",
+            "title": "Completed Trips"
+          },
+          "unfinished_trips": {
+            "type": "integer",
+            "title": "Unfinished Trips"
+          },
+          "committed_predicted_leg_seconds": {
+            "type": "number",
+            "title": "Committed Predicted Leg Seconds"
+          },
+          "predicted_executed_travel_seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Predicted Executed Travel Seconds"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "released_tasks",
+          "pickup_completed_tasks",
+          "unpicked_released_tasks",
+          "realized_objective_U_L_T",
+          "on_time_pickup_tasks",
+          "late_pickup_tasks",
+          "pickup_lateness_seconds",
+          "executed_travel_seconds",
+          "executed_distance_meters",
+          "picked_parcels",
+          "depot_unloaded_parcels",
+          "onboard_parcels",
+          "started_trips",
+          "completed_trips",
+          "unfinished_trips",
+          "committed_predicted_leg_seconds",
+          "predicted_executed_travel_seconds"
+        ],
+        "title": "Metrics"
+      },
+      "PositionView": {
+        "properties": {
+          "coordinates": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Coordinates"
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "road_node",
+              "traffic_v2_edge_interpolation"
+            ],
+            "title": "Basis"
+          },
+          "edge_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Edge Id"
+          },
+          "fraction": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fraction"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "coordinates",
+          "basis"
+        ],
+        "title": "PositionView"
+      },
+      "ReplayJob": {
+        "properties": {
+          "replay_id": {
+            "type": "string",
+            "title": "Replay Id"
+          },
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id"
+          },
+          "algorithm": {
+            "type": "string",
+            "enum": [
+              "greedy_fleet_v2",
+              "alns_online_v1"
+            ],
+            "title": "Algorithm"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "preparing",
+              "ready",
+              "failed",
+              "evicted"
+            ],
+            "title": "Status"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "replay_id",
+          "scenario_id",
+          "algorithm",
+          "status"
+        ],
+        "title": "ReplayJob"
+      },
+      "ReplayRequest": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Scenario Id"
+          },
+          "algorithm": {
+            "type": "string",
+            "enum": [
+              "greedy_fleet_v2",
+              "alns_online_v1"
+            ],
+            "title": "Algorithm"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "algorithm"
+        ],
+        "title": "ReplayRequest"
+      },
+      "RouteRequest": {
+        "properties": {
+          "origin_location_id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Origin Location Id"
+          },
+          "destination_location_id": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Destination Location Id"
+          },
+          "departure_datetime": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Departure Datetime"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "origin_location_id",
+          "destination_location_id",
+          "departure_datetime"
+        ],
+        "title": "RouteRequest"
+      },
+      "RunResult": {
+        "properties": {
+          "replay_id": {
+            "type": "string",
+            "title": "Replay Id"
+          },
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id"
+          },
+          "algorithm": {
+            "type": "string",
+            "enum": [
+              "greedy_fleet_v2",
+              "alns_online_v1"
+            ],
+            "title": "Algorithm"
+          },
+          "horizon": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Horizon"
+          },
+          "metrics": {
+            "$ref": "#/components/schemas/Metrics"
+          },
+          "simulated_horizon_seconds": {
+            "type": "number",
+            "title": "Simulated Horizon Seconds"
+          },
+          "runtime_seconds": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Runtime Seconds"
+          },
+          "execution_counts": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Execution Counts"
+          },
+          "provenance": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Provenance"
+          },
+          "operational_sha256": {
+            "type": "string",
+            "title": "Operational Sha256"
+          },
+          "scope": {
+            "type": "string",
+            "const": "verified_final_historical_result",
+            "title": "Scope",
+            "default": "verified_final_historical_result"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "replay_id",
+          "scenario_id",
+          "algorithm",
+          "horizon",
+          "metrics",
+          "simulated_horizon_seconds",
+          "runtime_seconds",
+          "execution_counts",
+          "provenance",
+          "operational_sha256"
+        ],
+        "title": "RunResult"
+      },
+      "ScenarioCatalog": {
+        "properties": {
+          "api_version": {
+            "type": "string",
+            "const": "dashboard-v1",
+            "title": "Api Version",
+            "default": "dashboard-v1"
+          },
+          "scope": {
+            "type": "string",
+            "const": "experiment_catalog_metadata",
+            "title": "Scope",
+            "default": "experiment_catalog_metadata"
+          },
+          "scenarios": {
+            "items": {
+              "$ref": "#/components/schemas/ScenarioInfo"
+            },
+            "type": "array",
+            "title": "Scenarios"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenarios"
+        ],
+        "title": "ScenarioCatalog"
+      },
+      "ScenarioInfo": {
+        "properties": {
+          "scope": {
+            "type": "string",
+            "const": "experiment_catalog_metadata",
+            "title": "Scope",
+            "default": "experiment_catalog_metadata"
+          },
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id"
+          },
+          "task_count": {
+            "type": "integer",
+            "title": "Task Count"
+          },
+          "total_parcels": {
+            "type": "integer",
+            "title": "Total Parcels"
+          },
+          "deadline_minutes": {
+            "type": "integer",
+            "title": "Deadline Minutes"
+          },
+          "demand_seed": {
+            "type": "integer",
+            "title": "Demand Seed"
+          },
+          "traffic_seed": {
+            "type": "integer",
+            "title": "Traffic Seed"
+          },
+          "start_time": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Start Time"
+          },
+          "horizon": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Horizon"
+          },
+          "service_seconds": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Service Seconds"
+          },
+          "shippers": {
+            "items": {
+              "additionalProperties": {
+                "$ref": "#/components/schemas/JsonValue"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Shippers"
+          },
+          "algorithms": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "greedy_fleet_v2",
+                "alns_online_v1"
+              ]
+            },
+            "type": "array",
+            "title": "Algorithms"
+          },
+          "provenance": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Provenance"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "task_count",
+          "total_parcels",
+          "deadline_minutes",
+          "demand_seed",
+          "traffic_seed",
+          "start_time",
+          "horizon",
+          "service_seconds",
+          "shippers",
+          "algorithms",
+          "provenance"
+        ],
+        "title": "ScenarioInfo"
+      },
+      "ShipperView": {
+        "properties": {
+          "shipper_id": {
+            "type": "string",
+            "title": "Shipper Id"
+          },
+          "capacity_parcels": {
+            "type": "integer",
+            "title": "Capacity Parcels"
+          },
+          "current_load_parcels": {
+            "type": "integer",
+            "title": "Current Load Parcels"
+          },
+          "state": {
+            "type": "string",
+            "title": "State"
+          },
+          "current_location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Current Location"
+          },
+          "last_road_node_id": {
+            "type": "integer",
+            "title": "Last Road Node Id"
+          },
+          "active_trip": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Active Trip"
+          },
+          "position": {
+            "$ref": "#/components/schemas/PositionView"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "shipper_id",
+          "capacity_parcels",
+          "current_load_parcels",
+          "state",
+          "current_location",
+          "last_road_node_id",
+          "active_trip",
+          "position"
+        ],
+        "title": "ShipperView"
+      },
+      "Snapshot": {
+        "properties": {
+          "api_version": {
+            "type": "string",
+            "const": "dashboard-v1",
+            "title": "Api Version",
+            "default": "dashboard-v1"
+          },
+          "replay_id": {
+            "type": "string",
+            "title": "Replay Id"
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "elapsed_simulation_seconds": {
+            "type": "number",
+            "title": "Elapsed Simulation Seconds"
+          },
+          "horizon": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Horizon"
+          },
+          "finished": {
+            "type": "boolean",
+            "title": "Finished"
+          },
+          "objective_contract": {
+            "type": "string",
+            "const": "released-fleet-v1",
+            "title": "Objective Contract",
+            "default": "released-fleet-v1"
+          },
+          "tasks": {
+            "items": {
+              "$ref": "#/components/schemas/TaskView"
+            },
+            "type": "array",
+            "title": "Tasks"
+          },
+          "shippers": {
+            "items": {
+              "$ref": "#/components/schemas/ShipperView"
+            },
+            "type": "array",
+            "title": "Shippers"
+          },
+          "trips": {
+            "items": {
+              "$ref": "#/components/schemas/TripView"
+            },
+            "type": "array",
+            "title": "Trips"
+          },
+          "metrics": {
+            "$ref": "#/components/schemas/Metrics"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "replay_id",
+          "at",
+          "elapsed_simulation_seconds",
+          "horizon",
+          "finished",
+          "tasks",
+          "shippers",
+          "trips",
+          "metrics"
+        ],
+        "title": "Snapshot"
+      },
+      "TaskView": {
+        "properties": {
+          "task_id": {
+            "type": "string",
+            "title": "Task Id"
+          },
+          "shop_id": {
+            "type": "string",
+            "title": "Shop Id"
+          },
+          "quantity_parcels": {
+            "type": "integer",
+            "title": "Quantity Parcels"
+          },
+          "release_time": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Release Time"
+          },
+          "ready_time": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Ready Time"
+          },
+          "deadline": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Deadline"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PENDING",
+              "ASSIGNED",
+              "COMPLETED"
+            ],
+            "title": "Status"
+          },
+          "assigned_trip": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Assigned Trip"
+          },
+          "pickup_completed": {
+            "type": "boolean",
+            "title": "Pickup Completed"
+          },
+          "pickup_completed_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pickup Completed At"
+          },
+          "depot_unloaded": {
+            "type": "boolean",
+            "title": "Depot Unloaded"
+          },
+          "depot_unloaded_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Depot Unloaded At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "task_id",
+          "shop_id",
+          "quantity_parcels",
+          "release_time",
+          "ready_time",
+          "deadline",
+          "status",
+          "assigned_trip",
+          "pickup_completed",
+          "pickup_completed_at",
+          "depot_unloaded",
+          "depot_unloaded_at"
+        ],
+        "title": "TaskView"
+      },
+      "TripView": {
+        "properties": {
+          "trip_id": {
+            "type": "string",
+            "title": "Trip Id"
+          },
+          "shipper_id": {
+            "type": "string",
+            "title": "Shipper Id"
+          },
+          "task_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Task Ids"
+          },
+          "stops": {
+            "items": {
+              "additionalProperties": {
+                "$ref": "#/components/schemas/JsonValue"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Stops"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ACTIVE",
+              "COMPLETED",
+              "TRUNCATED_AT_HORIZON"
+            ],
+            "title": "Status"
+          },
+          "submitted_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Submitted At"
+          },
+          "started_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Started At"
+          },
+          "completed_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Completed At"
+          },
+          "depot_arrived_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Depot Arrived At"
+          },
+          "predicted_return_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Predicted Return At"
+          },
+          "predicted_unloaded_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Predicted Unloaded At"
+          },
+          "executed_travel_seconds": {
+            "type": "number",
+            "title": "Executed Travel Seconds"
+          },
+          "executed_distance_meters": {
+            "type": "number",
+            "title": "Executed Distance Meters"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip_id",
+          "shipper_id",
+          "task_ids",
+          "stops",
+          "status",
+          "submitted_at",
+          "started_at",
+          "completed_at",
+          "depot_arrived_at",
+          "predicted_return_at",
+          "predicted_unloaded_at",
+          "executed_travel_seconds",
+          "executed_distance_meters"
+        ],
+        "title": "TripView"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

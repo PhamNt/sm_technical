@@ -1,0 +1,358 @@
+{
+  "baseline_version": "greedy_fleet_v2",
+  "objective_contract": "released-fleet-v1",
+  "scenarios": [
+    {
+      "tasks": 30,
+      "baseline_version": "greedy_fleet_v2",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      },
+      "kpi": {
+        "total_tasks": 30,
+        "released_tasks": 30,
+        "completed_tasks": 30,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 30,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 22370.20514842476,
+        "total_simulated_actual_travel_seconds": 25813.543535999994,
+        "total_travel_distance_m": 116157.28618347175,
+        "committed_predicted_leg_seconds": 22370.205148424764,
+        "number_of_trips": 29,
+        "completed_trips": 29,
+        "unfinished_trips": 0,
+        "waiting_seconds": 5715.351115000001,
+        "picked_quantity": 91,
+        "delivered_quantity": 91,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          25813.543535999994
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "estimated_solution_score_U_L_T": [
+        0,
+        0.0,
+        22388.586405725717
+      ],
+      "runtime": {
+        "planner_seconds": 4.802772399038076,
+        "initialization_seconds": 0.025123300030827522,
+        "engine_advance_seconds": 4.071677998639643,
+        "event_advance_calls": 1103,
+        "total_execution_seconds": 9.033779100049287
+      },
+      "counts": {
+        "planning_calls": 60,
+        "candidate_evaluations": 144,
+        "solution_evaluations": 234,
+        "route_queries": 133,
+        "invalid_plan_submissions": 0
+      },
+      "replay_sha256": "5fb5ede3b5da0f07a144d1fdf6eba183d47d5f1854271f94947d0ed3d1b42b59",
+      "historical_kpi": {
+        "total_tasks": 30,
+        "released_tasks": 30,
+        "completed_tasks": 30,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 30,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 22490.267617307774,
+        "total_simulated_actual_travel_seconds": 25969.301108999996,
+        "total_travel_distance_m": 116715.94554517881,
+        "committed_predicted_leg_seconds": 22490.267617307778,
+        "number_of_trips": 30,
+        "completed_trips": 30,
+        "unfinished_trips": 0,
+        "waiting_seconds": 6902.773385999999,
+        "picked_quantity": 91,
+        "delivered_quantity": 91,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          25969.301108999996
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "historical_runtime": {
+        "planner_seconds": 4.305128598585725,
+        "initialization_seconds": 0.02566989976912737,
+        "engine_advance_seconds": 4.296882302965969,
+        "event_advance_calls": 1117,
+        "total_execution_seconds": 8.76456579985097
+      }
+    },
+    {
+      "tasks": 60,
+      "baseline_version": "greedy_fleet_v2",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      },
+      "kpi": {
+        "total_tasks": 60,
+        "released_tasks": 60,
+        "completed_tasks": 60,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 60,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 41292.48296243967,
+        "total_simulated_actual_travel_seconds": 50777.973318000004,
+        "total_travel_distance_m": 216249.8044856749,
+        "committed_predicted_leg_seconds": 41292.48296243968,
+        "number_of_trips": 47,
+        "completed_trips": 47,
+        "unfinished_trips": 0,
+        "waiting_seconds": 10653.646687999997,
+        "picked_quantity": 173,
+        "delivered_quantity": 173,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          50777.973318000004
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "estimated_solution_score_U_L_T": [
+        0,
+        0.0,
+        41398.87575344895
+      ],
+      "runtime": {
+        "planner_seconds": 7.381501802243292,
+        "initialization_seconds": 0.03068409999832511,
+        "engine_advance_seconds": 8.483474300708622,
+        "event_advance_calls": 2090,
+        "total_execution_seconds": 16.35994890006259
+      },
+      "counts": {
+        "planning_calls": 108,
+        "candidate_evaluations": 370,
+        "solution_evaluations": 501,
+        "route_queries": 277,
+        "invalid_plan_submissions": 0
+      },
+      "replay_sha256": "50b378d022b13a5200ec11875e77c74901caba3882c5ee0d63e0616f1f1367b6",
+      "historical_kpi": {
+        "total_tasks": 60,
+        "released_tasks": 60,
+        "completed_tasks": 60,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 60,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 41689.69090020095,
+        "total_simulated_actual_travel_seconds": 50565.929869,
+        "total_travel_distance_m": 219267.7946935419,
+        "committed_predicted_leg_seconds": 41689.690900200956,
+        "number_of_trips": 48,
+        "completed_trips": 48,
+        "unfinished_trips": 0,
+        "waiting_seconds": 9887.037687999999,
+        "picked_quantity": 173,
+        "delivered_quantity": 173,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          50565.929869
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "historical_runtime": {
+        "planner_seconds": 6.746510800439864,
+        "initialization_seconds": 0.030662699602544308,
+        "engine_advance_seconds": 8.621818802319467,
+        "event_advance_calls": 2133,
+        "total_execution_seconds": 15.863143799826503
+      }
+    },
+    {
+      "tasks": 100,
+      "baseline_version": "greedy_fleet_v2",
+      "traffic": {
+        "traffic_version": "v2",
+        "seed": 7301,
+        "calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+        "implementation": "simulation.traffic_v2.IndependentTrafficV2",
+        "realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+        "source": "Independent synthetic execution world; V2 uses TRAIN-informed assumptions; no empirical accuracy claim"
+      },
+      "kpi": {
+        "total_tasks": 100,
+        "released_tasks": 100,
+        "completed_tasks": 100,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 100,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 49675.29014671568,
+        "total_simulated_actual_travel_seconds": 62069.576342,
+        "total_travel_distance_m": 263372.19106484286,
+        "committed_predicted_leg_seconds": 49675.29014671568,
+        "number_of_trips": 49,
+        "completed_trips": 49,
+        "unfinished_trips": 0,
+        "waiting_seconds": 8951.702235999996,
+        "picked_quantity": 327,
+        "delivered_quantity": 327,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          62069.576342
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "estimated_solution_score_U_L_T": [
+        0,
+        0.0,
+        49586.39566690391
+      ],
+      "runtime": {
+        "planner_seconds": 8.549733900930732,
+        "initialization_seconds": 0.0371862999163568,
+        "engine_advance_seconds": 13.968050608411431,
+        "event_advance_calls": 2669,
+        "total_execution_seconds": 23.51743680005893
+      },
+      "counts": {
+        "planning_calls": 150,
+        "candidate_evaluations": 1259,
+        "solution_evaluations": 1391,
+        "route_queries": 619,
+        "invalid_plan_submissions": 0
+      },
+      "replay_sha256": "9221dd0b18222c02017fa7c54e1725032d5b5bfbe5d35a0784fc775b7741bfdf",
+      "historical_kpi": {
+        "total_tasks": 100,
+        "released_tasks": 100,
+        "completed_tasks": 100,
+        "unreleased_tasks": 0,
+        "released_uncompleted_tasks": 0,
+        "unserved_tasks": 0,
+        "on_time_completed_tasks": 100,
+        "late_completed_tasks": 0,
+        "total_lateness_seconds": 0.0,
+        "total_predicted_travel_seconds": 51471.460071811365,
+        "total_simulated_actual_travel_seconds": 65225.982492,
+        "total_travel_distance_m": 270135.7684785978,
+        "committed_predicted_leg_seconds": 51471.46007181137,
+        "number_of_trips": 49,
+        "completed_trips": 49,
+        "unfinished_trips": 0,
+        "waiting_seconds": 7536.156787,
+        "picked_quantity": 327,
+        "delivered_quantity": 327,
+        "onboard_quantity": 0,
+        "planner_runtime_seconds": null,
+        "objective_lex_U_L_T": [
+          0,
+          0.0,
+          65225.982492
+        ],
+        "comparison_horizon": "2019-03-04T17:00:00-05:00",
+        "finished": true,
+        "travel_accounting": "Executed edges plus elapsed/covered fraction of the active edge at the fixed horizon; committed predicted legs reported separately"
+      },
+      "historical_runtime": {
+        "planner_seconds": 7.80194410122931,
+        "initialization_seconds": 0.0357078998349607,
+        "engine_advance_seconds": 13.894290801137686,
+        "event_advance_calls": 2684,
+        "total_execution_seconds": 22.67503480007872
+      }
+    }
+  ],
+  "input_sha256": {
+    "simulation/domain.py": "3dca5af7eeafd015fe9f3d08fd6cf66e96bda285268b5f7a76ea26e5e3c7569c",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "simulation/scenarios.py": "a00b311102809c2efecc82cce893b9a5446fd663da734dc6958c8c124617d596",
+    "simulation/checks.py": "8e39486cbe1f870f12f72add05659202785397cdb4f5ed7adbe067832c3c7732",
+    "simulation/traffic.py": "dd90bea023f5c3a1a5738c893a928e45da33f5b92af0fd0a1833a8d730f11c31",
+    "simulation/traffic_v2.py": "a3ba3cebfdc854f2fb40a7411d780364d03673108115dc09c05fa6092ffec378",
+    "simulation/calibrate_traffic_v2.py": "f05181028bb2e73cae1e5aa5c1e47470edab3f556523c1b3a74e94d49bf77cb3",
+    "simulation/checks_traffic_v2.py": "ecb5ddd72595fae6ec2de0a9bf8505b426e7937575b6617b86d42b1712dc1880",
+    "backend/routing/service.py": "d462a0eb58b05fd09ca902de104d7dfa164dc84faa03f77d87b45cb732ee847f",
+    "backend/routing/fastest.py": "6b79f56bc582e0c2c04f95d0444b2288f3cd6c983f804225f9d8dced0e041ca7",
+    "config/simulation.json": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe",
+    "config/road.json": "5bd1a9ab45c86092589d80d5f6fc9346c40a564792c0c7a3b64a70ed56c028bb",
+    "config/traffic_v2.json": "d755030ea4b3c557082d2795e293cff165b69943d359e24282cc71ce01c5d921",
+    "data/road/manhattan_working.graphml": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "data/scenarios/logistics_scenarios.json": "e09620e3517c8de438944f33a823c475d279496c7e836b37c5046c2e5fa42646",
+    "data/scenarios/default_locations.json": "3d34b533a93c1f03800bd6e50391ba3e23bf7ea0dd43612bd9e420cecc2a98b6",
+    "data/scenarios/simulation_checks.json": "6f70ff8b43a0f53795a1f73a9f8a6f352dadb7e577674f252755fd2d5db69338",
+    "data/simulation/traffic_v2/calibration.json": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+    "data/simulation/traffic_v2/checks.json": "53b400169d32335ca4ddbc23386d5d8ccc7a8994658979dd01ee47e03ec3eaa5",
+    "data/uber_movement/phase3d/edge_features.parquet": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "data/uber_movement/phase3d/observations.parquet": "e1493f21f1dfaad91dfaa714cd2431f32599464146487ae47a8ee81814b7b745",
+    "data/uber_movement/phase3d/mapping.parquet": "163118a26c93e41e2870ea05fe1d69a81081b50141fbd77e95813e2940fd572e",
+    "data/uber_movement/phase3d/metadata.json": "68eae6b65a9b7955febb383aa0471dac4989feef904905d6b3a59c4acfac25bc",
+    "ml/artifacts/edge_speed_lightgbm.txt": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+    "ml/artifacts/edge_speed_metadata.json": "e7795dd3aefeec1952575ce2947e40229604abb06f0252302c31562016bd1b03",
+    "ml/artifacts/edge_speed_metrics.json": "f6e9e31cccb0aba8eaf03cd3fda08dbdcb79c94f9c3c9db5cef0a424164a0364",
+    "simulation/greedy.py": "c3493c1081a8f7d39baffd5005e0ea013f92186245b5fc6a841e8cca9f7ac60f",
+    "simulation/run_greedy.py": "7e6668389cba764bfc886bf2af5cfd9484fb27c5c90322fe7a5682dfff78a65a",
+    "data/simulation/greedy/load_100_v2.json": "4444d56b4c5c1682adb3fde194b64b86afacba3255f47ae62928842e44a8409d",
+    "data/simulation/greedy/load_30_v2.json": "c36a3d106f03f6145c0fa7a27cfdffaf560144b813c5fd9cb9e38db4d6b4cbc6",
+    "data/simulation/greedy/load_60_v2.json": "10bb845601213810b7f2c7ada400307d785bc294a46d65e258879c8de7b5621e",
+    "data/simulation/greedy/summary_v2.json": "82107005318d254eb390e5b7958e4902189a24f6f543f88446b32fb3fc9abb7e"
+  },
+  "code_sha256": {
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "simulation/greedy_fleet.py": "07cabe13ae9265c2362d43d931dd143bbd806c6bafde9e5795eb01c75b03b08f",
+    "simulation/run_greedy_fleet.py": "e40916f37c8d5e3390280157f13def361299fec1c1db5a3e80cf049c277ef0c2",
+    "config/dispatch_contract.json": "58a82c3e734264aec44e706f4827003140d2540eb6abaf17e3f90a12032285a2",
+    "config/dispatch_experiments.json": "ca20ad57463c90addfd374c73317effcbb32e4c0dd5554e610a8b38542586394"
+  },
+  "protected_and_historical_unchanged": true,
+  "shared_initialization_seconds": 0.22649149969220161,
+  "suite_seconds_including_replays": 99.46508769970387,
+  "artifact_sha256": {
+    "load_30_v2.json": "954a5a5f913e6f13346c71a9f3c0a01fdd30b62db8fd174250dcf2a8ccb53a65",
+    "load_60_v2.json": "1acc375d48f4ce42659f22aca357021f2ef7121aedd968881a3b5a2a6906b670",
+    "load_100_v2.json": "20b866879941975822c4b57d32eac69edf9c215a7d4cfe1729baf99673c6c1cc"
+  }
+}

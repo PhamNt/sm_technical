@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "rows": 71722,
+  "source_audit": {
+    "greedy": {
+      "completed": 35751,
+      "late": 16603,
+      "false_on_time": 2691,
+      "unpicked": 249
+    },
+    "alns": {
+      "completed": 35971,
+      "late": 14432,
+      "false_on_time": 2535,
+      "unpicked": 29
+    }
+  },
+  "checks": {
+    "phase9_source_counts_match": true,
+    "all_300_pair_hashes_match": true,
+    "unique_selected_task_rows": true,
+    "prediction_decision_trip_stop_event_outcome_joins": true,
+    "all_selected_tasks_released_by_decision": true,
+    "unpicked_excluded_not_labeled_late": true,
+    "overdue_separated_from_early_warning": true,
+    "no_future_traffic_or_production_execution": true,
+    "baseline_inputs_observable_allowlist_only": true,
+    "scenario_total_workload_not_a_feature": true,
+    "all_fits_train_early_warning_only": true,
+    "split_demand_traffic_axes_disjoint": true,
+    "paired_policies_and_task_lineages_stay_together": true,
+    "historical_development_not_unseen_final_test": true,
+    "parquet_roundtrip_exact": true,
+    "protected_inputs_unchanged": true
+  },
+  "protected_files_checked": 454,
+  "output_sha256": {
+    "baseline_results.json": "5d6673128c83c8dcd51915617ab8b09c722afbd8cb5412e7fa52ecc202335205",
+    "dataset.parquet": "34ccb9e7886e04d961623b52be70add948eb859181a11bba7715cdd141a233c3",
+    "diagnostics.json": "275952b7a44d8787a22db4e4e3785a8ce9f7eee9a3aaa0fca13ba2e946dbb114",
+    "schema.json": "b0919f9e007537f1921c82bed2c27335babdd9662725781cb2f7f9df88246515",
+    "split_manifest.json": "81b34b3815bc447a5e4c7a7e69492e7d7ffabc4dfeea598671d45ec26a957909"
+  },
+  "research_code_sha256": "468d5600ca725e19e00850d6ed1a800075de74fa36f622874d55b121c43cabc8",
+  "scope": "Dataset integrity and baseline development diagnostics; no new benchmark, late-risk complex model or optimization integration"
+}

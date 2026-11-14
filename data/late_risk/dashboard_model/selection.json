@@ -1,0 +1,127 @@
+{
+  "selected_model": "catboost",
+  "selection_split": "VAL only",
+  "rule": {
+    "configuration_selection": "Lowest overall VAL early-warning Brier, tie by declared config order; no TEST access",
+    "reference": "group_residual, also compare slack_calibrated",
+    "minimum_val_brier_improvement": 0.001,
+    "maximum_algorithm_val_brier_regression": 0.002,
+    "maximum_near_deadline_val_brier_regression": 0.005,
+    "maximum_val_ece10_regression": 0.01,
+    "maximum_single_row_p95_ms": 20.0,
+    "near_best_brier_tolerance": 0.0005,
+    "near_best_preference": [
+      "slack_calibrated",
+      "group_residual",
+      "logistic_regression",
+      "spline_logistic",
+      "catboost"
+    ],
+    "fallback": "Keep group residual if no model passes meaningful-improvement/calibration/robustness/cost gates",
+    "validation_calibration_policy": "No additional VAL-fitted calibrator: VAL is reserved for model/iteration selection. Frozen slack isotonic is TRAIN fitted; LR/GAM/CatBoost raw probabilities are evaluated for calibration."
+  },
+  "family_decisions": {
+    "slack_calibrated": {
+      "eligible_over_group_baseline": false,
+      "rejection_reasons": [
+        "insufficient_brier_improvement",
+        "algorithm_regression:greedy",
+        "algorithm_regression:alns",
+        "near_deadline_regression_or_unavailable"
+      ],
+      "val_brier": 0.06235629792777236,
+      "val_ece10": 0.029716946864006725
+    },
+    "group_residual": {
+      "eligible_over_group_baseline": false,
+      "rejection_reasons": [
+        "insufficient_brier_improvement"
+      ],
+      "val_brier": 0.05544776280876619,
+      "val_ece10": 0.03234502566895241
+    },
+    "logistic_regression": {
+      "eligible_over_group_baseline": true,
+      "rejection_reasons": [],
+      "val_brier": 0.053779998103209256,
+      "val_ece10": 0.021324160062351365
+    },
+    "spline_logistic": {
+      "eligible_over_group_baseline": true,
+      "rejection_reasons": [],
+      "val_brier": 0.05368697835754286,
+      "val_ece10": 0.025158095593116422
+    },
+    "catboost": {
+      "eligible_over_group_baseline": true,
+      "rejection_reasons": [],
+      "val_brier": 0.0516215367514507,
+      "val_ece10": 0.02617337441657547
+    }
+  },
+  "test_used_for_selection": false,
+  "intended_use": "Committed selected-trip early-warning Dashboard only; not ALNS/candidate ranking",
+  "family_configuration_winners": {
+    "logistic_regression": 0,
+    "spline_logistic": 1,
+    "catboost": 0
+  },
+  "latency_and_size": {
+    "slack_calibrated": {
+      "single_row_ms": {
+        "p50": 0.06305007264018059,
+        "p95": 0.07493000011891127,
+        "max": 0.07720012217760086
+      },
+      "batch_rows": 256,
+      "batch_ms_p50": 0.031999778002500534,
+      "serialized_family_bytes": 2058,
+      "scope": "Warm in-process model only; includes DataFrame/model prediction, excludes joblib load and API overhead; descriptive single host"
+    },
+    "group_residual": {
+      "single_row_ms": {
+        "p50": 0.49385009333491325,
+        "p95": 0.5575797986239195,
+        "max": 0.5883998237550259
+      },
+      "batch_rows": 256,
+      "batch_ms_p50": 1.0400000028312206,
+      "serialized_family_bytes": 314452,
+      "scope": "Warm in-process model only; includes DataFrame/model prediction, excludes joblib load and API overhead; descriptive single host"
+    },
+    "logistic_regression": {
+      "single_row_ms": {
+        "p50": 0.7179002277553082,
+        "p95": 0.7688948418945074,
+        "max": 0.7724002934992313
+      },
+      "batch_rows": 256,
+      "batch_ms_p50": 0.7258998230099678,
+      "serialized_family_bytes": 1985,
+      "scope": "Warm in-process model only; includes DataFrame/model prediction, excludes joblib load and API overhead; descriptive single host"
+    },
+    "spline_logistic": {
+      "single_row_ms": {
+        "p50": 6.046400172635913,
+        "p95": 7.297784858383238,
+        "max": 7.356500253081322
+      },
+      "batch_rows": 256,
+      "batch_ms_p50": 6.011199671775103,
+      "serialized_family_bytes": 5648,
+      "scope": "Warm in-process model only; includes DataFrame/model prediction, excludes joblib load and API overhead; descriptive single host"
+    },
+    "catboost": {
+      "single_row_ms": {
+        "p50": 0.4876498132944107,
+        "p95": 0.5776999751105905,
+        "max": 0.8040000684559345
+      },
+      "batch_rows": 256,
+      "batch_ms_p50": 0.4388000816106796,
+      "serialized_family_bytes": 65550,
+      "scope": "Warm in-process model only; includes DataFrame/model prediction, excludes joblib load and API overhead; descriptive single host"
+    }
+  },
+  "training_protocol_sha256": "5eb4beb21df740ad04a224410b9c8bd9067e903a4b6d97423e6af22ec2c0498a"
+}

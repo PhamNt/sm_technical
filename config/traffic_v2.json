@@ -1,0 +1,19 @@
+{
+  "version": "traffic-v2.0",
+  "quantile_probabilities": [0.001, 0.01, 0.05, 0.1, 0.25, 0.5, 0.75, 0.9, 0.95, 0.99, 0.999],
+  "min_profile_observations": 30,
+  "min_profile_edges": 5,
+  "min_correlation_observations": 200,
+  "min_correlation_edges": 10,
+  "min_adjacent_hour_pairs": 100,
+  "persistent_fraction_bounds": [0.0, 0.95],
+  "hourly_residual_rho_bounds": [0.0, 0.95],
+  "kernel_hours": 48,
+  "knot_cache_size": 32768,
+  "evaluation_seeds": [7301, 7302, 7303, 7304, 7305],
+  "default_evaluation_seed": 7301,
+  "profile_clock": "America/New_York",
+  "knots": "UTC absolute-hour centers; linear speed interpolation between knots",
+  "tails": "Probability quantile interpolation saturates at TRAIN p0.1 and p99.9; no fitted 15-minute shocks",
+  "missing_class_policy": "Explicit V1 reference-speed prior scaled by global TRAIN day-type/hour quantile profiles; not observed class labels"
+}

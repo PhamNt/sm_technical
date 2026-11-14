@@ -1,0 +1,124 @@
+{
+  "status": "AUDITED_NOT_INTEGRATED",
+  "sources": {
+    "docs/technical_research_review_vi.md": "b8cd560812f960e1806d1d0d1abfe45c63570d3b9fb6e7a751dd0fc223a4085e",
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/greedy_fleet.py": "07cabe13ae9265c2362d43d931dd143bbd806c6bafde9e5795eb01c75b03b08f",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "backend/routing/service.py": "d462a0eb58b05fd09ca902de104d7dfa164dc84faa03f77d87b45cb732ee847f",
+    "ml/edge_speed.py": "d018b8c83ae52fe0134ad0f8fade2755233022c1a39cab322e602669a794ea46",
+    "research/late_risk_step1.py": "468d5600ca725e19e00850d6ed1a800075de74fa36f622874d55b121c43cabc8",
+    "research/test_late_risk_step1.py": "9eaa8290d2fd12333301f607516b3e66d993bf2b9065c150cf372cc3c3c6cc12"
+  },
+  "features_available_for_every_valid_candidate": [
+    {
+      "feature": "predicted_slack_seconds",
+      "from": "SolutionScore.schedules.pickups + ctx.tasks.deadline",
+      "recompute": "Every affected task after evaluation"
+    },
+    {
+      "feature": "stop_position/trip_stop_count",
+      "from": "ScheduledTrip.plan.stops",
+      "recompute": "After insertion/removal/reordering"
+    },
+    {
+      "feature": "trip_predicted_travel_seconds",
+      "from": "ScheduledTrip.travel = sum(legs), including depot return",
+      "recompute": "After schedule changes; current ctx.now route snapshot"
+    },
+    {
+      "feature": "trip_predicted_waiting_seconds",
+      "from": "ScheduledTrip.waiting",
+      "recompute": "After changed ready groups, ordering or start"
+    },
+    {
+      "feature": "visible_pending_task_count/parcels",
+      "from": "ctx.tasks filtered PENDING and unassigned",
+      "recompute": "Freeze per observation, do not count unreleased scenario tasks or subtract speculative reservations"
+    },
+    {
+      "feature": "quantity/capacity/service/ready/deadline",
+      "from": "ctx.tasks + ctx.shippers + known service rules",
+      "recompute": "For candidate assignment and stop grouping"
+    }
+  ],
+  "only_after_selection_or_execution": [
+    "Engine trip_id/assigned_trip as committed identifiers; use temporary candidate identity only for cache/audit",
+    "actual pickup/arrival/service completion, realized future travel and final U/L/T: labels only, forbidden features"
+  ],
+  "needs_new_instrumentation_not_new_future_information": [
+    "Full observation cutoff/event-order ID and evaluator commitment identity",
+    "Complete candidate plans plus per-task feature values and valid schedule identity",
+    "Route edge/OOD aggregates: obtainable through predicted RoutingService but SolutionEvaluator.route_seconds caches only total seconds; add a future adapter/cache if approved",
+    "Logging candidate support/fallback flags and inference cost; no runtime integration in Step 2"
+  ],
+  "route_uncertainty_proxies": {
+    "step1_available": false,
+    "reason": "Step 1 stores no edge-level OOD/route aggregates; no safe estimate of incremental value can be computed from this dataset alone.",
+    "possible_future_source": "PlanningAPI.estimate_route returns predicted selected_edges/support_warning_summary; aggregate at ctx.now without V2 queries",
+    "limitations": "OOD flags are support diagnostics, not calibrated ETA variance or probability"
+  },
+  "changes_requiring_full_re_evaluation": [
+    "Changing stop order changes cumulative ETA, service and waiting for downstream tasks",
+    "Changing a task's shipper changes capacity/start/preceding committed-trip availability",
+    "Moving/adding tentative trips changes same-shipper sequential starts and subsequent schedules",
+    "Recompute from a fresh shared evaluator result; never reuse selected-plan outcome or cached features under stale plan identity"
+  ],
+  "scope_mismatch": {
+    "training": "Idle empty depot shipper, first trip starts now, immutable after submission",
+    "alns_candidates": "May include later tentative trips, busy-shipper forecasts, unserved pool and changing assignment/order",
+    "restriction_recommended": "Initially score only valid due-now trips for idle empty depot shippers; future tentative trips return unsupported_scope, not a fabricated calibrated probability",
+    "selected_vs_candidate": "Availability of features does not establish conditional-probability transport to candidates. No counterfactual labels are present."
+  },
+  "minimal_proposed_interface": {
+    "name": "score_risk(observable_context, validated_solution, risk_version) -> task_scores",
+    "input_context": [
+      "observation_cutoff",
+      "released task attributes",
+      "shipper states/capacities",
+      "known immutable commitments"
+    ],
+    "input_candidate": [
+      "canonical plan identity",
+      "ScheduledTrip start/plan/legs/pickups/waiting/quantity/unloaded",
+      "graph/model/snapshot identities for reproducibility"
+    ],
+    "output_per_task": [
+      "task_id",
+      "candidate_id",
+      "probability or null",
+      "support/fallback flags",
+      "unsupported_scope reason",
+      "risk_version"
+    ],
+    "rules": [
+      "Read-only pure scoring; no Engine/Traffic object",
+      "Reject stale/invalid/unreleased inputs",
+      "No changes to commitments, evaluator objective U/L/T or feasibility",
+      "Risk predicts per-task deadline exceedance, not expected lateness seconds or whole-plan failure probability",
+      "Cache by observable context + entire canonical plan/start/snapshot + risk version, not just task/shipper",
+      "Hash model/feature schema, deterministic grouping, count inference calls and latency separately"
+    ],
+    "implementation_status": "Proposal only; no production interface created"
+  },
+  "next_evidence_needed": [
+    "Small prespecified sample of immediate valid alternative trips, including rejected candidates, with feature support audit",
+    "If candidate outcome calibration is claimed, bounded counterfactual branches from the exact same predecision state under the same traffic world",
+    "Choose candidates without future traffic, never attach the selected plan's label to an alternative",
+    "Keep branches with their source scenario/seed/state group and distinguish pairwise candidate ranking from deployment benefit",
+    "Do not mass-generate branches or optimize dispatch in this step"
+  ],
+  "scientific_decision": "CONDITIONAL GO for bounded candidate applicability/label study; no evidence yet mandates complex Late Risk ML or production scoring",
+  "provenance": {
+    "research_code_sha256": "1e2c886e02679ed18421a9ea1e5ea1ccbf6c71e1380265781764cdec63f17211",
+    "step1_artifact_sha256": {
+      "baseline_results.json": "5d6673128c83c8dcd51915617ab8b09c722afbd8cb5412e7fa52ecc202335205",
+      "dataset.parquet": "34ccb9e7886e04d961623b52be70add948eb859181a11bba7715cdd141a233c3",
+      "diagnostics.json": "275952b7a44d8787a22db4e4e3785a8ce9f7eee9a3aaa0fca13ba2e946dbb114",
+      "schema.json": "b0919f9e007537f1921c82bed2c27335babdd9662725781cb2f7f9df88246515",
+      "split_manifest.json": "81b34b3815bc447a5e4c7a7e69492e7d7ffabc4dfeea598671d45ec26a957909",
+      "verification.json": "5bba2ed5dcfe75d0db3752eb621e5c2a43c71808d5fc7299135f4ca300889811"
+    }
+  }
+}

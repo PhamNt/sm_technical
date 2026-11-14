@@ -1,0 +1,29 @@
+{
+  "scenario_seed": 5100,
+  "traffic_seed": 7301,
+  "day": "2019-03-04",
+  "start_hour": 8,
+  "horizon_hour": 17,
+  "task_counts": [30, 60, 100],
+  "shipper_count": 4,
+  "capacity": 10,
+  "quantity_range": [1, 5],
+  "release_window_seconds": 21600,
+  "ready_delay_seconds": [0, 1200],
+  "deadline_after_ready_seconds": [2700, 5400],
+  "service": {"pickup_base_seconds": 60, "pickup_per_parcel_seconds": 15, "unload_base_seconds": 120, "unload_per_parcel_seconds": 5},
+  "traffic": {
+    "source": "Explicit synthetic simulation assumptions; no observed traffic claims, no LightGBM outputs and no Uber VAL/TEST calibration",
+    "rationale": "Transparent reference speeds: arterial roads faster than local roads, with independent spatial and temporal variation. Values are illustrative, not legal speed limits or measured Manhattan speeds.",
+    "reference_speed_kmh": {"motorway": 55, "motorway_link": 30, "trunk": 45, "trunk_link": 28, "primary": 28, "primary_link": 22, "secondary": 25, "secondary_link": 20, "tertiary": 22, "tertiary_link": 18, "residential": 18, "unclassified": 18, "living_street": 10},
+    "bucket_seconds": 900,
+    "zone_multiplier": [0.9, 1.1],
+    "edge_multiplier": [0.85, 1.15],
+    "bucket_multiplier": [0.8, 1.2],
+    "weekday_peak_hours": [7, 8, 9, 16, 17, 18],
+    "peak_multiplier": 0.65,
+    "overnight_multiplier": 1.1,
+    "minimum_speed_mps": 0.5,
+    "maximum_speed_mps": 30
+  }
+}

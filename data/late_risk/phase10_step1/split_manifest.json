@@ -1,0 +1,2470 @@
+{
+  "status": "PASS",
+  "purpose": "Historical development only, not untouched final evaluation",
+  "blocks_fixed_before_baseline_evaluation": {
+    "train": {
+      "demand": [
+        11001,
+        11002,
+        11003
+      ],
+      "traffic": [
+        7301,
+        7302,
+        7303
+      ]
+    },
+    "val": {
+      "demand": [
+        11004
+      ],
+      "traffic": [
+        7304
+      ]
+    },
+    "test": {
+      "demand": [
+        11005
+      ],
+      "traffic": [
+        7305
+      ]
+    }
+  },
+  "cross_blocks": "Excluded from fitting, calibration and held-out metrics; retained in descriptive analysis only.",
+  "case_counts": {
+    "train": 108,
+    "excluded_cross_block": 168,
+    "val": 12,
+    "test": 12
+  },
+  "row_counts": {
+    "excluded_cross_block": 40182,
+    "test": 2866,
+    "train": 25796,
+    "val": 2878
+  },
+  "early_warning_row_counts": {
+    "excluded_cross_block": 31399,
+    "test": 2238,
+    "train": 19704,
+    "val": 2279
+  },
+  "cases": [
+    {
+      "case_id": "n60_d15_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d15_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "val"
+    },
+    {
+      "case_id": "n60_d15_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d15_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 15,
+      "split": "test"
+    },
+    {
+      "case_id": "n60_d30_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d30_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "val"
+    },
+    {
+      "case_id": "n60_d30_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d30_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 30,
+      "split": "test"
+    },
+    {
+      "case_id": "n60_d60_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n60_d60_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "val"
+    },
+    {
+      "case_id": "n60_d60_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n60_d60_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 60,
+      "deadline_minutes": 60,
+      "split": "test"
+    },
+    {
+      "case_id": "n100_d15_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d15_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "val"
+    },
+    {
+      "case_id": "n100_d15_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d15_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 15,
+      "split": "test"
+    },
+    {
+      "case_id": "n100_d30_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d30_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "val"
+    },
+    {
+      "case_id": "n100_d30_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d30_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 30,
+      "split": "test"
+    },
+    {
+      "case_id": "n100_d60_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n100_d60_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "val"
+    },
+    {
+      "case_id": "n100_d60_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n100_d60_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 100,
+      "deadline_minutes": 60,
+      "split": "test"
+    },
+    {
+      "case_id": "n140_d15_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d15_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "val"
+    },
+    {
+      "case_id": "n140_d15_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d15_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 15,
+      "split": "test"
+    },
+    {
+      "case_id": "n140_d30_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d30_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "val"
+    },
+    {
+      "case_id": "n140_d30_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d30_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 30,
+      "split": "test"
+    },
+    {
+      "case_id": "n140_d60_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n140_d60_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "val"
+    },
+    {
+      "case_id": "n140_d60_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n140_d60_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 140,
+      "deadline_minutes": 60,
+      "split": "test"
+    },
+    {
+      "case_id": "n180_d15_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d15_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "val"
+    },
+    {
+      "case_id": "n180_d15_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d15_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 15,
+      "split": "test"
+    },
+    {
+      "case_id": "n180_d30_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d30_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "val"
+    },
+    {
+      "case_id": "n180_d30_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d30_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 30,
+      "split": "test"
+    },
+    {
+      "case_id": "n180_d60_g11001_t7301",
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11001_t7302",
+      "demand_seed": 11001,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11001_t7303",
+      "demand_seed": 11001,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11001_t7304",
+      "demand_seed": 11001,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11001_t7305",
+      "demand_seed": 11001,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11002_t7301",
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11002_t7302",
+      "demand_seed": 11002,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11002_t7303",
+      "demand_seed": 11002,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11002_t7304",
+      "demand_seed": 11002,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11002_t7305",
+      "demand_seed": 11002,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11003_t7301",
+      "demand_seed": 11003,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11003_t7302",
+      "demand_seed": 11003,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11003_t7303",
+      "demand_seed": 11003,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "train"
+    },
+    {
+      "case_id": "n180_d60_g11003_t7304",
+      "demand_seed": 11003,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11003_t7305",
+      "demand_seed": 11003,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11004_t7301",
+      "demand_seed": 11004,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11004_t7302",
+      "demand_seed": 11004,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11004_t7303",
+      "demand_seed": 11004,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11004_t7304",
+      "demand_seed": 11004,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "val"
+    },
+    {
+      "case_id": "n180_d60_g11004_t7305",
+      "demand_seed": 11004,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11005_t7301",
+      "demand_seed": 11005,
+      "traffic_seed": 7301,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11005_t7302",
+      "demand_seed": 11005,
+      "traffic_seed": 7302,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11005_t7303",
+      "demand_seed": 11005,
+      "traffic_seed": 7303,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11005_t7304",
+      "demand_seed": 11005,
+      "traffic_seed": 7304,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "excluded_cross_block"
+    },
+    {
+      "case_id": "n180_d60_g11005_t7305",
+      "demand_seed": 11005,
+      "traffic_seed": 7305,
+      "workload_n": 180,
+      "deadline_minutes": 60,
+      "split": "test"
+    }
+  ],
+  "dependence": [
+    "Both algorithms of a case stay together",
+    "All shared task prefixes and deadline variants stay with demand family",
+    "Traffic seed denotes a shared absolute-time world",
+    "Tasks at the same stop share completion",
+    "Rows are not IID"
+  ],
+  "limitations": [
+    "Only five demand seeds and five traffic seeds",
+    "VAL and TEST each have one demand/traffic seed pair and 12 correlated design cells",
+    "No independent-case significance or confidence claims",
+    "Previously inspected 300 cases cannot become an unseen final test",
+    "Future confirmation requires new locked demand and traffic families",
+    "Demand-only holdout would retain shared traffic; traffic-only holdout would retain shared demand. Neither is joint generalization."
+  ]
+}

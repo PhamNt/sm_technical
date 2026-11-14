@@ -1,0 +1,1 @@
+{"source_url": "https://api.openstreetmap.org/api/0.6/node/42443677/history.json", "response_sha256": "b1551728d1f14b74c0a2c515da987907f28a1a4c68e76de49906df64da38fb04", "window": ["2019-03-01T00:00:00Z", "2019-03-12T00:00:00Z"], "elements": [{"id": 42443677, "lat": 40.7475038, "lon": -74.0077312, "timestamp": "2009-08-21T10:59:55Z", "version": 5}]}

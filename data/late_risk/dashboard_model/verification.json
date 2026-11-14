@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "selected_model": "catboost",
+  "rows": {
+    "original_dataset": 71722,
+    "early_warning": 55620,
+    "train": 19704,
+    "val": 2279,
+    "test": 2238
+  },
+  "checks": {
+    "observable_allowlist_only": true,
+    "early_warning_label_verified": true,
+    "group_split_axes_disjoint": true,
+    "preprocessing_and_estimators_train_only": true,
+    "calibration_no_test_fit": true,
+    "selection_frozen_before_test": true,
+    "frozen_baseline_metrics_reproduced": true,
+    "all_five_families_serialization_exact": true,
+    "all_five_families_predictions_deterministic": true,
+    "production_and_prior_artifacts_unchanged": true,
+    "no_simulation_or_API_or_web_change": true
+  },
+  "fresh_seed_confirmation": "NOT_RUN; concrete bounded plan in training_protocol.json",
+  "output_sha256": {
+    "feature_schema.json": "2a242ff99de6e34ca3ae2d6b10b72c4e3747f58574113a90fd4eb8044b35ca8d",
+    "metrics.json": "026a0df06da2eb8950c38662327e505c84f5c9866efd3deba9fee98b2b686ae9",
+    "model_bundle.joblib": "8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+    "preprocessing.json": "d9e30847da5a52e580ce221ef7d5a3b0b94985bd801b48e71f23bac7618dc056",
+    "provenance.json": "b942e88575839f32edaa68f2aa9a446c54a6cc016371295df3ba48910ea97834",
+    "selection.json": "83dbde0f358594c3be1cdc07141ab61bd9c40842ed9641e80edccdffd7102e43",
+    "training_protocol.json": "5eb4beb21df740ad04a224410b9c8bd9067e903a4b6d97423e6af22ec2c0498a"
+  },
+  "step2_started": false
+}

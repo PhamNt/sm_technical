@@ -1,0 +1,131 @@
+{
+  "feature_order": [
+    "predicted_slack_seconds",
+    "stop_position",
+    "trip_stop_count",
+    "trip_predicted_travel_seconds",
+    "trip_predicted_waiting_seconds",
+    "task_quantity",
+    "trip_total_parcels"
+  ],
+  "definitions": {
+    "predicted_slack_seconds": {
+      "dtype": "float64",
+      "role": "observable_feature",
+      "definition": "deadline minus predicted pickup completion, seconds; zero means predicted on time.",
+      "source": "deadline - predicted_pickup_completion",
+      "available_at_decision": true
+    },
+    "stop_position": {
+      "dtype": "int64",
+      "role": "observable_feature",
+      "definition": "One-based position in committed pickup stops; depot excluded.",
+      "source": "decision.stops ordering",
+      "available_at_decision": true
+    },
+    "trip_stop_count": {
+      "dtype": "int64",
+      "role": "observable_feature",
+      "definition": "Number of committed pickup stops, not distinct shops.",
+      "source": "len(decision.stops)",
+      "available_at_decision": true
+    },
+    "trip_predicted_travel_seconds": {
+      "dtype": "float64",
+      "role": "observable_feature",
+      "definition": "Original whole-trip travel forecast including return; not actual travel or distance.",
+      "source": "decision.predicted_travel_seconds",
+      "available_at_decision": true
+    },
+    "trip_predicted_waiting_seconds": {
+      "dtype": "float64",
+      "role": "observable_feature",
+      "definition": "Original whole-trip forecast waiting time, seconds.",
+      "source": "decision.predicted_waiting_seconds",
+      "available_at_decision": true
+    },
+    "task_quantity": {
+      "dtype": "int64",
+      "role": "observable_feature",
+      "definition": "Number of parcels in this indivisible task.",
+      "source": "scenario task.quantity",
+      "available_at_decision": true
+    },
+    "trip_total_parcels": {
+      "dtype": "int64",
+      "role": "observable_feature",
+      "definition": "Sum of parcels over the entire committed trip.",
+      "source": "decision.quantity; verified by task sums",
+      "available_at_decision": true
+    }
+  },
+  "required_numeric_inputs": [
+    "predicted_slack_seconds",
+    "stop_position",
+    "trip_stop_count",
+    "trip_predicted_travel_seconds",
+    "trip_predicted_waiting_seconds",
+    "task_quantity",
+    "trip_total_parcels"
+  ],
+  "strict_input_validation": "Exactly these seven fields, finite values; positive integer counts, stop_position<=trip_stop_count<=trip_total_parcels and task_quantity<=trip_total_parcels; nonnegative travel/waiting",
+  "scope_metadata_for_future_API_not_model_inputs": [
+    "task_id",
+    "committed_trip_id",
+    "shipper_id",
+    "decision_time",
+    "deadline",
+    "predicted_pickup_completion"
+  ],
+  "required_scope_checks_before_dashboard_scoring": [
+    "Task belongs to a committed trip at original decision",
+    "decision_time < deadline",
+    "slack = deadline - original predicted pickup completion, not elapsed/current-clock slack",
+    "No recomputation using future observed execution"
+  ],
+  "out_of_support": "Report TRAIN range/group fallback flags; no claim of calibrated probability outside selected-trip development distribution",
+  "train_ranges": {
+    "predicted_slack_seconds": [
+      -1838.184743,
+      3525.0
+    ],
+    "stop_position": [
+      1.0,
+      8.0
+    ],
+    "trip_stop_count": [
+      1.0,
+      8.0
+    ],
+    "trip_predicted_travel_seconds": [
+      332.29720263176495,
+      3032.792356238413
+    ],
+    "trip_predicted_waiting_seconds": [
+      0.0,
+      969.2697
+    ],
+    "task_quantity": [
+      1.0,
+      5.0
+    ],
+    "trip_total_parcels": [
+      1.0,
+      10.0
+    ]
+  },
+  "forbidden_features": [
+    "actual",
+    "outcome",
+    "forecast_error",
+    "seed",
+    "case_id",
+    "algorithm",
+    "workload_n",
+    "shop_id",
+    "shipper_id",
+    "trip_id",
+    "task_id"
+  ],
+  "no_API_integration": true
+}

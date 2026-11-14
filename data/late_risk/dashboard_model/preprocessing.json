@@ -1,0 +1,160 @@
+{
+  "slack_calibrated": {
+    "kind": "slack_knots",
+    "fit_split": "TRAIN only",
+    "feature_order": [
+      "predicted_slack_seconds",
+      "stop_position",
+      "trip_stop_count",
+      "trip_predicted_travel_seconds",
+      "trip_predicted_waiting_seconds",
+      "task_quantity",
+      "trip_total_parcels"
+    ],
+    "definition": "Frozen Step 1 TRAIN monotone slack knots"
+  },
+  "group_residual": {
+    "kind": "group_residual",
+    "fit_split": "TRAIN only",
+    "feature_order": [
+      "predicted_slack_seconds",
+      "stop_position",
+      "trip_stop_count",
+      "trip_predicted_travel_seconds",
+      "trip_predicted_waiting_seconds",
+      "task_quantity",
+      "trip_total_parcels"
+    ],
+    "definition": "Frozen TRAIN group residual ECDF, minimum 200 rows; sparse/unseen group global fallback"
+  },
+  "logistic_regression": {
+    "kind": "sklearn_pipeline",
+    "fit_split": "TRAIN only",
+    "feature_order": [
+      "predicted_slack_seconds",
+      "stop_position",
+      "trip_stop_count",
+      "trip_predicted_travel_seconds",
+      "trip_predicted_waiting_seconds",
+      "task_quantity",
+      "trip_total_parcels"
+    ],
+    "median_imputer": [
+      765.0,
+      2.0,
+      3.0,
+      1175.7952294297527,
+      0.0,
+      3.0,
+      9.0
+    ],
+    "scaler_mean": [
+      1056.8030621377386,
+      1.8555623223710922,
+      2.6416971173365815,
+      1200.7859619109568,
+      87.0803011538774,
+      2.8194782785221273,
+      7.649918798213561
+    ],
+    "scaler_scale": [
+      1210.2300719104292,
+      1.0088657532461318,
+      1.2094914434530943,
+      439.53205163076194,
+      193.21969126948645,
+      1.3414078280902626,
+      2.637924361803246
+    ]
+  },
+  "spline_logistic": {
+    "kind": "sklearn_pipeline",
+    "fit_split": "TRAIN only",
+    "feature_order": [
+      "predicted_slack_seconds",
+      "stop_position",
+      "trip_stop_count",
+      "trip_predicted_travel_seconds",
+      "trip_predicted_waiting_seconds",
+      "task_quantity",
+      "trip_total_parcels"
+    ],
+    "continuous": [
+      "predicted_slack_seconds",
+      "trip_predicted_travel_seconds",
+      "trip_predicted_waiting_seconds"
+    ],
+    "discrete": [
+      "stop_position",
+      "trip_stop_count",
+      "task_quantity",
+      "trip_total_parcels"
+    ],
+    "basis": "Additive cubic splines, four uniform knots per continuous feature, linear extrapolation; discrete count one-hot; no interactions",
+    "output_features": [
+      "continuous__predicted_slack_seconds_sp_0",
+      "continuous__predicted_slack_seconds_sp_1",
+      "continuous__predicted_slack_seconds_sp_2",
+      "continuous__predicted_slack_seconds_sp_3",
+      "continuous__predicted_slack_seconds_sp_4",
+      "continuous__trip_predicted_travel_seconds_sp_0",
+      "continuous__trip_predicted_travel_seconds_sp_1",
+      "continuous__trip_predicted_travel_seconds_sp_2",
+      "continuous__trip_predicted_travel_seconds_sp_3",
+      "continuous__trip_predicted_travel_seconds_sp_4",
+      "continuous__trip_predicted_waiting_seconds_sp_0",
+      "continuous__trip_predicted_waiting_seconds_sp_1",
+      "continuous__trip_predicted_waiting_seconds_sp_2",
+      "continuous__trip_predicted_waiting_seconds_sp_3",
+      "continuous__trip_predicted_waiting_seconds_sp_4",
+      "discrete__stop_position_1.0",
+      "discrete__stop_position_2.0",
+      "discrete__stop_position_3.0",
+      "discrete__stop_position_4.0",
+      "discrete__stop_position_5.0",
+      "discrete__stop_position_6.0",
+      "discrete__stop_position_7.0",
+      "discrete__stop_position_8.0",
+      "discrete__trip_stop_count_1.0",
+      "discrete__trip_stop_count_2.0",
+      "discrete__trip_stop_count_3.0",
+      "discrete__trip_stop_count_4.0",
+      "discrete__trip_stop_count_5.0",
+      "discrete__trip_stop_count_6.0",
+      "discrete__trip_stop_count_7.0",
+      "discrete__trip_stop_count_8.0",
+      "discrete__task_quantity_1.0",
+      "discrete__task_quantity_2.0",
+      "discrete__task_quantity_3.0",
+      "discrete__task_quantity_4.0",
+      "discrete__task_quantity_5.0",
+      "discrete__trip_total_parcels_1.0",
+      "discrete__trip_total_parcels_2.0",
+      "discrete__trip_total_parcels_3.0",
+      "discrete__trip_total_parcels_4.0",
+      "discrete__trip_total_parcels_5.0",
+      "discrete__trip_total_parcels_6.0",
+      "discrete__trip_total_parcels_7.0",
+      "discrete__trip_total_parcels_8.0",
+      "discrete__trip_total_parcels_9.0",
+      "discrete__trip_total_parcels_10.0"
+    ]
+  },
+  "catboost": {
+    "kind": "catboost",
+    "fit_split": "TRAIN only",
+    "feature_order": [
+      "predicted_slack_seconds",
+      "stop_position",
+      "trip_stop_count",
+      "trip_predicted_travel_seconds",
+      "trip_predicted_waiting_seconds",
+      "task_quantity",
+      "trip_total_parcels"
+    ],
+    "numeric_features_only": true,
+    "no_categorical_ID_encoding": true,
+    "best_iteration": 93,
+    "tree_count": 94
+  }
+}

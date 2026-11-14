@@ -1,0 +1,19 @@
+{
+  "version": "released-fleet-v1",
+  "realized": "Engine unchanged: released tasks without completed pickup at horizon; lateness of completed pickups; simulated actual executed travel including partial edges",
+  "estimated_solution": {
+    "universe": "Only tasks released at observation cutoff, including PENDING, ASSIGNED and COMPLETED",
+    "U_hat": "Count without observed or forecast pickup completion <= horizon in the entire specified solution; unplanned does not mean impossible",
+    "L_hat": "Sum max(0, pickup completion - deadline) for observed/forecast completions <= horizon; known past completion timestamps allowed",
+    "T_hat": "Full original predicted travel budget of all submitted trips plus full predicted travel of all tentative trips, including depot returns; exclude waits and service; never replace with actual travel",
+    "snapshot": "One current-dispatch snapshot for tentative legs; immutable original leg predictions for conservative commitment refresh",
+    "active_forecast": "Restart full current leg if travelling, or full current pickup/unload service if already at stop, from observed now; then remaining original leg costs and known ready/service. Conservative because facade exposes no edge progress or service start",
+    "horizon": "At horizon unfinished ASSIGNED/PENDING tasks have U_hat=1 each and no completed-task lateness; predicted full-trip T_hat remains distinct from realized executed T",
+    "new_trip_feasibility": "Capacity, unique pending task IDs, correct shop, return and unload <= horizon, per-shipper sequential schedules",
+    "validator": "simulation.solution.SolutionEvaluator.evaluate/submit plus existing Engine.submit_trip"
+  },
+  "immutability": "All submitted stops/task IDs and execution are immutable. Only tentative trips not submitted are mutable. A due-now first trip for an idle empty depot shipper may be submitted; future trips remain unreserved",
+  "local_heuristic": "Insertion key is delta L_hat then delta T_hat, for placements of the same task. It is not the fleet objective. Rank completed constructions using full solution U_hat,L_hat,T_hat",
+  "greedy_fleet_v2": "Two fixed insertion passes: earliest deadline then quantity; smallest quantity then deadline. Try all insertion positions/merges and a next trip on each shipper. No exact search or ALNS. Ties use earliest pickups, fewest stops, stable IDs",
+  "history": "greedy_partial_v1 remains simulation.greedy + simulation.run_greedy and immutable data/simulation/greedy artifacts"
+}

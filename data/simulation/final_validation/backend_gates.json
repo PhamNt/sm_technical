@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "command": ".venv/Scripts/python -m pytest tests cache/test_phase6_final_audit.py -q",
+  "passed": 314,
+  "failed": 0,
+  "warnings": 1,
+  "duration_seconds": 116.85,
+  "evidence_origin": "Successful execution observed in preceding resumed session (exit 0); retained across conversation checkpoint, not rerun during final handover.",
+  "warning": "Pre-existing Starlette/httpx deprecation warning",
+  "test_selection_explanation": "Step 1 306 - 4 cache tests omitted by default testpaths + 1 new dashboard test = Step 2 303; seven final validation tests plus four explicit cache tests = 314."
+}
