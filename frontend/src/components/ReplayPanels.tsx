@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, Check, ChevronLeft, ChevronRight, Clock3, LoaderCircle, Package, Pause, Play, RotateCcw, Truck, Warehouse, X } from 'lucide-react'
-import { api, type Metrics, type RunResult, type Scenario } from '@/api/client'
+import { api, type GeoCollection, type Metrics, type RunResult, type Scenario } from '@/api/client'
+import { RoadInspector } from './RoadInspector'
 import { useReplay } from '@/state/replay'
 import { duration, number, nyTime, shipColor, shortId, stateLabel, tripStateLabel, eventLabel, provenanceLabel, errorLabel } from '@/lib/format'
 import { Button } from '@/components/ui/button'
@@ -40,9 +41,10 @@ export function Timeline({ scenario }: { scenario?: Scenario }) {
   </div><div className="timeline-foot"><span>{speed} giây mô phỏng / giây thực</span><span>{busy && <LoaderCircle size={12} className="spin"/>}{snapshot ? `Trạng thái ${nyTime(snapshot.at)}${snapshot.finished ? ' · đã đến giờ kết thúc' : ''}` : 'Chuẩn bị dữ liệu đã xác minh để bắt đầu'}</span></div></section>
 }
 
-export function FleetPanel() {
+export function FleetPanel({ graph }: { graph?: GeoCollection }) {
   const snapshot = useReplay(s => s.snapshot), selection = useReplay(s => s.selection), events = useReplay(s => s.events), routes = useReplay(s => s.routes)
   const [tab, setTab] = useState<'fleet' | 'trips' | 'events'>('fleet')
+  if (selection?.kind === 'road') return <RoadInspector graph={graph ?? { type: 'FeatureCollection', features: [] }} selection={selection}/>
   if (selection && selection.kind !== 'task' && snapshot) {
     const ship = selection.kind === 'shipper' ? snapshot.shippers.find(s => s.shipper_id === selection.id) : undefined
     const trip = selection.kind === 'trip' ? snapshot.trips.find(t => t.trip_id === selection.id) : ship ? snapshot.trips.find(t => t.trip_id === ship.active_trip) : undefined

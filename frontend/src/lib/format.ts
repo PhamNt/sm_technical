@@ -9,7 +9,7 @@ export function duration(seconds: number) {
   return `${number(seconds / 3600)} giờ`
 }
 export const nyTime = (value: string | number) => new Intl.DateTimeFormat('vi-VN', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(new Date(value))
-export const stateLabel = (state: string) => ({ IDLE: 'Tại kho', TRAVELLING: 'Đang di chuyển', WAITING: 'Chờ hàng sẵn sàng', PICKING: 'Đang lấy hàng', UNLOADING: 'Đang dỡ hàng', COMPLETED: 'Đã lấy hàng', PENDING: 'Chờ xử lý', ASSIGNED: 'Đã phân công', TRUNCATED_AT_HORIZON: 'Dừng tại giờ kết thúc', ACTIVE: 'Đang thực hiện', RESERVED: 'Đã nhận chuyến', HORIZON_STOPPED: 'Dừng tại giờ kết thúc', READY_TO_DEPART: 'Sẵn sàng khởi hành' }[state] ?? state)
+export const stateLabel = (state: string) => ({ SHIPPER_UNAVAILABLE: 'Không khả dụng', WAITING_ROAD: 'Chờ đường mở', IDLE: 'Tại kho', TRAVELLING: 'Đang di chuyển', WAITING: 'Chờ hàng sẵn sàng', PICKING: 'Đang lấy hàng', UNLOADING: 'Đang dỡ hàng', COMPLETED: 'Đã lấy hàng', PENDING: 'Chờ xử lý', ASSIGNED: 'Đã phân công', TRUNCATED_AT_HORIZON: 'Dừng tại giờ kết thúc', ACTIVE: 'Đang thực hiện', RESERVED: 'Đã nhận chuyến', HORIZON_STOPPED: 'Dừng tại giờ kết thúc', READY_TO_DEPART: 'Sẵn sàng khởi hành' }[state] ?? state)
 export const tripStateLabel = (state: string) => state === 'COMPLETED' ? 'Đã về kho và dỡ xong' : stateLabel(state)
 export const jobLabel = (state: string) => ({ queued: 'Đang chờ', preparing: 'Đang chuẩn bị', ready: 'Sẵn sàng', failed: 'Thất bại', evicted: 'Đã giải phóng bộ nhớ' }[state] ?? state)
 export const shortId = (id: string) => id === 'depot' ? 'Kho' : id.replace('shipper_', 'Nhân viên ').replace('trip_', 'Chuyến ').replace('shop_', 'Cửa hàng ').replace('task_', 'Nhiệm vụ ')
@@ -48,3 +48,5 @@ export const errorLabel = (message: string) => ({
   'Verified dashboard data unavailable': 'Không truy cập được dữ liệu bảng điều khiển đã xác minh.',
   'Runs do not have matching scenario/traffic/model inputs': 'Các lượt chạy không có cùng đầu vào kịch bản, giao thông và mô hình.',
 }[message] ?? message)
+
+export const shipperPhaseLabel = (phase:string) => ({ stopping_at_node:'Dừng tại node kế tiếp', finishing_service:'Hoàn tất pickup/unload rồi dừng', stopped:'Đã dừng do sự cố', horizon_stopped:'Dừng tại horizon' }[phase] ?? phase)

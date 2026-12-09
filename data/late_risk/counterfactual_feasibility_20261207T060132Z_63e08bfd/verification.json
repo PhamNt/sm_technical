@@ -1,0 +1,6 @@
+{
+  "status": "BLOCKED",
+  "reason": "'predicted_unloaded_at'",
+  "no_alternative_simulator_or_relaxed_checks": true,
+  "completed_simulation_files": []
+}

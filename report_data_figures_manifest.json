@@ -1,0 +1,76 @@
+{
+  "dataframe_shapes": {
+    "road": {
+      "rows": 98210,
+      "columns": 4
+    },
+    "hourly_speeds": {
+      "rows": 98210,
+      "columns": 264
+    },
+    "observations": {
+      "rows": 122122,
+      "columns": 9
+    },
+    "edge_features": {
+      "rows": 1068,
+      "columns": 40
+    },
+    "merged": {
+      "rows": 122122,
+      "columns": 48
+    },
+    "raw_display": {
+      "rows": 5,
+      "columns": 3
+    },
+    "hourly_display": {
+      "rows": 5,
+      "columns": 11
+    },
+    "processed_display": {
+      "rows": 6,
+      "columns": 7
+    }
+  },
+  "source_sha256": {
+    "road.csv": "c37b6ddedb05cf094490e8216c90c91c66708083652063566de461aaa7f9a853",
+    "hourly_speed_mat_2019_3.npz": "f11736f09e57cdfb541db07d8a1f582f0815d0cef96b99daec53d3e91f220d51",
+    "observations.parquet": "e1493f21f1dfaad91dfaa714cd2431f32599464146487ae47a8ee81814b7b745",
+    "edge_features.parquet": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc"
+  },
+  "source_files_unchanged": true,
+  "dpi": 300,
+  "outputs": [
+    "D:\\SmartLogistics-NYC\\uber_road_raw.png",
+    "D:\\SmartLogistics-NYC\\uber_hourly_speeds.png",
+    "D:\\SmartLogistics-NYC\\edge_speed_processed.png"
+  ],
+  "processed_source_row_positions": [
+    0,
+    1,
+    212,
+    213,
+    220,
+    221
+  ],
+  "hourly_source_row_positions": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hourly_source_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "float_display": "Shortest round-trip representation; no rounding",
+  "join": "left, many_to_one, edge_id; all observations matched"
+}

@@ -1,0 +1,33 @@
+{
+  "tests": {
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_risk_guided_small_evaluation.py tests/test_risk_guided_alns_v11.py",
+    "passed": 9,
+    "failed": 0
+  },
+  "protected_manifest_passed": 152,
+  "all_frozen_input_and_output_hashes_verified": true,
+  "independent_checks": [
+    {
+      "case": "n60_d15_g11002_t7301",
+      "B_C_complete_decisions_and_execution_identical": true,
+      "B_outcome_vs_A": "tie"
+    },
+    {
+      "case": "n100_d15_g11001_t7301",
+      "B_C_complete_decisions_and_execution_identical": true,
+      "B_outcome_vs_A": "loss"
+    }
+  ],
+  "decision": "STOP: original V1.1 improvement did not replicate; no tuning or further benchmark authorized or executed.",
+  "output_sha256": {
+    "configuration.json": "3dbb8f28691016ed432f3fcdbe3e2f964541184e8509c352009a3c13057503e2",
+    "n100_d15_g11001_t7301_A.json": "a6dcb8032b8546bb0b5054a79ee276d8fedb83740a545dac395efe733827eb71",
+    "n100_d15_g11001_t7301_B.json": "2da37d3e0fb95f0909c9ed1d5daae094654718aea7bcd271f00225988a7633ca",
+    "n100_d15_g11001_t7301_C.json": "ab7b34868cd379ce0ad84a6d7d9ce493c1ecb4275cecfb0b42e06ffe40be960c",
+    "n60_d15_g11002_t7301_A.json": "d76f46ac7208a5dd3fb6bce9e4b6af866daaa5ecb93f51b9f6c0a59fc1fdc751",
+    "n60_d15_g11002_t7301_B.json": "eebda7d2b1e40a3fc9241075ae917a3bd2af0cd6f4cc5b1be2f36fbcb3a0f16e",
+    "n60_d15_g11002_t7301_C.json": "93336da6e997956965a45d9e20b249760a68be8c914760198ad5dc5c31a6ed2f",
+    "summary.json": "9edbaba4df7306582627769799740adf9257ad96a3417897b5b2edbc2f3251fa",
+    "verification.json": "8bd47408754cdb88aeb721fbd9f90fe3f2e0a7ac138aca9113dd5b9c3a888fb9"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "scenario_id": "pilot_n60_d15_g11001_t7301",
+      "parity": {
+        "simulation": true,
+        "decisions": true,
+        "solution_history": true,
+        "search_history": true,
+        "traffic": true,
+        "estimated_objective": true,
+        "counts": true
+      },
+      "baseline_wall_seconds": 70.1830375999998,
+      "shadow_wall_seconds": 70.48858710000059
+    }
+  ],
+  "protected_manifest_passed": 152,
+  "input_sha256": {
+    "research/risk_aware_alns_shadow.py": "4f2d44ff625721899bc75f257fdd0cceb1b9f6813118195792139facd5418765",
+    "research/risk_aware_alns_shadow2.py": "330af74c55023c60a2b89a7febcf74d4e8b1ea675bc6c626154a57273ba94bcc",
+    "backend/app/late_risk.py": "1417ca6b34727fb0c439dd79a556d3fe4c43b7def0301123d2b6fc1ae218d071",
+    "config/alns.json": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "config/simulation.json": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe",
+    "simulation/run_alns.py": "82dfa1362c90e5957fe8e44aac5415cba0f978f053e095092efc2a514cf3e1b6",
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "data/scenarios/logistics_scenarios.json": "e09620e3517c8de438944f33a823c475d279496c7e836b37c5046c2e5fa42646",
+    "data/late_risk/phase10_step1/dataset.parquet": "34ccb9e7886e04d961623b52be70add948eb859181a11bba7715cdd141a233c3",
+    "data/late_risk/dashboard_model/model_bundle.joblib": "8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+    "data/late_risk/dashboard_model/feature_schema.json": "2a242ff99de6e34ca3ae2d6b10b72c4e3747f58574113a90fd4eb8044b35ca8d"
+  },
+  "output_sha256": {
+    "candidates.json": "deb3927619dc971aafc2b79a9e1f4b3c456bbc06e218fbb1c587955fd14fa28e",
+    "configuration.json": "c4280739506ede6df5d51351df80f4d7148b62792221f0d3d2634c4c17f2ff6b",
+    "pilot_n60_d15_g11001_t7301_baseline.json": "c250d22da4107ebcdb73a552bd348a53c46179e125a58387544572a830994214",
+    "pilot_n60_d15_g11001_t7301_shadow.json": "c250d22da4107ebcdb73a552bd348a53c46179e125a58387544572a830994214",
+    "summary.json": "6fb5204f1741a335fa46de49794e615f33fd795c45f598a6e4e9b7e3e9d05a47"
+  },
+  "bounds": {
+    "states": 10,
+    "candidates_per_state": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "scenarios": 1
+  },
+  "no_policy_model_core_or_UI_change": true,
+  "no_outcome_or_future_traffic_features": true,
+  "all_scoring_before_commit": true
+}

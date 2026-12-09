@@ -1,0 +1,326 @@
+{
+  "states": 10,
+  "candidates": 50,
+  "candidate_task_rows": 105,
+  "scope_eligible_rows": 62,
+  "scored_rows": 62,
+  "unique_tasks_seen": 18,
+  "unique_tasks_scored": 17,
+  "candidates_with_any_score": 41,
+  "fully_scored_candidates": 17,
+  "unsupported_reasons": {
+    "not_due_now_idle_empty_at_depot": 43
+  },
+  "scored_latency_ms": {
+    "min": 1.2952999968547374,
+    "p05": 1.6270599997369573,
+    "p50": 1.986299997952301,
+    "p95": 3.6210749989550086,
+    "max": 7.373400003416464
+  },
+  "latency_definition": "Single scorer.score call: validation + DataFrame + predict_proba; model loading excluded; first call retained.",
+  "feature_distribution": {
+    "predicted_slack_seconds": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 62,
+      "train": {
+        "min": -1838.184743,
+        "p05": -435.5965266,
+        "p50": 765.0,
+        "p95": 3480.0,
+        "max": 3525.0
+      },
+      "candidate": {
+        "min": -695.68501,
+        "p05": -321.99918479999997,
+        "p50": 687.640925,
+        "p95": 824.2499999999999,
+        "max": 825.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -0.048520439031039524
+    },
+    "stop_position": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 62,
+      "train": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 2.0,
+        "p95": 4.0,
+        "max": 8.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 1.0,
+        "p95": 2.0,
+        "max": 3.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -1.0
+    },
+    "trip_stop_count": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 62,
+      "train": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 8.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 2.0,
+        "p95": 3.0,
+        "max": 3.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -1.0
+    },
+    "trip_predicted_travel_seconds": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 62,
+      "train": {
+        "min": 332.29720263176495,
+        "p05": 489.65987030328245,
+        "p50": 1175.7952294297527,
+        "p95": 1974.8364094940773,
+        "max": 3032.792356238413
+      },
+      "candidate": {
+        "min": 422.4945605830774,
+        "p05": 453.2149400349963,
+        "p50": 973.0446132341547,
+        "p95": 1312.7677155761385,
+        "max": 1526.2344717310375
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -0.35587691072583344
+    },
+    "trip_predicted_waiting_seconds": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 62,
+      "train": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 604.283667,
+        "max": 969.2697
+      },
+      "candidate": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 79.622392,
+        "p95": 631.8630442,
+        "max": 632.656245
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": 3.197596019775184
+    },
+    "task_quantity": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 62,
+      "train": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 5.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 5.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": 0.0
+    },
+    "trip_total_parcels": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 62,
+      "train": {
+        "min": 1.0,
+        "p05": 2.0,
+        "p50": 9.0,
+        "p95": 10.0,
+        "max": 10.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 6.0,
+        "p95": 9.0,
+        "max": 9.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -0.75
+    }
+  },
+  "ranking_pairs": {
+    "all_pairs": 100,
+    "comparable_pairs": 10,
+    "agreement": 8,
+    "incomplete_support_not_comparable": 90,
+    "strict_disagreement": 2
+  },
+  "ranking_groups": [
+    {
+      "state": 0,
+      "task_set": [
+        "task_041",
+        "task_054"
+      ],
+      "U_L_T_order": [
+        "210dba8d0fe105e1",
+        "2d9c7ce6c7e31e86"
+      ],
+      "risk_order": [
+        "210dba8d0fe105e1",
+        "2d9c7ce6c7e31e86"
+      ]
+    },
+    {
+      "state": 1,
+      "task_set": [
+        "task_006",
+        "task_055"
+      ],
+      "U_L_T_order": [
+        "627004d131838414",
+        "630b2ccf7913327c"
+      ],
+      "risk_order": [
+        "627004d131838414",
+        "630b2ccf7913327c"
+      ]
+    },
+    {
+      "state": 2,
+      "task_set": [
+        "task_013",
+        "task_037"
+      ],
+      "U_L_T_order": [
+        "d167dfcbbcc1866d",
+        "5560d183c3da41f2"
+      ],
+      "risk_order": [
+        "d167dfcbbcc1866d",
+        "5560d183c3da41f2"
+      ]
+    },
+    {
+      "state": 3,
+      "task_set": [
+        "task_003",
+        "task_015"
+      ],
+      "U_L_T_order": [
+        "3c2268dcd01c641b",
+        "09fae6d1ba1dd0b6"
+      ],
+      "risk_order": [
+        "3c2268dcd01c641b",
+        "09fae6d1ba1dd0b6"
+      ]
+    },
+    {
+      "state": 5,
+      "task_set": [
+        "task_019",
+        "task_026"
+      ],
+      "U_L_T_order": [
+        "0db8605de5ac5879",
+        "a6a0e401480a2015"
+      ],
+      "risk_order": [
+        "0db8605de5ac5879",
+        "a6a0e401480a2015"
+      ]
+    },
+    {
+      "state": 6,
+      "task_set": [
+        "task_047",
+        "task_059"
+      ],
+      "U_L_T_order": [
+        "4891dd0f18fbc6eb",
+        "36ffa325eb03de64"
+      ],
+      "risk_order": [
+        "4891dd0f18fbc6eb",
+        "36ffa325eb03de64"
+      ]
+    },
+    {
+      "state": 7,
+      "task_set": [
+        "task_004",
+        "task_022",
+        "task_048"
+      ],
+      "U_L_T_order": [
+        "0c5951f2e151c3e5",
+        "d7deb54b0a83f142",
+        "21ac0dd2069129a1"
+      ],
+      "risk_order": [
+        "21ac0dd2069129a1",
+        "0c5951f2e151c3e5",
+        "d7deb54b0a83f142"
+      ]
+    },
+    {
+      "state": 8,
+      "task_set": [
+        "task_004",
+        "task_018"
+      ],
+      "U_L_T_order": [
+        "4f13277df40f5b8d",
+        "31eb51216c1f7b8c"
+      ],
+      "risk_order": [
+        "4f13277df40f5b8d",
+        "31eb51216c1f7b8c"
+      ]
+    }
+  ],
+  "risk_definition": "Sum of per-task probabilities (expected late count); full score only if every candidate task supported. Compare only identical task sets within one state.",
+  "limits": "Conditional observational sample; repeated task rows; no outcome reliability or policy improvement claim.",
+  "observation_statistics": {
+    "observed_planning_states": 87,
+    "screened_states": 56,
+    "states_fewer_than_two_pending": 46,
+    "states_at_least_two_pending": 10,
+    "ALNS_evaluator_calls_in_screened_pending_states": 271,
+    "distinct_valid_candidates_encountered": 271,
+    "states_after_sample_cap_not_screened": 31
+  },
+  "runs": [
+    {
+      "scenario_id": "pilot_n60_d15_g11001_t7301",
+      "parity": {
+        "simulation": true,
+        "decisions": true,
+        "solution_history": true,
+        "search_history": true,
+        "traffic": true,
+        "estimated_objective": true,
+        "counts": true
+      },
+      "baseline_wall_seconds": 70.1830375999998,
+      "shadow_wall_seconds": 70.48858710000059
+    }
+  ],
+  "model_version": "catboost:8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+  "model_load_ms": 121.53899999975692,
+  "sample_policy": "At least two pending tasks and two distinct genuine plans; same-task-set preference, no model-score/outcome selection."
+}

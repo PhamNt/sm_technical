@@ -1,9 +1,12 @@
-import { fireEvent, render, screen, waitFor } from '@testing-library/react'
+import { StrictMode } from 'react'
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import * as client from '@/api/client'
 import { useReplay } from '@/state/replay'
 import { eventPage, geo, job, scenario, snapshot, risk } from '@/test/fixtures'
 import App from './App'
+import { sandboxApi } from '@/api/sandbox'
+import { liveSession } from '@/test/live'
 
 vi.mock('@/components/OperationsMap', () => ({ OperationsMap: () => <div aria-label="Unit map boundary"/> }))
 const second = { ...scenario, scenario_id: 'fixture-second', task_count: 3 }
@@ -22,6 +25,7 @@ afterEach(() => { vi.restoreAllMocks() })
 
 it('loads scenarios, prepares replay, and clears old state on algorithm/scenario change', async () => {
   render(<App/>)
+  fireEvent.click(screen.getByRole('button',{name:'Replay'}))
   const selector = await screen.findByLabelText('Kịch bản', { exact: true })
   expect(selector).toHaveValue('fixture')
   expect(selector.querySelectorAll('option')).toHaveLength(2)
@@ -42,6 +46,7 @@ it('loads scenarios, prepares replay, and clears old state on algorithm/scenario
 it('recovers catalog loading after a network error', async () => {
   vi.mocked(client.loadStatic).mockRejectedValueOnce(new Error('Backend unavailable'))
   render(<App/>)
+  fireEvent.click(screen.getByRole('button',{name:'Replay'}))
   expect(await screen.findByText('Backend unavailable')).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: 'Thử lại' }))
   expect(await screen.findByLabelText('Kịch bản', { exact: true })).toHaveValue('fixture')
@@ -50,9 +55,30 @@ it('recovers catalog loading after a network error', async () => {
 it('shows preparation failure and a meaningful retry action', async () => {
   vi.mocked(client.api.prepare).mockResolvedValue({ ...job, status: 'failed', error: { message: 'Artifact verification failed' } })
   render(<App/>)
+  fireEvent.click(screen.getByRole('button',{name:'Replay'}))
   await screen.findByLabelText('Kịch bản', { exact: true })
   fireEvent.click(screen.getByRole('button', { name: 'Chuẩn bị phát lại' }))
   expect(await screen.findByText('Artifact verification failed')).toBeVisible()
   expect(screen.getByRole('button', { name: 'Chuẩn bị lại' })).toBeEnabled()
   expect(client.api.snapshot).not.toHaveBeenCalled()
+})
+
+it('opens Live and autoplays exactly one session under StrictMode; Replay remains available',async()=>{
+  const create=vi.spyOn(sandboxApi,'create').mockResolvedValue(liveSession())
+  vi.spyOn(sandboxApi,'advance').mockResolvedValue(liveSession(1,20))
+  vi.spyOn(sandboxApi,'get').mockResolvedValue(liveSession())
+  const close=vi.spyOn(sandboxApi,'close').mockResolvedValue(undefined)
+  const archived=snapshot()
+  act(()=>useReplay.setState({scenarioId:scenario.scenario_id,snapshot:archived}))
+  const {unmount}=render(<StrictMode><App/></StrictMode>)
+  await screen.findByRole('button',{name:'T\u1ea1m d\u1eebng Live'})
+  expect(screen.getByRole('button',{name:'Live Sandbox'})).toHaveAttribute('aria-pressed','true')
+  expect(create).toHaveBeenCalledOnce()
+  expect(create).toHaveBeenCalledWith(expect.objectContaining({scenario_id:'load_30',algorithm:'greedy_fleet_v2'}))
+  expect(useReplay.getState().snapshot).toEqual(archived)
+  fireEvent.click(screen.getByRole('button',{name:'Replay'}))
+  await screen.findByLabelText('D\u00f2ng th\u1eddi gian ph\u00e1t l\u1ea1i')
+  await waitFor(()=>expect(close).toHaveBeenCalled())
+  expect(useReplay.getState().snapshot).toEqual(archived)
+  unmount()
 })

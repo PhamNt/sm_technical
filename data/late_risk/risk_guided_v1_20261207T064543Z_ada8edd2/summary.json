@@ -1,0 +1,110 @@
+{
+  "A_original": {
+    "actual_U_L_T": [
+      0,
+      1075.582039,
+      46412.665154
+    ],
+    "actual_late_tasks": 4,
+    "decision_count": 49,
+    "wall_seconds": 64.0081097000002,
+    "observations": 87,
+    "search_evaluation_requests": 1782,
+    "search_shared_evaluations": 381,
+    "max_requests_per_observation": 253,
+    "total_solution_evaluations": 975,
+    "related_calls": 0,
+    "risk_anchor_calls": 0,
+    "anchor_changed": 0,
+    "task_rows_considered": 0,
+    "scope_eligible_task_rows": 0,
+    "probability_available_task_rows": 0,
+    "scorer_calls": 0,
+    "risk_cache_hits": 0,
+    "negative_cache_hits": 0,
+    "predict_proba_calls": 0,
+    "max_scorer_calls_per_observation": 0,
+    "max_predict_proba_calls_per_observation": 0,
+    "unique_tasks_with_probability": 0,
+    "scorer_latency_ms": null,
+    "native_predict_latency_ms": null,
+    "fallback_reasons": {},
+    "task_rejection_reasons": {}
+  },
+  "B_risk_on": {
+    "actual_U_L_T": [
+      0,
+      1075.582039,
+      46412.665154
+    ],
+    "actual_late_tasks": 4,
+    "decision_count": 49,
+    "wall_seconds": 61.708969100000104,
+    "observations": 87,
+    "search_evaluation_requests": 1782,
+    "search_shared_evaluations": 381,
+    "max_requests_per_observation": 253,
+    "total_solution_evaluations": 975,
+    "related_calls": 54,
+    "risk_anchor_calls": 36,
+    "anchor_changed": 19,
+    "task_rows_considered": 126,
+    "scope_eligible_task_rows": 96,
+    "probability_available_task_rows": 72,
+    "scorer_calls": 18,
+    "risk_cache_hits": 54,
+    "negative_cache_hits": 0,
+    "predict_proba_calls": 18,
+    "max_scorer_calls_per_observation": 2,
+    "max_predict_proba_calls_per_observation": 2,
+    "unique_tasks_with_probability": 18,
+    "scorer_latency_ms": {
+      "min": 0.5581000004895031,
+      "p05": 0.861125001028995,
+      "p50": 2.246199997898657,
+      "p95": 4.24285999943094,
+      "max": 9.253099997295067
+    },
+    "native_predict_latency_ms": {
+      "min": 0.3580999982659705,
+      "p05": 0.5307350016664714,
+      "p50": 1.474900000175694,
+      "p95": 3.234449999945346,
+      "max": 8.199299998523202
+    },
+    "fallback_reasons": {
+      "incomplete_scope_or_features": 18
+    },
+    "task_rejection_reasons": {
+      "not_due_now_idle_empty_at_depot": 30
+    }
+  },
+  "OFF_parity": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true
+  },
+  "ON_determinism": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true,
+    "risk_metrics_except_latency": true
+  },
+  "dispatch_decisions_changed": false,
+  "first_different_decision_index": null,
+  "RNG_trajectory_changed_vs_OFF": false,
+  "observation_trajectory_changed_vs_OFF": false,
+  "OFF_wall_seconds": 59.679683499998646,
+  "B_repeat_wall_seconds": 81.9707505999977,
+  "model_load_ms": 87.06459999666549,
+  "model_version": "catboost:8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+  "limits": "One scenario/seed pair; no statistical or broad deployment benefit claim. Coverage task rows repeat across related calls."
+}

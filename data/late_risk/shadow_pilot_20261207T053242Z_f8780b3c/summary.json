@@ -1,0 +1,181 @@
+{
+  "states": 10,
+  "candidates": 6,
+  "candidate_task_rows": 6,
+  "scope_eligible_rows": 6,
+  "scored_rows": 2,
+  "unique_tasks_seen": 6,
+  "unique_tasks_scored": 2,
+  "candidates_with_any_score": 2,
+  "fully_scored_candidates": 2,
+  "unsupported_reasons": {
+    "outside_train_range:predicted_slack_seconds": 4
+  },
+  "scored_latency_ms": {
+    "min": 3.1182000020635314,
+    "p05": 3.1885150019661523,
+    "p50": 3.8213500010897405,
+    "p95": 4.454185000213329,
+    "max": 4.52450000011595
+  },
+  "latency_definition": "Single scorer.score call: validation + DataFrame + predict_proba; model loading excluded; first call retained.",
+  "feature_distribution": {
+    "predicted_slack_seconds": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 6,
+      "train": {
+        "min": -1838.184743,
+        "p05": -435.5965266,
+        "p50": 765.0,
+        "p95": 3480.0,
+        "max": 3525.0
+      },
+      "candidate": {
+        "min": 2755.0,
+        "p05": 2822.75,
+        "p50": 4138.998353,
+        "p95": 5049.25,
+        "max": 5104.0
+      },
+      "outside_train_range": 4,
+      "median_shift_train_IQR": 2.1162078447494923
+    },
+    "stop_position": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 6,
+      "train": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 2.0,
+        "p95": 4.0,
+        "max": 8.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -1.0
+    },
+    "trip_stop_count": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 6,
+      "train": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 8.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -2.0
+    },
+    "trip_predicted_travel_seconds": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 6,
+      "train": {
+        "min": 332.29720263176495,
+        "p05": 489.65987030328245,
+        "p50": 1175.7952294297527,
+        "p95": 1974.8364094940773,
+        "max": 3032.792356238413
+      },
+      "candidate": {
+        "min": 465.6447035401178,
+        "p05": 542.8366259366053,
+        "p50": 800.2018919950314,
+        "p95": 1107.6935491056925,
+        "max": 1210.1907681425794
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -0.6592581523230715
+    },
+    "trip_predicted_waiting_seconds": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 6,
+      "train": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 604.283667,
+        "max": 969.2697
+      },
+      "candidate": {
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 165.003945,
+        "p95": 306.29008799999997,
+        "max": 330.623452
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": 6.626477106831999
+    },
+    "task_quantity": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 6,
+      "train": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 5.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 3.5,
+        "p95": 4.75,
+        "max": 5.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": 0.25
+    },
+    "trip_total_parcels": {
+      "train_n": 19704,
+      "candidate_task_rows_n": 6,
+      "train": {
+        "min": 1.0,
+        "p05": 2.0,
+        "p50": 9.0,
+        "p95": 10.0,
+        "max": 10.0
+      },
+      "candidate": {
+        "min": 1.0,
+        "p05": 1.0,
+        "p50": 3.5,
+        "p95": 4.75,
+        "max": 5.0
+      },
+      "outside_train_range": 0,
+      "median_shift_train_IQR": -1.375
+    }
+  },
+  "ranking_pairs": {},
+  "ranking_groups": [],
+  "risk_definition": "Sum of per-task probabilities (expected late count); full score only if every candidate task supported. Compare only identical task sets within one state.",
+  "limits": "Descriptive selected first observations; task rows repeat across candidates. No outcome labels or policy benefit measured.",
+  "parity": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true
+  },
+  "baseline_wall_seconds": 36.145806400003494,
+  "shadow_wall_seconds": 41.25330689999828,
+  "model_load_ms": 136.9470999998157,
+  "model_version": "catboost:8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5"
+}

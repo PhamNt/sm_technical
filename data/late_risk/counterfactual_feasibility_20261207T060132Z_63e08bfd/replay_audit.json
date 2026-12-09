@@ -1,0 +1,23 @@
+{
+  "parity": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true
+  },
+  "precommit_hidden_sha256": "4264f03902cd0ada8b42fa576fb3bb0d50a62580eb60bf75b7792a604b780ae2",
+  "observation_sha256": "821be6f377d73eecbeef7646160d0c1f8a8b23850bb3747ea3364487be6243a1",
+  "commitments_sha256": "dc40048814cd3c6a8ce24c12e8f195509e1b06f63c54c71d6e6aab0874ab4ff3",
+  "pending_task_ids": [
+    "task_004",
+    "task_018",
+    "task_022",
+    "task_048"
+  ],
+  "at": "2019-03-04T16:53:26.492509+00:00",
+  "prior_decisions": 31,
+  "traffic_realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3"
+}

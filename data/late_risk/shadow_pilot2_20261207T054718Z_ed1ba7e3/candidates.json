@@ -1,0 +1,3473 @@
+[
+  {
+    "index": 0,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T13:25:06.863020+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "210dba8d0fe105e1",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_054",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 462.745683,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 856.811934630844,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 5,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.00420656443600526,
+            "reason": null,
+            "scorer_ms": 7.373400003416464
+          },
+          {
+            "task_id": "task_041",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 496.030883,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 856.811934630844,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.03532424601044355,
+            "reason": null,
+            "scorer_ms": 2.3112999988370575
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_054"
+                ]
+              },
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_041"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.039530810446448815,
+        "risk_sum": 0.039530810446448815,
+        "task_set": [
+          "task_041",
+          "task_054"
+        ]
+      },
+      {
+        "candidate_id": "2d9c7ce6c7e31e86",
+        "objective_U_L_T": [
+          0,
+          9.966553,
+          3750.379189264499
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_041",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 687.640925,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 801.3710534947273,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.00044458526567456747,
+            "reason": null,
+            "scorer_ms": 2.678700002434198
+          },
+          {
+            "task_id": "task_054",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -9.966553,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 801.3710534947273,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 5,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.8732318418590983,
+            "reason": null,
+            "scorer_ms": 1.9048000031034462
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_041"
+                ]
+              },
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_054"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.8736764271247729,
+        "risk_sum": 0.8736764271247729,
+        "task_set": [
+          "task_041",
+          "task_054"
+        ]
+      },
+      {
+        "candidate_id": "fb100f1cd2fd5b59",
+        "objective_U_L_T": [
+          0,
+          26.017892,
+          4182.868845323028
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_054",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 462.745683,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 433.6588175582249,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 5,
+              "trip_total_parcels": 5
+            },
+            "probability": 0.0027248646580969125,
+            "reason": null,
+            "scorer_ms": 1.9320999999763444
+          },
+          {
+            "task_id": "task_041",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_054"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_041"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0027248646580969125,
+        "risk_sum": null,
+        "task_set": [
+          "task_041",
+          "task_054"
+        ]
+      },
+      {
+        "candidate_id": "7587228e9515f80a",
+        "objective_U_L_T": [
+          0,
+          577.456209,
+          4182.868845323028
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_041",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 687.640925,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 800.2018919950314,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 3
+            },
+            "probability": 0.0003219178442869104,
+            "reason": null,
+            "scorer_ms": 1.9417000003159046
+          },
+          {
+            "task_id": "task_054",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_041"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_054"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0003219178442869104,
+        "risk_sum": null,
+        "task_set": [
+          "task_041",
+          "task_054"
+        ]
+      },
+      {
+        "candidate_id": "08ed4dd1053785be",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          4182.868845323028
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_041",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 687.640925,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 800.2018919950314,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 3
+            },
+            "probability": 0.0003219178442869104,
+            "reason": null,
+            "scorer_ms": 1.8340999959036708
+          },
+          {
+            "task_id": "task_054",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_041"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_054"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0003219178442869104,
+        "risk_sum": null,
+        "task_set": [
+          "task_041",
+          "task_054"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T14:21:14+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "627004d131838414",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_006",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 781.914606,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1312.7677155761385,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.00029089525226534067,
+            "reason": null,
+            "scorer_ms": 2.4021000062930398
+          },
+          {
+            "task_id": "task_055",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 432.239454,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1312.7677155761385,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 4,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.09340736871325475,
+            "reason": null,
+            "scorer_ms": 2.8085999947506934
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_15",
+                "task_ids": [
+                  "task_006"
+                ]
+              },
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_055"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0936982639655201,
+        "risk_sum": 0.0936982639655201,
+        "task_set": [
+          "task_006",
+          "task_055"
+        ]
+      },
+      {
+        "candidate_id": "dc948a7b09a8ee76",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          9181.153729112866
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_055",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 453.2149400349963,
+              "trip_predicted_waiting_seconds": 616.792229,
+              "task_quantity": 4,
+              "trip_total_parcels": 4
+            },
+            "probability": 0.00011001995969735376,
+            "reason": null,
+            "scorer_ms": 2.0806999964406714
+          },
+          {
+            "task_id": "task_006",
+            "shipper_id": "shipper_3",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_055"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_3",
+            "stops": [
+              {
+                "location_id": "shop_15",
+                "task_ids": [
+                  "task_006"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00011001995969735376,
+        "risk_sum": null,
+        "task_set": [
+          "task_006",
+          "task_055"
+        ]
+      },
+      {
+        "candidate_id": "8fe217175a01cef9",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          9181.153729112866
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_055",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 453.2149400349963,
+              "trip_predicted_waiting_seconds": 616.792229,
+              "task_quantity": 4,
+              "trip_total_parcels": 4
+            },
+            "probability": 0.00011001995969735376,
+            "reason": null,
+            "scorer_ms": 2.058099998976104
+          },
+          {
+            "task_id": "task_006",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_055"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_15",
+                "task_ids": [
+                  "task_006"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00011001995969735376,
+        "risk_sum": null,
+        "task_set": [
+          "task_006",
+          "task_055"
+        ]
+      },
+      {
+        "candidate_id": "630b2ccf7913327c",
+        "objective_U_L_T": [
+          0,
+          241.720375,
+          9014.781540799504
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_055",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1186.9812010978958,
+              "trip_predicted_waiting_seconds": 616.792229,
+              "task_quantity": 4,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.0001968385548390947,
+            "reason": null,
+            "scorer_ms": 2.2486999951070175
+          },
+          {
+            "task_id": "task_006",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -241.720375,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1186.9812010978958,
+              "trip_predicted_waiting_seconds": 616.792229,
+              "task_quantity": 3,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.9793003850082951,
+            "reason": null,
+            "scorer_ms": 1.7989000043598935
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_055"
+                ]
+              },
+              {
+                "location_id": "shop_15",
+                "task_ids": [
+                  "task_006"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.9794972235631342,
+        "risk_sum": 0.9794972235631342,
+        "task_set": [
+          "task_006",
+          "task_055"
+        ]
+      },
+      {
+        "candidate_id": "6da06ad29a4ed2c9",
+        "objective_U_L_T": [
+          0,
+          600.32419,
+          9181.153729112866
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_055",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 453.2149400349963,
+              "trip_predicted_waiting_seconds": 616.792229,
+              "task_quantity": 4,
+              "trip_total_parcels": 4
+            },
+            "probability": 0.00011001995969735376,
+            "reason": null,
+            "scorer_ms": 1.945199997862801
+          },
+          {
+            "task_id": "task_006",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_055"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_15",
+                "task_ids": [
+                  "task_006"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00011001995969735376,
+        "risk_sum": null,
+        "task_set": [
+          "task_006",
+          "task_055"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T14:29:38.485037+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "d167dfcbbcc1866d",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_037",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 647.86564,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 958.074561526768,
+              "trip_predicted_waiting_seconds": 197.001395,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.00038495273769811883,
+            "reason": null,
+            "scorer_ms": 2.1261000001686625
+          },
+          {
+            "task_id": "task_013",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 825.0,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 958.074561526768,
+              "trip_predicted_waiting_seconds": 197.001395,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.002074007333199182,
+            "reason": null,
+            "scorer_ms": 1.756600002408959
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_03",
+                "task_ids": [
+                  "task_037"
+                ]
+              },
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_013"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0024589600708973007,
+        "risk_sum": 0.0024589600708973007,
+        "task_set": [
+          "task_013",
+          "task_037"
+        ]
+      },
+      {
+        "candidate_id": "5560d183c3da41f2",
+        "objective_U_L_T": [
+          0,
+          97.721889,
+          10136.573900580006
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_013",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 825.0,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 996.0058453022613,
+              "trip_predicted_waiting_seconds": 632.656245,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.00011120982951501447,
+            "reason": null,
+            "scorer_ms": 1.8872000000556
+          },
+          {
+            "task_id": "task_037",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -97.721889,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 996.0058453022613,
+              "trip_predicted_waiting_seconds": 632.656245,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.8891875248514357,
+            "reason": null,
+            "scorer_ms": 5.216199999267701
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_013"
+                ]
+              },
+              {
+                "location_id": "shop_03",
+                "task_ids": [
+                  "task_037"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.8892987346809508,
+        "risk_sum": 0.8892987346809508,
+        "task_set": [
+          "task_013",
+          "task_037"
+        ]
+      },
+      {
+        "candidate_id": "1fce143e4dc82fc4",
+        "objective_U_L_T": [
+          0,
+          229.888119,
+          10696.062328095999
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_013",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 825.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 597.4197112914861,
+              "trip_predicted_waiting_seconds": 632.656245,
+              "task_quantity": 1,
+              "trip_total_parcels": 1
+            },
+            "probability": 7.265768733740466e-05,
+            "reason": null,
+            "scorer_ms": 2.7769000007538125
+          },
+          {
+            "task_id": "task_037",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_013"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_03",
+                "task_ids": [
+                  "task_037"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 7.265768733740466e-05,
+        "risk_sum": null,
+        "task_set": [
+          "task_013",
+          "task_037"
+        ]
+      },
+      {
+        "candidate_id": "3ee5406068fe8b14",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          10696.062328095999
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_037",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 647.86564,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 958.074561526768,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 1
+            },
+            "probability": 0.00040985268018290847,
+            "reason": null,
+            "scorer_ms": 1.992400000744965
+          },
+          {
+            "task_id": "task_013",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_03",
+                "task_ids": [
+                  "task_037"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_013"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00040985268018290847,
+        "risk_sum": null,
+        "task_set": [
+          "task_013",
+          "task_037"
+        ]
+      },
+      {
+        "candidate_id": "8821d7f1473402ea",
+        "objective_U_L_T": [
+          0,
+          782.210316,
+          10696.062328095999
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_013",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 825.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 597.4197112914861,
+              "trip_predicted_waiting_seconds": 632.656245,
+              "task_quantity": 1,
+              "trip_total_parcels": 1
+            },
+            "probability": 7.265768733740466e-05,
+            "reason": null,
+            "scorer_ms": 2.0223000028636307
+          },
+          {
+            "task_id": "task_037",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_013"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_03",
+                "task_ids": [
+                  "task_037"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 7.265768733740466e-05,
+        "risk_sum": null,
+        "task_set": [
+          "task_013",
+          "task_037"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T14:46:09.933767+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "3c2268dcd01c641b",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_015",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 506.092707,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1304.9603059395915,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.0016335598850397712,
+            "reason": null,
+            "scorer_ms": 1.9480999981169589
+          },
+          {
+            "task_id": "task_003",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 291.451916,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1304.9603059395915,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.16986450016694335,
+            "reason": null,
+            "scorer_ms": 1.7348000037600286
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_015"
+                ]
+              },
+              {
+                "location_id": "shop_04",
+                "task_ids": [
+                  "task_003"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.17149806005198312,
+        "risk_sum": 0.17149806005198312,
+        "task_set": [
+          "task_003",
+          "task_015"
+        ]
+      },
+      {
+        "candidate_id": "09fae6d1ba1dd0b6",
+        "objective_U_L_T": [
+          0,
+          261.046763,
+          12355.852312623058
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_003",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 743.170101,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1180.3120200193048,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.0002632873471274075,
+            "reason": null,
+            "scorer_ms": 1.4876999994157813
+          },
+          {
+            "task_id": "task_015",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -261.046763,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1180.3120200193048,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 2
+            },
+            "probability": 0.9842578476017294,
+            "reason": null,
+            "scorer_ms": 3.0468999975710176
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_04",
+                "task_ids": [
+                  "task_003"
+                ]
+              },
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_015"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.9845211349488568,
+        "risk_sum": 0.9845211349488568,
+        "task_set": [
+          "task_003",
+          "task_015"
+        ]
+      },
+      {
+        "candidate_id": "4cb166e8a3aad509",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          12591.954963256092
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_015",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 506.092707,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 488.17255059172214,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 1
+            },
+            "probability": 0.0011234323344308102,
+            "reason": null,
+            "scorer_ms": 1.777800003765151
+          },
+          {
+            "task_id": "task_003",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_015"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_04",
+                "task_ids": [
+                  "task_003"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0011234323344308102,
+        "risk_sum": null,
+        "task_set": [
+          "task_003",
+          "task_015"
+        ]
+      },
+      {
+        "candidate_id": "4bbcaaf92453ff45",
+        "objective_U_L_T": [
+          0,
+          622.149413,
+          12591.954963256092
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_003",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 743.170101,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 928.242120060617,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 1
+            },
+            "probability": 0.00026931677265866597,
+            "reason": null,
+            "scorer_ms": 1.7661000019870698
+          },
+          {
+            "task_id": "task_015",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_04",
+                "task_ids": [
+                  "task_003"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_015"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00026931677265866597,
+        "risk_sum": null,
+        "task_set": [
+          "task_003",
+          "task_015"
+        ]
+      },
+      {
+        "candidate_id": "b02a5f94e2f4c2e1",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          12591.954963256092
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_003",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 743.170101,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 928.242120060617,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 1,
+              "trip_total_parcels": 1
+            },
+            "probability": 0.00026931677265866597,
+            "reason": null,
+            "scorer_ms": 1.6605000055278651
+          },
+          {
+            "task_id": "task_015",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_04",
+                "task_ids": [
+                  "task_003"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_015"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00026931677265866597,
+        "risk_sum": null,
+        "task_set": [
+          "task_003",
+          "task_015"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T15:03:09+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "0db8605de5ac5879",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              },
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "a6a0e401480a2015",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          14014.247533730091
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              },
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "1a9237371d0cc0c7",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          14503.280298964426
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "121513936f4f8a3a",
+        "objective_U_L_T": [
+          0,
+          426.804995,
+          14503.280298964426
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "c2f8a163a435a175",
+        "objective_U_L_T": [
+          0,
+          25.646145,
+          14503.280298964426
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T15:04:49.639143+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "0db8605de5ac5879",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 765.0,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1002.0303785841328,
+              "trip_predicted_waiting_seconds": 222.258793,
+              "task_quantity": 5,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.000435545940160851,
+            "reason": null,
+            "scorer_ms": 2.086200001940597
+          },
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 609.774616,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1002.0303785841328,
+              "trip_predicted_waiting_seconds": 222.258793,
+              "task_quantity": 3,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.018630908555389233,
+            "reason": null,
+            "scorer_ms": 2.0380000059958547
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              },
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.019066454495550084,
+        "risk_sum": 0.019066454495550084,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "a6a0e401480a2015",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          14014.247533730091
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 795.0,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1003.4183746371751,
+              "trip_predicted_waiting_seconds": 211.941208,
+              "task_quantity": 3,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.00024132257526667078,
+            "reason": null,
+            "scorer_ms": 1.9227999946451746
+          },
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 197.22777,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1003.4183746371751,
+              "trip_predicted_waiting_seconds": 211.941208,
+              "task_quantity": 5,
+              "trip_total_parcels": 8
+            },
+            "probability": 0.2815672251032358,
+            "reason": null,
+            "scorer_ms": 1.9031000047107227
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              },
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.28180854767850244,
+        "risk_sum": 0.28180854767850244,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "dc7046fc51c3a1fb",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          14503.280298964426
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 795.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 962.1225793219361,
+              "trip_predicted_waiting_seconds": 211.941208,
+              "task_quantity": 3,
+              "trip_total_parcels": 3
+            },
+            "probability": 0.00017164214517304026,
+            "reason": null,
+            "scorer_ms": 4.532899998594075
+          },
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00017164214517304026,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "c2f8a163a435a175",
+        "objective_U_L_T": [
+          0,
+          25.646145,
+          14503.280298964426
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 765.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 530.3285605495723,
+              "trip_predicted_waiting_seconds": 222.258793,
+              "task_quantity": 5,
+              "trip_total_parcels": 5
+            },
+            "probability": 0.0002452926824749298,
+            "reason": null,
+            "scorer_ms": 3.6308999988250434
+          },
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0002452926824749298,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      },
+      {
+        "candidate_id": "121513936f4f8a3a",
+        "objective_U_L_T": [
+          0,
+          426.804995,
+          14503.280298964426
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_026",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 795.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 962.1225793219361,
+              "trip_predicted_waiting_seconds": 211.941208,
+              "task_quantity": 3,
+              "trip_total_parcels": 3
+            },
+            "probability": 0.00017164214517304026,
+            "reason": null,
+            "scorer_ms": 2.667400003701914
+          },
+          {
+            "task_id": "task_019",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_05",
+                "task_ids": [
+                  "task_026"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_17",
+                "task_ids": [
+                  "task_019"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00017164214517304026,
+        "risk_sum": null,
+        "task_set": [
+          "task_019",
+          "task_026"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T16:37:53.449456+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "4891dd0f18fbc6eb",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_059",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 795.0,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1243.745315690103,
+              "trip_predicted_waiting_seconds": 324.347752,
+              "task_quantity": 3,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.00023452216535242156,
+            "reason": null,
+            "scorer_ms": 2.3578000036650337
+          },
+          {
+            "task_id": "task_047",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1243.745315690103,
+              "trip_predicted_waiting_seconds": 324.347752,
+              "task_quantity": 4,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.00448029384682872,
+            "reason": null,
+            "scorer_ms": 1.8900999930338003
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_059"
+                ]
+              },
+              {
+                "location_id": "shop_13",
+                "task_ids": [
+                  "task_047"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.004714816012181142,
+        "risk_sum": 0.004714816012181142,
+        "task_set": [
+          "task_047",
+          "task_059"
+        ]
+      },
+      {
+        "candidate_id": "36ffa325eb03de64",
+        "objective_U_L_T": [
+          0,
+          356.994115,
+          24837.527142099712
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_047",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1126.2162406397908,
+              "trip_predicted_waiting_seconds": 611.341242,
+              "task_quantity": 4,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.0001968385548390947,
+            "reason": null,
+            "scorer_ms": 2.105300001858268
+          },
+          {
+            "task_id": "task_059",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -356.994115,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 1126.2162406397908,
+              "trip_predicted_waiting_seconds": 611.341242,
+              "task_quantity": 3,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.9818193961886059,
+            "reason": null,
+            "scorer_ms": 2.08569999813335
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_13",
+                "task_ids": [
+                  "task_047"
+                ]
+              },
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_059"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.982016234743445,
+        "risk_sum": 0.982016234743445,
+        "task_set": [
+          "task_047",
+          "task_059"
+        ]
+      },
+      {
+        "candidate_id": "0c338eba2a293a95",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          25195.557287147618
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_047",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 1061.751825104619,
+              "trip_predicted_waiting_seconds": 611.341242,
+              "task_quantity": 4,
+              "trip_total_parcels": 4
+            },
+            "probability": 0.00017500459327319861,
+            "reason": null,
+            "scorer_ms": 1.8995999998878688
+          },
+          {
+            "task_id": "task_059",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_13",
+                "task_ids": [
+                  "task_047"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_059"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00017500459327319861,
+        "risk_sum": null,
+        "task_set": [
+          "task_047",
+          "task_059"
+        ]
+      },
+      {
+        "candidate_id": "09e5ba2563919796",
+        "objective_U_L_T": [
+          0,
+          0.0,
+          25195.557287147618
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_059",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 795.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 422.4945605830774,
+              "trip_predicted_waiting_seconds": 283.068808,
+              "task_quantity": 3,
+              "trip_total_parcels": 3
+            },
+            "probability": 0.0001288379616732391,
+            "reason": null,
+            "scorer_ms": 1.9801999951596372
+          },
+          {
+            "task_id": "task_047",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_059"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_13",
+                "task_ids": [
+                  "task_047"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.0001288379616732391,
+        "risk_sum": null,
+        "task_set": [
+          "task_047",
+          "task_059"
+        ]
+      },
+      {
+        "candidate_id": "29c90cb673e805e2",
+        "objective_U_L_T": [
+          0,
+          855.024259,
+          25195.557287147618
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_047",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 780.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 1061.751825104619,
+              "trip_predicted_waiting_seconds": 611.341242,
+              "task_quantity": 4,
+              "trip_total_parcels": 4
+            },
+            "probability": 0.00017500459327319861,
+            "reason": null,
+            "scorer_ms": 1.935399996000342
+          },
+          {
+            "task_id": "task_059",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_13",
+                "task_ids": [
+                  "task_047"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_20",
+                "task_ids": [
+                  "task_059"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.00017500459327319861,
+        "risk_sum": null,
+        "task_set": [
+          "task_047",
+          "task_059"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T16:53:26.492509+00:00",
+    "pending_count": 4,
+    "distinct_valid_encountered": 106,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "8c9781597ac13782",
+        "objective_U_L_T": [
+          1,
+          549.015966,
+          26474.381017692434
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_048",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -163.220895,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 944.6615086365571,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 4,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.9668740556304876,
+            "reason": null,
+            "scorer_ms": 2.1212999999988824
+          },
+          {
+            "task_id": "task_022",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 346.365756,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 944.6615086365571,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.16741100448812207,
+            "reason": null,
+            "scorer_ms": 1.881700001831632
+          },
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_06",
+                "task_ids": [
+                  "task_048"
+                ]
+              },
+              {
+                "location_id": "shop_09",
+                "task_ids": [
+                  "task_022"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 1.1342850601186096,
+        "risk_sum": null,
+        "task_set": [
+          "task_004",
+          "task_022",
+          "task_048"
+        ]
+      },
+      {
+        "candidate_id": "0c5951f2e151c3e5",
+        "objective_U_L_T": [
+          1,
+          183.74013300000001,
+          26264.105185649998
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_048",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -163.220895,
+              "stop_position": 1,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1309.0489684999727,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 4,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.9666795382886401,
+            "reason": null,
+            "scorer_ms": 1.665899995714426
+          },
+          {
+            "task_id": "task_022",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 346.365756,
+              "stop_position": 2,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1309.0489684999727,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.17176766614477718,
+            "reason": null,
+            "scorer_ms": 1.7092999987653457
+          },
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -20.519238,
+              "stop_position": 3,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1309.0489684999727,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 2,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.9198247368537996,
+            "reason": null,
+            "scorer_ms": 1.2952999968547374
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_06",
+                "task_ids": [
+                  "task_048"
+                ]
+              },
+              {
+                "location_id": "shop_09",
+                "task_ids": [
+                  "task_022"
+                ]
+              },
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 2.058271941287217,
+        "risk_sum": 2.058271941287217,
+        "task_set": [
+          "task_004",
+          "task_022",
+          "task_048"
+        ]
+      },
+      {
+        "candidate_id": "d7deb54b0a83f142",
+        "objective_U_L_T": [
+          1,
+          488.42810199999997,
+          26481.29068888106
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_048",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -163.220895,
+              "stop_position": 1,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1526.2344717310375,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 4,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.9667745167789524,
+            "reason": null,
+            "scorer_ms": 1.9262999994680285
+          },
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 297.869191,
+              "stop_position": 2,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1526.2344717310375,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 2,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.251342809723982,
+            "reason": null,
+            "scorer_ms": 1.7668000000412576
+          },
+          {
+            "task_id": "task_022",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -325.207207,
+              "stop_position": 3,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1526.2344717310375,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.990727915640842,
+            "reason": null,
+            "scorer_ms": 1.6764000029070303
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_06",
+                "task_ids": [
+                  "task_048"
+                ]
+              },
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              },
+              {
+                "location_id": "shop_09",
+                "task_ids": [
+                  "task_022"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 2.2088452421437763,
+        "risk_sum": 2.2088452421437763,
+        "task_set": [
+          "task_004",
+          "task_022",
+          "task_048"
+        ]
+      },
+      {
+        "candidate_id": "21ac0dd2069129a1",
+        "objective_U_L_T": [
+          1,
+          881.783369,
+          26213.315403250836
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 810.0,
+              "stop_position": 1,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1258.25918610081,
+              "trip_predicted_waiting_seconds": 128.866437,
+              "task_quantity": 2,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.00023058778539562655,
+            "reason": null,
+            "scorer_ms": 1.6252999994321726
+          },
+          {
+            "task_id": "task_048",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -695.68501,
+              "stop_position": 2,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1258.25918610081,
+              "trip_predicted_waiting_seconds": 128.866437,
+              "task_quantity": 4,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.9881666690202712,
+            "reason": null,
+            "scorer_ms": 1.7268999945372343
+          },
+          {
+            "task_id": "task_022",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -186.098359,
+              "stop_position": 3,
+              "trip_stop_count": 3,
+              "trip_predicted_travel_seconds": 1258.25918610081,
+              "trip_predicted_waiting_seconds": 128.866437,
+              "task_quantity": 3,
+              "trip_total_parcels": 9
+            },
+            "probability": 0.9891929736445204,
+            "reason": null,
+            "scorer_ms": 1.617399997485336
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              },
+              {
+                "location_id": "shop_06",
+                "task_ids": [
+                  "task_048"
+                ]
+              },
+              {
+                "location_id": "shop_09",
+                "task_ids": [
+                  "task_022"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 1.9775902304501871,
+        "risk_sum": 1.9775902304501871,
+        "task_set": [
+          "task_004",
+          "task_022",
+          "task_048"
+        ]
+      },
+      {
+        "candidate_id": "1673e20f57c9db29",
+        "objective_U_L_T": [
+          1,
+          1663.914597,
+          26474.381017692434
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_1",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 810.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 574.663291905852,
+              "trip_predicted_waiting_seconds": 128.866437,
+              "task_quantity": 2,
+              "trip_total_parcels": 2
+            },
+            "probability": 9.594628087174064e-05,
+            "reason": null,
+            "scorer_ms": 1.6949999990174547
+          },
+          {
+            "task_id": "task_048",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_022",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_06",
+                "task_ids": [
+                  "task_048"
+                ]
+              },
+              {
+                "location_id": "shop_09",
+                "task_ids": [
+                  "task_022"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 9.594628087174064e-05,
+        "risk_sum": null,
+        "task_set": [
+          "task_004",
+          "task_022",
+          "task_048"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T16:54:15.736554+00:00",
+    "pending_count": 2,
+    "distinct_valid_encountered": 12,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "4f13277df40f5b8d",
+        "objective_U_L_T": [
+          0,
+          221.462556,
+          26861.73740364385
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_018",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -8.997616,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 962.0196778572629,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 5,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.6845438384821851,
+            "reason": null,
+            "scorer_ms": 2.588600000308361
+          },
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 367.266006,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 962.0196778572629,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 2,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.13445016259183323,
+            "reason": null,
+            "scorer_ms": 2.7850999977090396
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_018"
+                ]
+              },
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.8189940010740184,
+        "risk_sum": 0.8189940010740184,
+        "task_set": [
+          "task_004",
+          "task_018"
+        ]
+      },
+      {
+        "candidate_id": "725633a3f784e081",
+        "objective_U_L_T": [
+          0,
+          943.0702799999999,
+          27236.767102994003
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 810.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 574.663291905852,
+              "trip_predicted_waiting_seconds": 79.622392,
+              "task_quantity": 2,
+              "trip_total_parcels": 2
+            },
+            "probability": 9.993693517696443e-05,
+            "reason": null,
+            "scorer_ms": 3.4344000014243647
+          },
+          {
+            "task_id": "task_018",
+            "shipper_id": "shipper_3",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_3",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_018"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 9.993693517696443e-05,
+        "risk_sum": null,
+        "task_set": [
+          "task_004",
+          "task_018"
+        ]
+      },
+      {
+        "candidate_id": "68cef847b7c7e62c",
+        "objective_U_L_T": [
+          0,
+          1556.726135,
+          27236.767102994003
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 810.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 574.663291905852,
+              "trip_predicted_waiting_seconds": 79.622392,
+              "task_quantity": 2,
+              "trip_total_parcels": 2
+            },
+            "probability": 9.993693517696443e-05,
+            "reason": null,
+            "scorer_ms": 2.6662000018404797
+          },
+          {
+            "task_id": "task_018",
+            "shipper_id": "shipper_2",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_018"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 9.993693517696443e-05,
+        "risk_sum": null,
+        "task_set": [
+          "task_004",
+          "task_018"
+        ]
+      },
+      {
+        "candidate_id": "31eb51216c1f7b8c",
+        "objective_U_L_T": [
+          0,
+          612.66551,
+          26883.684372932956
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 810.0,
+              "stop_position": 1,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 983.9666471463731,
+              "trip_predicted_waiting_seconds": 79.622392,
+              "task_quantity": 2,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.00022216521450685753,
+            "reason": null,
+            "scorer_ms": 2.798199995595496
+          },
+          {
+            "task_id": "task_018",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": -400.20057,
+              "stop_position": 2,
+              "trip_stop_count": 2,
+              "trip_predicted_travel_seconds": 983.9666471463731,
+              "trip_predicted_waiting_seconds": 79.622392,
+              "task_quantity": 5,
+              "trip_total_parcels": 7
+            },
+            "probability": 0.9886929350220733,
+            "reason": null,
+            "scorer_ms": 2.892100004828535
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              },
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_018"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.9889151002365802,
+        "risk_sum": 0.9889151002365802,
+        "task_set": [
+          "task_004",
+          "task_018"
+        ]
+      },
+      {
+        "candidate_id": "fe72904d93bd9f7a",
+        "objective_U_L_T": [
+          0,
+          1546.124064,
+          27236.767102994003
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_004",
+            "shipper_id": "shipper_4",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 810.0,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 574.663291905852,
+              "trip_predicted_waiting_seconds": 79.622392,
+              "task_quantity": 2,
+              "trip_total_parcels": 2
+            },
+            "probability": 9.993693517696443e-05,
+            "reason": null,
+            "scorer_ms": 3.029799998330418
+          },
+          {
+            "task_id": "task_018",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_4",
+            "stops": [
+              {
+                "location_id": "shop_10",
+                "task_ids": [
+                  "task_004"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_07",
+                "task_ids": [
+                  "task_018"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 9.993693517696443e-05,
+        "risk_sum": null,
+        "task_set": [
+          "task_004",
+          "task_018"
+        ]
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "scenario_id": "pilot_n60_d15_g11001_t7301",
+    "at": "2019-03-04T17:19:43.623654+00:00",
+    "pending_count": 3,
+    "distinct_valid_encountered": 69,
+    "retained_same_task_set_pairs": 10,
+    "candidates": [
+      {
+        "candidate_id": "e689c53962a73bd5",
+        "objective_U_L_T": [
+          1,
+          384.774869,
+          29282.704258820377
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_060",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_024",
+            "shipper_id": "shipper_2",
+            "eligible_scope": true,
+            "features": {
+              "predicted_slack_seconds": 308.646046,
+              "stop_position": 1,
+              "trip_stop_count": 1,
+              "trip_predicted_travel_seconds": 456.94379392929585,
+              "trip_predicted_waiting_seconds": 0.0,
+              "task_quantity": 3,
+              "trip_total_parcels": 3
+            },
+            "probability": 0.02055132839043714,
+            "reason": null,
+            "scorer_ms": 2.2602000026381575
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_14",
+                "task_ids": [
+                  "task_060"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_2",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_024"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": 0.02055132839043714,
+        "risk_sum": null,
+        "task_set": [
+          "task_024",
+          "task_060"
+        ]
+      },
+      {
+        "candidate_id": "8e17e7f38521eb07",
+        "objective_U_L_T": [
+          1,
+          384.774869,
+          29196.975547020218
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_024",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_060",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_024"
+                ]
+              },
+              {
+                "location_id": "shop_14",
+                "task_ids": [
+                  "task_060"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_024",
+          "task_060"
+        ]
+      },
+      {
+        "candidate_id": "cf07cb25bd073cfe",
+        "objective_U_L_T": [
+          1,
+          1129.77251,
+          29159.02896357442
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_060",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_024",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_14",
+                "task_ids": [
+                  "task_060"
+                ]
+              },
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_024"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_024",
+          "task_060"
+        ]
+      },
+      {
+        "candidate_id": "2798a8388f4f87e3",
+        "objective_U_L_T": [
+          1,
+          447.176706,
+          29282.704258820377
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_024",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_060",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_024"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_14",
+                "task_ids": [
+                  "task_060"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_024",
+          "task_060"
+        ]
+      },
+      {
+        "candidate_id": "92d066a32a1017ad",
+        "objective_U_L_T": [
+          1,
+          1383.4478060000001,
+          29282.704258820377
+        ],
+        "task_rows": [
+          {
+            "task_id": "task_060",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          },
+          {
+            "task_id": "task_024",
+            "shipper_id": "shipper_1",
+            "eligible_scope": false,
+            "features": null,
+            "probability": null,
+            "reason": "not_due_now_idle_empty_at_depot",
+            "scorer_ms": null
+          }
+        ],
+        "plans": [
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_14",
+                "task_ids": [
+                  "task_060"
+                ]
+              }
+            ]
+          },
+          {
+            "shipper_id": "shipper_1",
+            "stops": [
+              {
+                "location_id": "shop_12",
+                "task_ids": [
+                  "task_024"
+                ]
+              }
+            ]
+          }
+        ],
+        "supported_probability_sum": null,
+        "risk_sum": null,
+        "task_set": [
+          "task_024",
+          "task_060"
+        ]
+      }
+    ]
+  }
+]

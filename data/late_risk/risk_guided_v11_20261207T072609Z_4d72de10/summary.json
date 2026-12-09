@@ -1,0 +1,163 @@
+{
+  "OFF": {
+    "actual_U_L_T": [
+      0,
+      1075.582039,
+      46412.665154
+    ],
+    "actual_late_tasks": 4,
+    "decision_count": 49,
+    "wall_seconds": 73.56917709999834,
+    "observations": 87,
+    "search_evaluation_requests": 1782,
+    "search_shared_evaluations": 381,
+    "max_requests_per_observation": 253,
+    "total_solution_evaluations": 975,
+    "related_calls": 0,
+    "risk_anchor_calls": 0,
+    "anchor_changed": 0,
+    "task_rows_considered": 0,
+    "scope_eligible_task_rows": 0,
+    "probability_available_task_rows": 0,
+    "scorer_calls": 0,
+    "risk_cache_hits": 0,
+    "negative_cache_hits": 0,
+    "predict_proba_calls": 0,
+    "max_scorer_calls_per_observation": 0,
+    "max_predict_proba_calls_per_observation": 0,
+    "unique_tasks_with_probability": 0,
+    "scorer_latency_ms": null,
+    "native_predict_latency_ms": null,
+    "fallback_reasons": {},
+    "task_rejection_reasons": {}
+  },
+  "ON": {
+    "actual_U_L_T": [
+      0,
+      521.973053,
+      46355.390471
+    ],
+    "actual_late_tasks": 4,
+    "decision_count": 49,
+    "wall_seconds": 76.06764819999808,
+    "observations": 87,
+    "search_evaluation_requests": 1957,
+    "search_shared_evaluations": 421,
+    "max_requests_per_observation": 440,
+    "total_solution_evaluations": 1015,
+    "related_calls": 60,
+    "risk_anchor_calls": 54,
+    "anchor_changed": 32,
+    "task_rows_considered": 142,
+    "scope_eligible_task_rows": 108,
+    "probability_available_task_rows": 108,
+    "scorer_calls": 26,
+    "risk_cache_hits": 82,
+    "negative_cache_hits": 0,
+    "predict_proba_calls": 26,
+    "max_scorer_calls_per_observation": 6,
+    "max_predict_proba_calls_per_observation": 6,
+    "unique_tasks_with_probability": 23,
+    "scorer_latency_ms": {
+      "min": 1.738799997838214,
+      "p05": 1.9040999977733009,
+      "p50": 2.413700000033714,
+      "p95": 8.465950006211642,
+      "max": 15.632000009645708
+    },
+    "native_predict_latency_ms": {
+      "min": 1.14160000521224,
+      "p05": 1.209775004099356,
+      "p50": 1.6320500071742572,
+      "p95": 5.29544999517384,
+      "max": 13.509600001270883
+    },
+    "fallback_reasons": {
+      "no_valid_scores": 6
+    },
+    "task_rejection_reasons": {
+      "not_due_now_idle_empty_at_depot": 34
+    }
+  },
+  "V1_reference": {
+    "actual_U_L_T": [
+      0,
+      1075.582039,
+      46412.665154
+    ],
+    "actual_late_tasks": 4,
+    "decision_count": 49,
+    "wall_seconds": 61.708969100000104,
+    "observations": 87,
+    "search_evaluation_requests": 1782,
+    "search_shared_evaluations": 381,
+    "max_requests_per_observation": 253,
+    "total_solution_evaluations": 975,
+    "related_calls": 54,
+    "risk_anchor_calls": 36,
+    "anchor_changed": 19,
+    "task_rows_considered": 126,
+    "scope_eligible_task_rows": 96,
+    "probability_available_task_rows": 72,
+    "scorer_calls": 18,
+    "risk_cache_hits": 54,
+    "negative_cache_hits": 0,
+    "predict_proba_calls": 18,
+    "max_scorer_calls_per_observation": 2,
+    "max_predict_proba_calls_per_observation": 2,
+    "unique_tasks_with_probability": 18,
+    "scorer_latency_ms": {
+      "min": 0.5581000004895031,
+      "p05": 0.861125001028995,
+      "p50": 2.246199997898657,
+      "p95": 4.24285999943094,
+      "max": 9.253099997295067
+    },
+    "native_predict_latency_ms": {
+      "min": 0.3580999982659705,
+      "p05": 0.5307350016664714,
+      "p50": 1.474900000175694,
+      "p95": 3.234449999945346,
+      "max": 8.199299998523202
+    },
+    "fallback_reasons": {
+      "incomplete_scope_or_features": 18
+    },
+    "task_rejection_reasons": {
+      "not_due_now_idle_empty_at_depot": 30
+    }
+  },
+  "partial_coverage_calls": 16,
+  "partial_scope_calls": 16,
+  "selected_solution_history_changed": true,
+  "dispatch_decisions_changed": true,
+  "OFF_parity": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true
+  },
+  "ON_determinism": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true,
+    "risk_except_latency": true,
+    "diagnostics": true
+  },
+  "ON_repeat_wall_seconds": 76.70606929999485,
+  "matched_observations": 56,
+  "unmatched_ON_observations": 31,
+  "selected_solution_changes_on_matched_observations": 1,
+  "changed_anchor_events": 32,
+  "restored_incumbent_events": 28,
+  "semantic_new_solution_events": 2,
+  "accepted_new_solution_events": 0,
+  "new_best_events": 0
+}

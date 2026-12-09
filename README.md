@@ -1,5 +1,12 @@
 # SmartLogistics NYC
 
+.\.venv\Scripts\python.exe -B -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
+
+& "C:\Program Files\nodejs\npm.cmd" --prefix frontend run dev
+
+
+
+
 Luồng đang sử dụng: **LightGBM edge speed → predicted edge travel seconds →
 A* fastest path → Greedy Fleet V2 / ALNS Online V1**, chung evaluator
 `released-fleet-v1`. A* giữ snapshot trọng số tại departure, heuristic bằng 0;

@@ -1,0 +1,227 @@
+{
+  "pairs": [
+    {
+      "pair_index": 0,
+      "ALNS_preferred": "0c5951f2e151c3e5",
+      "CatBoost_preferred": "21ac0dd2069129a1",
+      "outcomes": {
+        "0c5951f2e151c3e5": {
+          "candidate_id": "0c5951f2e151c3e5",
+          "CatBoost_expected_late_count": 2.058271941287217,
+          "ALNS_forecast_U_L_T": [
+            1,
+            183.74013300000001,
+            26264.105185649998
+          ],
+          "candidate_task_outcomes": [
+            {
+              "task_id": "task_004",
+              "pickup_completed_at": "2019-03-04T17:19:51.029192+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 299.029192
+            },
+            {
+              "task_id": "task_022",
+              "pickup_completed_at": "2019-03-04T17:10:59.837146+00:00",
+              "completed": true,
+              "late": false,
+              "lateness_seconds": 0.0
+            },
+            {
+              "task_id": "task_048",
+              "pickup_completed_at": "2019-03-04T17:04:08.952803+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 341.952803
+            }
+          ],
+          "candidate_actual_U_L_T": [
+            0,
+            640.9819950000001,
+            1617.5413260000005
+          ],
+          "candidate_trips_completed": true,
+          "candidate_actual_late_tasks": 2,
+          "engine_actual_U_L_T_common_continuation": [
+            20,
+            640.9819950000001,
+            29021.571129999997
+          ],
+          "engine_actual_late_tasks": 2,
+          "traffic_realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+          "precommit_hidden_sha256": "4264f03902cd0ada8b42fa576fb3bb0d50a62580eb60bf75b7792a604b780ae2",
+          "observation_sha256": "821be6f377d73eecbeef7646160d0c1f8a8b23850bb3747ea3364487be6243a1",
+          "simulation_sha256": "1b94a7d1ab05616ab3d65d0a43d0cbf71c588365beec097a5a217724bb9a8286",
+          "existing_commitments_unchanged": true,
+          "parent_unchanged": true
+        },
+        "21ac0dd2069129a1": {
+          "candidate_id": "21ac0dd2069129a1",
+          "CatBoost_expected_late_count": 1.9775902304501871,
+          "ALNS_forecast_U_L_T": [
+            1,
+            881.783369,
+            26213.315403250836
+          ],
+          "candidate_task_outcomes": [
+            {
+              "task_id": "task_004",
+              "pickup_completed_at": "2019-03-04T17:01:22+00:00",
+              "completed": true,
+              "late": false,
+              "lateness_seconds": 0.0
+            },
+            {
+              "task_id": "task_022",
+              "pickup_completed_at": "2019-03-04T17:21:22.078328+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 527.078328
+            },
+            {
+              "task_id": "task_048",
+              "pickup_completed_at": "2019-03-04T17:14:20.022129+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 953.022129
+            }
+          ],
+          "candidate_actual_U_L_T": [
+            0,
+            1480.100457,
+            1607.4517910000013
+          ],
+          "candidate_trips_completed": true,
+          "candidate_actual_late_tasks": 2,
+          "engine_actual_U_L_T_common_continuation": [
+            20,
+            1480.100457,
+            29011.481594999997
+          ],
+          "engine_actual_late_tasks": 2,
+          "traffic_realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+          "precommit_hidden_sha256": "4264f03902cd0ada8b42fa576fb3bb0d50a62580eb60bf75b7792a604b780ae2",
+          "observation_sha256": "821be6f377d73eecbeef7646160d0c1f8a8b23850bb3747ea3364487be6243a1",
+          "simulation_sha256": "6185f56731395e4d5c85c4634d0782d1861e1e2c836fd304a713c348566b31b3",
+          "existing_commitments_unchanged": true,
+          "parent_unchanged": true
+        }
+      },
+      "scope": "Two correlated pairs share one state and the same CatBoost-preferred candidate; not independent replicates."
+    },
+    {
+      "pair_index": 1,
+      "ALNS_preferred": "d7deb54b0a83f142",
+      "CatBoost_preferred": "21ac0dd2069129a1",
+      "outcomes": {
+        "d7deb54b0a83f142": {
+          "candidate_id": "d7deb54b0a83f142",
+          "CatBoost_expected_late_count": 2.2088452421437763,
+          "ALNS_forecast_U_L_T": [
+            1,
+            488.42810199999997,
+            26481.29068888106
+          ],
+          "candidate_task_outcomes": [
+            {
+              "task_id": "task_004",
+              "pickup_completed_at": "2019-03-04T17:15:26.039951+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 34.039951
+            },
+            {
+              "task_id": "task_022",
+              "pickup_completed_at": "2019-03-04T17:26:14.659357+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 819.659357
+            },
+            {
+              "task_id": "task_048",
+              "pickup_completed_at": "2019-03-04T17:04:08.952803+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 341.952803
+            }
+          ],
+          "candidate_actual_U_L_T": [
+            0,
+            1195.652111,
+            2045.6721280000002
+          ],
+          "candidate_trips_completed": true,
+          "candidate_actual_late_tasks": 3,
+          "engine_actual_U_L_T_common_continuation": [
+            20,
+            1195.652111,
+            29449.701931999996
+          ],
+          "engine_actual_late_tasks": 3,
+          "traffic_realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+          "precommit_hidden_sha256": "4264f03902cd0ada8b42fa576fb3bb0d50a62580eb60bf75b7792a604b780ae2",
+          "observation_sha256": "821be6f377d73eecbeef7646160d0c1f8a8b23850bb3747ea3364487be6243a1",
+          "simulation_sha256": "6d7a1054b696730ee55e660de71d191544c5234a69439a5c3d7941e22de69268",
+          "existing_commitments_unchanged": true,
+          "parent_unchanged": true
+        },
+        "21ac0dd2069129a1": {
+          "candidate_id": "21ac0dd2069129a1",
+          "CatBoost_expected_late_count": 1.9775902304501871,
+          "ALNS_forecast_U_L_T": [
+            1,
+            881.783369,
+            26213.315403250836
+          ],
+          "candidate_task_outcomes": [
+            {
+              "task_id": "task_004",
+              "pickup_completed_at": "2019-03-04T17:01:22+00:00",
+              "completed": true,
+              "late": false,
+              "lateness_seconds": 0.0
+            },
+            {
+              "task_id": "task_022",
+              "pickup_completed_at": "2019-03-04T17:21:22.078328+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 527.078328
+            },
+            {
+              "task_id": "task_048",
+              "pickup_completed_at": "2019-03-04T17:14:20.022129+00:00",
+              "completed": true,
+              "late": true,
+              "lateness_seconds": 953.022129
+            }
+          ],
+          "candidate_actual_U_L_T": [
+            0,
+            1480.100457,
+            1607.4517910000013
+          ],
+          "candidate_trips_completed": true,
+          "candidate_actual_late_tasks": 2,
+          "engine_actual_U_L_T_common_continuation": [
+            20,
+            1480.100457,
+            29011.481594999997
+          ],
+          "engine_actual_late_tasks": 2,
+          "traffic_realization_id": "dd954c8bd9890f8b0b36a80650cc8090f6b3ee7aadf58c7d39e45a6e167e58d3",
+          "precommit_hidden_sha256": "4264f03902cd0ada8b42fa576fb3bb0d50a62580eb60bf75b7792a604b780ae2",
+          "observation_sha256": "821be6f377d73eecbeef7646160d0c1f8a8b23850bb3747ea3364487be6243a1",
+          "simulation_sha256": "6185f56731395e4d5c85c4634d0782d1861e1e2c836fd304a713c348566b31b3",
+          "existing_commitments_unchanged": true,
+          "parent_unchanged": true
+        }
+      },
+      "scope": "Two correlated pairs share one state and the same CatBoost-preferred candidate; not independent replicates."
+    }
+  ],
+  "repeated_candidate_exact": true,
+  "same_snapshot_tasks_shipper_and_absolute_time_traffic_field": true,
+  "limits": "Feasibility only: one state, three candidates, two correlated pairs, no new-dispatch continuation. Neither calibration nor reranking policy improvement demonstrated."
+}

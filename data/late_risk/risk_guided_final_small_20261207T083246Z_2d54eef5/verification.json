@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "conditions": 2,
+  "arms_per_condition": 3,
+  "protected_manifest_passed": 152,
+  "input_sha256": {
+    "research/risk_guided_small_evaluation.py": "e5c8ca0bf23ace2c226f08e7212be00ddb93841824c7034b1e957d72a231752b",
+    "tests/test_risk_guided_small_evaluation.py": "441148f3d754a749be065d7097f704850a1ff3fcd3b22163db8dc024085914c3",
+    "research/risk_guided_alns_v11.py": "984cb8b9f8f88473fc55c3df145b3e3565e4e4e578afb538bd7941ca69bcc578",
+    "research/risk_guided_alns.py": "dfed0b5b56322ed41c39609cb95cf4c8c1a53b7cb3159b9ee696f76adb8be54d",
+    "research/risk_guided_search_diagnostics.py": "301cb31d0614b34cc6d917dfa2757c4c03276a4995ab59a3fbb4cfc0901ef621",
+    "research/run_risk_guided_alns_v1.py": "4a546905ce144b565a527a668c64de8e8bacc238e3180264162c325ba2f4c018",
+    "research/risk_aware_alns_shadow.py": "4f2d44ff625721899bc75f257fdd0cceb1b9f6813118195792139facd5418765",
+    "backend/app/late_risk.py": "1417ca6b34727fb0c439dd79a556d3fe4c43b7def0301123d2b6fc1ae218d071",
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "config/alns.json": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "data/late_risk/dashboard_model/model_bundle.joblib": "8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+    "data/late_risk/dashboard_model/feature_schema.json": "2a242ff99de6e34ca3ae2d6b10b72c4e3747f58574113a90fd4eb8044b35ca8d",
+    "data/simulation/final_validation/summary.json": "778fd07abba7e7a6added996c3ebc0cd569ab63ae0ec0fbeb5cdfe4512006709",
+    "data/simulation/phase7_multiseed/pairs/n60_d15_g11002_t7301.json": "563bc39b4364fc633c81ced697d25e7355c80222af480adbc5db36e4e42b084c",
+    "data/simulation/phase7_validation/n100_d15.json": "ac9484d7d6a77ec41be4b479d26631f07c068cb77cb09903c76316709a9946bb"
+  },
+  "unchanged_V11_core_model_config": true,
+  "invariants_all_six_runs_passed": true,
+  "scorer_calls_cap_24_passed": true,
+  "output_sha256": {
+    "configuration.json": "3dbb8f28691016ed432f3fcdbe3e2f964541184e8509c352009a3c13057503e2",
+    "n100_d15_g11001_t7301_A.json": "a6dcb8032b8546bb0b5054a79ee276d8fedb83740a545dac395efe733827eb71",
+    "n100_d15_g11001_t7301_B.json": "2da37d3e0fb95f0909c9ed1d5daae094654718aea7bcd271f00225988a7633ca",
+    "n100_d15_g11001_t7301_C.json": "ab7b34868cd379ce0ad84a6d7d9ce493c1ecb4275cecfb0b42e06ffe40be960c",
+    "n60_d15_g11002_t7301_A.json": "d76f46ac7208a5dd3fb6bce9e4b6af866daaa5ecb93f51b9f6c0a59fc1fdc751",
+    "n60_d15_g11002_t7301_B.json": "eebda7d2b1e40a3fc9241075ae917a3bd2af0cd6f4cc5b1be2f36fbcb3a0f16e",
+    "n60_d15_g11002_t7301_C.json": "93336da6e997956965a45d9e20b249760a68be8c914760198ad5dc5c31a6ed2f",
+    "summary.json": "9edbaba4df7306582627769799740adf9257ad96a3417897b5b2edbc2f3251fa"
+  }
+}

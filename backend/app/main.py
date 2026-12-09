@@ -14,6 +14,8 @@ from pydantic import BaseModel, ConfigDict, Field
 from backend.routing.service import LocationNotFound, RoutingService, SnapshotError
 from backend.app.dashboard import router as dashboard_router, DEVELOPMENT_ORIGINS
 from backend.app.replay import DashboardService, DashboardError
+from backend.app.sandbox import router as sandbox_router
+from backend.sandbox.session import SandboxError, SessionRegistry
 
 
 class RouteRequest(BaseModel):
@@ -23,20 +25,27 @@ class RouteRequest(BaseModel):
     departure_datetime: str = Field(min_length=1)
 
 
-def create_app(service=None, dashboard=None):
+def create_app(service=None, dashboard=None, sandbox=None):
     @asynccontextmanager
     async def lifespan(app):
         app.state.routing = service if service is not None else RoutingService.from_artifacts()
         app.state.dashboard = dashboard if dashboard is not None else DashboardService(app.state.routing)
+        app.state.sandbox = sandbox if sandbox is not None else SessionRegistry()
         try:
             yield
         finally:
             app.state.dashboard.close()
+            app.state.sandbox.close()
 
     app = FastAPI(title="SmartLogistics NYC",version="dashboard-v1",lifespan=lifespan)
     app.add_middleware(CORSMiddleware,allow_origins=list(DEVELOPMENT_ORIGINS),
-                       allow_methods=["GET","POST"],allow_headers=["Content-Type"],allow_credentials=False)
+                       allow_methods=["GET","POST","DELETE"],allow_headers=["Content-Type"],allow_credentials=False)
     app.include_router(dashboard_router)
+    app.include_router(sandbox_router)
+
+    @app.exception_handler(SandboxError)
+    async def sandbox_error(request, error):
+        return JSONResponse(status_code=error.status, content={"detail": {"code": error.code, "message": str(error)}})
 
     @app.exception_handler(DashboardError)
     async def dashboard_error(request,error):

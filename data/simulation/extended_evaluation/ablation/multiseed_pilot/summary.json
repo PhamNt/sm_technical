@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "plan": {
+    "workloads": [
+      60,
+      100
+    ],
+    "demand_seeds_per_workload": [
+      11001,
+      11002
+    ],
+    "traffic_seeds": [
+      7301
+    ],
+    "deadline_after_ready_minutes": 30,
+    "scenarios": 4,
+    "runs": 16,
+    "configuration_order": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "selection": "Fixed before execution; reused registered experiment seeds, not fresh held-out seeds",
+    "generation": "generate_scenario(n, scenario_seed=demand_seed-n); replace deadline with ready+offset",
+    "replays": 0
+  },
+  "plan_sha256": "648ec7f754c6bd3b479c05384e030549ecdc5beadda64ce5275d4730db0e6ca5",
+  "locked_at_utc": "2026-12-04T14:41:30.608606+00:00",
+  "generation_smoke": "PASS",
+  "completed_runs": 16,
+  "completed_scenarios": 4,
+  "configuration": {
+    "version": "alns_online_v1",
+    "search_seed": 9101,
+    "max_iterations": 40,
+    "no_improvement_limit": 12,
+    "max_evaluation_requests": 4000,
+    "max_removed_tasks": 4,
+    "removal_fraction": 0.5,
+    "reaction": 0.2,
+    "minimum_operator_weight": 0.1,
+    "rewards": {
+      "new_best": 6.0,
+      "current_improvement": 3.0,
+      "accepted": 1.0,
+      "rejected": 0.1
+    },
+    "worse_acceptance_probability": 0.05,
+    "acceptance": "Accept lexicographically better current candidates; accept equal scores with deterministic canonical tie; diversify with probability 0.05 only if U is unchanged. Best-so-far is always compared by the exact shared lexicographic objective",
+    "budget_policy": "Deterministic per-observation iteration/evaluation-request limits including cache hits; no wall-clock stopping. Greedy initialization is reported separately from search",
+    "pilot_additional_cases": [
+      {
+        "tasks": 60,
+        "deadline_minutes": 15,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      },
+      {
+        "tasks": 140,
+        "deadline_minutes": 30,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      }
+    ],
+    "pilot_selection": "Fixed before ALNS outcomes: original 30/60/100 plus the two listed cells of the unchanged predeclared grid. Do not filter unsuccessful cells or tune parameters using actual execution KPIs"
+  },
+  "predictor_identity": {
+    "constant_train": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+    "lightgbm": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d"
+  },
+  "baseline_mph": 14.253,
+  "provenance": {
+    "graph_sha256": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "feature_sha256": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "metadata_sha256": "e7795dd3aefeec1952575ce2947e40229604abb06f0252302c31562016bd1b03",
+    "runner_sha256": "01c1df9bf543f849892bad694f380f94dc8218a76882ebe80d0ce39e09ee713f",
+    "simulation_config_sha256": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe",
+    "alns_config_sha256": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "traffic_calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+    "protected_file_count": 702,
+    "protected_manifest_sha256": "daeefb6d9c1073b0fe0d33ddc86d0681ab7df73b780f81bfb67749627f410d55",
+    "previous_extended_file_count": 15,
+    "previous_extended_manifest_sha256": "cc056c742fb84ee07494318bf98e73c17cf8431faa5ade3480977f3fd7542125"
+  },
+  "cases": [
+    {
+      "scenario_id": "ablation_n60_d30_g11001_t7301",
+      "workload": 60,
+      "deadline_minutes": 30,
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "demand_sha256": "b80ed594d539ec120636a1d8db13db75d67939f38cc99dbda73684d44ca6ea5a",
+      "tasks_sha256": "66f82ed62e2b4e4649a60a74799179f20610a3ab9b4e5b32cdaf9dcbcbd47f5a"
+    },
+    {
+      "scenario_id": "ablation_n60_d30_g11002_t7301",
+      "workload": 60,
+      "deadline_minutes": 30,
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "demand_sha256": "3a1eada112e4bb0bbd17850bdfd15ffc53037ec2d135c6f2e266becb6102cac0",
+      "tasks_sha256": "c90c35d78845057db83952fe0a2a41db29c0f0f3cb2bf7af26ea9dc3a570afd9"
+    },
+    {
+      "scenario_id": "ablation_n100_d30_g11001_t7301",
+      "workload": 100,
+      "deadline_minutes": 30,
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "demand_sha256": "801b30eef17a8af750bed4238aeeceab825de3c0c812344ea16bac04d43fe3f6",
+      "tasks_sha256": "6cc07daa3420a1b1ba3d8ab901429fa21260fcb8c81b02bd0adaed820e039904"
+    },
+    {
+      "scenario_id": "ablation_n100_d30_g11002_t7301",
+      "workload": 100,
+      "deadline_minutes": 30,
+      "demand_seed": 11002,
+      "traffic_seed": 7301,
+      "demand_sha256": "d4897078d381f2a06283d918243ca7cc415261a7a7f74e4deb094ef3b52848f2",
+      "tasks_sha256": "a89ac26dc98e94f41d5476d3b876e00dd464eb69b86c6618291c6cb6bcaef30f"
+    }
+  ],
+  "forecast_definition": "Commit-time U: tasks without a committed predicted pickup by horizon; L: sum positive predicted pickup minus deadline; T: sum original committed-trip travel predictions. Terminal runner score is retained separately in run artifacts and is not a pure forecast.",
+  "dependence": "Paired A/B/C/D; shared demand across traffic seeds and shared generator prefixes across workloads. One traffic world seed; graph/model/locations/calibration shared. Descriptive pilot, no independent-sample or significance claim.",
+  "timing_policy": "Serial runs; fresh empty RoutingService cache for every run; shared immutable predictors. No replays or controlled speedup claim.",
+  "elapsed_seconds": 1162.5827806999441,
+  "effects": {
+    "pairs": {
+      "predictor_greedy": {
+        "first": "A",
+        "second": "B",
+        "win_tie_loss_second_vs_first": [
+          3,
+          0,
+          1
+        ],
+        "T_effects_only_when_U_L_equivalent": []
+      },
+      "predictor_alns": {
+        "first": "C",
+        "second": "D",
+        "win_tie_loss_second_vs_first": [
+          4,
+          0,
+          0
+        ],
+        "T_effects_only_when_U_L_equivalent": []
+      },
+      "optimizer_constant": {
+        "first": "A",
+        "second": "C",
+        "win_tie_loss_second_vs_first": [
+          4,
+          0,
+          0
+        ],
+        "T_effects_only_when_U_L_equivalent": [
+          {
+            "scenario_id": "ablation_n60_d30_g11002_t7301",
+            "delta_seconds_second_minus_first": -174.0927029999948,
+            "reduction_percent": 0.3134746524730554
+          }
+        ]
+      },
+      "optimizer_lightgbm": {
+        "first": "B",
+        "second": "D",
+        "win_tie_loss_second_vs_first": [
+          3,
+          0,
+          1
+        ],
+        "T_effects_only_when_U_L_equivalent": []
+      }
+    },
+    "interaction": [
+      {
+        "scenario_id": "ablation_n60_d30_g11001_t7301",
+        "U_L_equivalent_all_four": false,
+        "T_difference_in_differences_seconds": null
+      },
+      {
+        "scenario_id": "ablation_n60_d30_g11002_t7301",
+        "U_L_equivalent_all_four": false,
+        "T_difference_in_differences_seconds": null
+      },
+      {
+        "scenario_id": "ablation_n100_d30_g11001_t7301",
+        "U_L_equivalent_all_four": false,
+        "T_difference_in_differences_seconds": null
+      },
+      {
+        "scenario_id": "ablation_n100_d30_g11002_t7301",
+        "U_L_equivalent_all_four": false,
+        "T_difference_in_differences_seconds": null
+      }
+    ],
+    "interaction_definition": "(T_D - T_C) - (T_B - T_A); descriptive only when all four U/L equivalent",
+    "comparison_policy": "Exact lexicographic executed U,L,T. T interpretation requires same U and |delta L|<=1e-6 seconds. No tuple sums/means."
+  },
+  "protected_unchanged": true,
+  "previous_extended_unchanged": true,
+  "routing_inputs_unchanged": true,
+  "sum_run_runtime_seconds": 1130.1608175996225
+}

@@ -1,0 +1,1430 @@
+{
+  "case_ids": [
+    "n60_d15_g11002_t7301",
+    "n100_d15_g11001_t7301"
+  ],
+  "scenario_documents": [
+    {
+      "scenario_id": "pilot_n60_d15_g11002_t7301",
+      "start_time": "2019-03-04T08:00:00-05:00",
+      "horizon": "2019-03-04T17:00:00-05:00",
+      "traffic_seed": 7301,
+      "service": {
+        "pickup_base_seconds": 60,
+        "pickup_per_parcel_seconds": 15,
+        "unload_base_seconds": 120,
+        "unload_per_parcel_seconds": 5
+      },
+      "provenance": {
+        "graph_sha256": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+        "model_sha256": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+        "feature_sha256": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+        "locations_sha256": "3d34b533a93c1f03800bd6e50391ba3e23bf7ea0dd43612bd9e420cecc2a98b6"
+      },
+      "shippers": [
+        {
+          "shipper_id": "shipper_1",
+          "capacity": 10
+        },
+        {
+          "shipper_id": "shipper_2",
+          "capacity": 10
+        },
+        {
+          "shipper_id": "shipper_3",
+          "capacity": 10
+        },
+        {
+          "shipper_id": "shipper_4",
+          "capacity": 10
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "task_001",
+          "shop_id": "shop_17",
+          "quantity": 3,
+          "release_time": "2019-03-04T11:04:57-05:00",
+          "ready_time": "2019-03-04T11:20:48-05:00",
+          "deadline": "2019-03-04T11:35:48-05:00"
+        },
+        {
+          "task_id": "task_002",
+          "shop_id": "shop_12",
+          "quantity": 4,
+          "release_time": "2019-03-04T10:41:08-05:00",
+          "ready_time": "2019-03-04T10:53:49-05:00",
+          "deadline": "2019-03-04T11:08:49-05:00"
+        },
+        {
+          "task_id": "task_003",
+          "shop_id": "shop_09",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:07:32-05:00",
+          "ready_time": "2019-03-04T11:16:37-05:00",
+          "deadline": "2019-03-04T11:31:37-05:00"
+        },
+        {
+          "task_id": "task_004",
+          "shop_id": "shop_02",
+          "quantity": 5,
+          "release_time": "2019-03-04T10:41:59-05:00",
+          "ready_time": "2019-03-04T10:57:41-05:00",
+          "deadline": "2019-03-04T11:12:41-05:00"
+        },
+        {
+          "task_id": "task_005",
+          "shop_id": "shop_17",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:30:08-05:00",
+          "ready_time": "2019-03-04T09:41:59-05:00",
+          "deadline": "2019-03-04T09:56:59-05:00"
+        },
+        {
+          "task_id": "task_006",
+          "shop_id": "shop_06",
+          "quantity": 4,
+          "release_time": "2019-03-04T08:00:11-05:00",
+          "ready_time": "2019-03-04T08:05:30-05:00",
+          "deadline": "2019-03-04T08:20:30-05:00"
+        },
+        {
+          "task_id": "task_007",
+          "shop_id": "shop_13",
+          "quantity": 2,
+          "release_time": "2019-03-04T09:35:20-05:00",
+          "ready_time": "2019-03-04T09:37:20-05:00",
+          "deadline": "2019-03-04T09:52:20-05:00"
+        },
+        {
+          "task_id": "task_008",
+          "shop_id": "shop_06",
+          "quantity": 3,
+          "release_time": "2019-03-04T13:37:18-05:00",
+          "ready_time": "2019-03-04T13:50:31-05:00",
+          "deadline": "2019-03-04T14:05:31-05:00"
+        },
+        {
+          "task_id": "task_009",
+          "shop_id": "shop_09",
+          "quantity": 1,
+          "release_time": "2019-03-04T10:47:17-05:00",
+          "ready_time": "2019-03-04T10:48:52-05:00",
+          "deadline": "2019-03-04T11:03:52-05:00"
+        },
+        {
+          "task_id": "task_010",
+          "shop_id": "shop_17",
+          "quantity": 5,
+          "release_time": "2019-03-04T11:29:06-05:00",
+          "ready_time": "2019-03-04T11:40:30-05:00",
+          "deadline": "2019-03-04T11:55:30-05:00"
+        },
+        {
+          "task_id": "task_011",
+          "shop_id": "shop_03",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:07:29-05:00",
+          "ready_time": "2019-03-04T12:15:53-05:00",
+          "deadline": "2019-03-04T12:30:53-05:00"
+        },
+        {
+          "task_id": "task_012",
+          "shop_id": "shop_11",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:53:14-05:00",
+          "ready_time": "2019-03-04T09:53:53-05:00",
+          "deadline": "2019-03-04T10:08:53-05:00"
+        },
+        {
+          "task_id": "task_013",
+          "shop_id": "shop_12",
+          "quantity": 2,
+          "release_time": "2019-03-04T10:08:26-05:00",
+          "ready_time": "2019-03-04T10:21:00-05:00",
+          "deadline": "2019-03-04T10:36:00-05:00"
+        },
+        {
+          "task_id": "task_014",
+          "shop_id": "shop_16",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:15:59-05:00",
+          "ready_time": "2019-03-04T09:20:07-05:00",
+          "deadline": "2019-03-04T09:35:07-05:00"
+        },
+        {
+          "task_id": "task_015",
+          "shop_id": "shop_03",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:08:44-05:00",
+          "ready_time": "2019-03-04T08:21:14-05:00",
+          "deadline": "2019-03-04T08:36:14-05:00"
+        },
+        {
+          "task_id": "task_016",
+          "shop_id": "shop_08",
+          "quantity": 1,
+          "release_time": "2019-03-04T12:18:10-05:00",
+          "ready_time": "2019-03-04T12:26:13-05:00",
+          "deadline": "2019-03-04T12:41:13-05:00"
+        },
+        {
+          "task_id": "task_017",
+          "shop_id": "shop_17",
+          "quantity": 5,
+          "release_time": "2019-03-04T13:30:34-05:00",
+          "ready_time": "2019-03-04T13:43:30-05:00",
+          "deadline": "2019-03-04T13:58:30-05:00"
+        },
+        {
+          "task_id": "task_018",
+          "shop_id": "shop_15",
+          "quantity": 5,
+          "release_time": "2019-03-04T09:24:40-05:00",
+          "ready_time": "2019-03-04T09:38:59-05:00",
+          "deadline": "2019-03-04T09:53:59-05:00"
+        },
+        {
+          "task_id": "task_019",
+          "shop_id": "shop_13",
+          "quantity": 5,
+          "release_time": "2019-03-04T10:13:50-05:00",
+          "ready_time": "2019-03-04T10:26:21-05:00",
+          "deadline": "2019-03-04T10:41:21-05:00"
+        },
+        {
+          "task_id": "task_020",
+          "shop_id": "shop_14",
+          "quantity": 3,
+          "release_time": "2019-03-04T08:08:37-05:00",
+          "ready_time": "2019-03-04T08:15:50-05:00",
+          "deadline": "2019-03-04T08:30:50-05:00"
+        },
+        {
+          "task_id": "task_021",
+          "shop_id": "shop_17",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:46:23-05:00",
+          "ready_time": "2019-03-04T09:50:18-05:00",
+          "deadline": "2019-03-04T10:05:18-05:00"
+        },
+        {
+          "task_id": "task_022",
+          "shop_id": "shop_15",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:40:29-05:00",
+          "ready_time": "2019-03-04T09:40:48-05:00",
+          "deadline": "2019-03-04T09:55:48-05:00"
+        },
+        {
+          "task_id": "task_023",
+          "shop_id": "shop_06",
+          "quantity": 2,
+          "release_time": "2019-03-04T10:48:44-05:00",
+          "ready_time": "2019-03-04T11:07:55-05:00",
+          "deadline": "2019-03-04T11:22:55-05:00"
+        },
+        {
+          "task_id": "task_024",
+          "shop_id": "shop_12",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:09:35-05:00",
+          "ready_time": "2019-03-04T09:28:12-05:00",
+          "deadline": "2019-03-04T09:43:12-05:00"
+        },
+        {
+          "task_id": "task_025",
+          "shop_id": "shop_12",
+          "quantity": 1,
+          "release_time": "2019-03-04T08:05:01-05:00",
+          "ready_time": "2019-03-04T08:20:11-05:00",
+          "deadline": "2019-03-04T08:35:11-05:00"
+        },
+        {
+          "task_id": "task_026",
+          "shop_id": "shop_18",
+          "quantity": 5,
+          "release_time": "2019-03-04T09:20:18-05:00",
+          "ready_time": "2019-03-04T09:22:26-05:00",
+          "deadline": "2019-03-04T09:37:26-05:00"
+        },
+        {
+          "task_id": "task_027",
+          "shop_id": "shop_02",
+          "quantity": 1,
+          "release_time": "2019-03-04T12:42:57-05:00",
+          "ready_time": "2019-03-04T12:53:54-05:00",
+          "deadline": "2019-03-04T13:08:54-05:00"
+        },
+        {
+          "task_id": "task_028",
+          "shop_id": "shop_18",
+          "quantity": 2,
+          "release_time": "2019-03-04T13:36:00-05:00",
+          "ready_time": "2019-03-04T13:40:07-05:00",
+          "deadline": "2019-03-04T13:55:07-05:00"
+        },
+        {
+          "task_id": "task_029",
+          "shop_id": "shop_01",
+          "quantity": 3,
+          "release_time": "2019-03-04T09:01:36-05:00",
+          "ready_time": "2019-03-04T09:15:02-05:00",
+          "deadline": "2019-03-04T09:30:02-05:00"
+        },
+        {
+          "task_id": "task_030",
+          "shop_id": "shop_15",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:14:22-05:00",
+          "ready_time": "2019-03-04T11:23:55-05:00",
+          "deadline": "2019-03-04T11:38:55-05:00"
+        },
+        {
+          "task_id": "task_031",
+          "shop_id": "shop_01",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:20:25-05:00",
+          "ready_time": "2019-03-04T08:30:11-05:00",
+          "deadline": "2019-03-04T08:45:11-05:00"
+        },
+        {
+          "task_id": "task_032",
+          "shop_id": "shop_05",
+          "quantity": 3,
+          "release_time": "2019-03-04T13:16:45-05:00",
+          "ready_time": "2019-03-04T13:16:57-05:00",
+          "deadline": "2019-03-04T13:31:57-05:00"
+        },
+        {
+          "task_id": "task_033",
+          "shop_id": "shop_09",
+          "quantity": 1,
+          "release_time": "2019-03-04T13:24:22-05:00",
+          "ready_time": "2019-03-04T13:35:54-05:00",
+          "deadline": "2019-03-04T13:50:54-05:00"
+        },
+        {
+          "task_id": "task_034",
+          "shop_id": "shop_17",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:46:23-05:00",
+          "ready_time": "2019-03-04T13:02:59-05:00",
+          "deadline": "2019-03-04T13:17:59-05:00"
+        },
+        {
+          "task_id": "task_035",
+          "shop_id": "shop_04",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:16:07-05:00",
+          "ready_time": "2019-03-04T11:19:21-05:00",
+          "deadline": "2019-03-04T11:34:21-05:00"
+        },
+        {
+          "task_id": "task_036",
+          "shop_id": "shop_03",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:13:11-05:00",
+          "ready_time": "2019-03-04T12:24:35-05:00",
+          "deadline": "2019-03-04T12:39:35-05:00"
+        },
+        {
+          "task_id": "task_037",
+          "shop_id": "shop_10",
+          "quantity": 1,
+          "release_time": "2019-03-04T12:46:56-05:00",
+          "ready_time": "2019-03-04T12:51:42-05:00",
+          "deadline": "2019-03-04T13:06:42-05:00"
+        },
+        {
+          "task_id": "task_038",
+          "shop_id": "shop_13",
+          "quantity": 5,
+          "release_time": "2019-03-04T13:15:51-05:00",
+          "ready_time": "2019-03-04T13:29:58-05:00",
+          "deadline": "2019-03-04T13:44:58-05:00"
+        },
+        {
+          "task_id": "task_039",
+          "shop_id": "shop_08",
+          "quantity": 5,
+          "release_time": "2019-03-04T12:38:26-05:00",
+          "ready_time": "2019-03-04T12:41:01-05:00",
+          "deadline": "2019-03-04T12:56:01-05:00"
+        },
+        {
+          "task_id": "task_040",
+          "shop_id": "shop_12",
+          "quantity": 2,
+          "release_time": "2019-03-04T09:48:39-05:00",
+          "ready_time": "2019-03-04T09:48:39-05:00",
+          "deadline": "2019-03-04T10:03:39-05:00"
+        },
+        {
+          "task_id": "task_041",
+          "shop_id": "shop_07",
+          "quantity": 5,
+          "release_time": "2019-03-04T12:59:35-05:00",
+          "ready_time": "2019-03-04T13:16:51-05:00",
+          "deadline": "2019-03-04T13:31:51-05:00"
+        },
+        {
+          "task_id": "task_042",
+          "shop_id": "shop_07",
+          "quantity": 3,
+          "release_time": "2019-03-04T10:18:50-05:00",
+          "ready_time": "2019-03-04T10:31:55-05:00",
+          "deadline": "2019-03-04T10:46:55-05:00"
+        },
+        {
+          "task_id": "task_043",
+          "shop_id": "shop_12",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:02:04-05:00",
+          "ready_time": "2019-03-04T11:20:48-05:00",
+          "deadline": "2019-03-04T11:35:48-05:00"
+        },
+        {
+          "task_id": "task_044",
+          "shop_id": "shop_14",
+          "quantity": 1,
+          "release_time": "2019-03-04T12:09:28-05:00",
+          "ready_time": "2019-03-04T12:20:29-05:00",
+          "deadline": "2019-03-04T12:35:29-05:00"
+        },
+        {
+          "task_id": "task_045",
+          "shop_id": "shop_20",
+          "quantity": 3,
+          "release_time": "2019-03-04T08:07:26-05:00",
+          "ready_time": "2019-03-04T08:25:23-05:00",
+          "deadline": "2019-03-04T08:40:23-05:00"
+        },
+        {
+          "task_id": "task_046",
+          "shop_id": "shop_05",
+          "quantity": 5,
+          "release_time": "2019-03-04T13:42:40-05:00",
+          "ready_time": "2019-03-04T13:57:57-05:00",
+          "deadline": "2019-03-04T14:12:57-05:00"
+        },
+        {
+          "task_id": "task_047",
+          "shop_id": "shop_15",
+          "quantity": 1,
+          "release_time": "2019-03-04T10:14:27-05:00",
+          "ready_time": "2019-03-04T10:28:28-05:00",
+          "deadline": "2019-03-04T10:43:28-05:00"
+        },
+        {
+          "task_id": "task_048",
+          "shop_id": "shop_01",
+          "quantity": 5,
+          "release_time": "2019-03-04T13:36:23-05:00",
+          "ready_time": "2019-03-04T13:40:57-05:00",
+          "deadline": "2019-03-04T13:55:57-05:00"
+        },
+        {
+          "task_id": "task_049",
+          "shop_id": "shop_14",
+          "quantity": 2,
+          "release_time": "2019-03-04T12:51:23-05:00",
+          "ready_time": "2019-03-04T12:59:05-05:00",
+          "deadline": "2019-03-04T13:14:05-05:00"
+        },
+        {
+          "task_id": "task_050",
+          "shop_id": "shop_15",
+          "quantity": 5,
+          "release_time": "2019-03-04T12:22:37-05:00",
+          "ready_time": "2019-03-04T12:35:38-05:00",
+          "deadline": "2019-03-04T12:50:38-05:00"
+        },
+        {
+          "task_id": "task_051",
+          "shop_id": "shop_03",
+          "quantity": 2,
+          "release_time": "2019-03-04T12:47:48-05:00",
+          "ready_time": "2019-03-04T12:49:47-05:00",
+          "deadline": "2019-03-04T13:04:47-05:00"
+        },
+        {
+          "task_id": "task_052",
+          "shop_id": "shop_10",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:13:22-05:00",
+          "ready_time": "2019-03-04T08:29:33-05:00",
+          "deadline": "2019-03-04T08:44:33-05:00"
+        },
+        {
+          "task_id": "task_053",
+          "shop_id": "shop_12",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:42:54-05:00",
+          "ready_time": "2019-03-04T08:56:09-05:00",
+          "deadline": "2019-03-04T09:11:09-05:00"
+        },
+        {
+          "task_id": "task_054",
+          "shop_id": "shop_13",
+          "quantity": 5,
+          "release_time": "2019-03-04T11:53:04-05:00",
+          "ready_time": "2019-03-04T11:55:10-05:00",
+          "deadline": "2019-03-04T12:10:10-05:00"
+        },
+        {
+          "task_id": "task_055",
+          "shop_id": "shop_17",
+          "quantity": 3,
+          "release_time": "2019-03-04T08:31:36-05:00",
+          "ready_time": "2019-03-04T08:42:21-05:00",
+          "deadline": "2019-03-04T08:57:21-05:00"
+        },
+        {
+          "task_id": "task_056",
+          "shop_id": "shop_08",
+          "quantity": 2,
+          "release_time": "2019-03-04T09:53:50-05:00",
+          "ready_time": "2019-03-04T10:02:44-05:00",
+          "deadline": "2019-03-04T10:17:44-05:00"
+        },
+        {
+          "task_id": "task_057",
+          "shop_id": "shop_19",
+          "quantity": 3,
+          "release_time": "2019-03-04T11:21:46-05:00",
+          "ready_time": "2019-03-04T11:27:55-05:00",
+          "deadline": "2019-03-04T11:42:55-05:00"
+        },
+        {
+          "task_id": "task_058",
+          "shop_id": "shop_10",
+          "quantity": 5,
+          "release_time": "2019-03-04T10:48:50-05:00",
+          "ready_time": "2019-03-04T11:04:06-05:00",
+          "deadline": "2019-03-04T11:19:06-05:00"
+        },
+        {
+          "task_id": "task_059",
+          "shop_id": "shop_01",
+          "quantity": 3,
+          "release_time": "2019-03-04T10:49:44-05:00",
+          "ready_time": "2019-03-04T11:00:37-05:00",
+          "deadline": "2019-03-04T11:15:37-05:00"
+        },
+        {
+          "task_id": "task_060",
+          "shop_id": "shop_01",
+          "quantity": 3,
+          "release_time": "2019-03-04T09:07:49-05:00",
+          "ready_time": "2019-03-04T09:21:58-05:00",
+          "deadline": "2019-03-04T09:36:58-05:00"
+        }
+      ]
+    },
+    {
+      "scenario_id": "pilot_n100_d15_g11001_t7301",
+      "start_time": "2019-03-04T08:00:00-05:00",
+      "horizon": "2019-03-04T17:00:00-05:00",
+      "traffic_seed": 7301,
+      "service": {
+        "pickup_base_seconds": 60,
+        "pickup_per_parcel_seconds": 15,
+        "unload_base_seconds": 120,
+        "unload_per_parcel_seconds": 5
+      },
+      "provenance": {
+        "graph_sha256": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+        "model_sha256": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+        "feature_sha256": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+        "locations_sha256": "3d34b533a93c1f03800bd6e50391ba3e23bf7ea0dd43612bd9e420cecc2a98b6"
+      },
+      "shippers": [
+        {
+          "shipper_id": "shipper_1",
+          "capacity": 10
+        },
+        {
+          "shipper_id": "shipper_2",
+          "capacity": 10
+        },
+        {
+          "shipper_id": "shipper_3",
+          "capacity": 10
+        },
+        {
+          "shipper_id": "shipper_4",
+          "capacity": 10
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "task_001",
+          "shop_id": "shop_04",
+          "quantity": 5,
+          "release_time": "2019-03-04T10:06:04-05:00",
+          "ready_time": "2019-03-04T10:14:17-05:00",
+          "deadline": "2019-03-04T10:29:17-05:00"
+        },
+        {
+          "task_id": "task_002",
+          "shop_id": "shop_01",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:23:07-05:00",
+          "ready_time": "2019-03-04T11:41:39-05:00",
+          "deadline": "2019-03-04T11:56:39-05:00"
+        },
+        {
+          "task_id": "task_003",
+          "shop_id": "shop_04",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:41:18-05:00",
+          "ready_time": "2019-03-04T09:51:33-05:00",
+          "deadline": "2019-03-04T10:06:33-05:00"
+        },
+        {
+          "task_id": "task_004",
+          "shop_id": "shop_10",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:51:50-05:00",
+          "ready_time": "2019-03-04T11:59:52-05:00",
+          "deadline": "2019-03-04T12:14:52-05:00"
+        },
+        {
+          "task_id": "task_005",
+          "shop_id": "shop_11",
+          "quantity": 1,
+          "release_time": "2019-03-04T13:36:13-05:00",
+          "ready_time": "2019-03-04T13:36:54-05:00",
+          "deadline": "2019-03-04T13:51:54-05:00"
+        },
+        {
+          "task_id": "task_006",
+          "shop_id": "shop_15",
+          "quantity": 3,
+          "release_time": "2019-03-04T09:21:14-05:00",
+          "ready_time": "2019-03-04T09:28:57-05:00",
+          "deadline": "2019-03-04T09:43:57-05:00"
+        },
+        {
+          "task_id": "task_007",
+          "shop_id": "shop_08",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:12:02-05:00",
+          "ready_time": "2019-03-04T08:25:42-05:00",
+          "deadline": "2019-03-04T08:40:42-05:00"
+        },
+        {
+          "task_id": "task_008",
+          "shop_id": "shop_05",
+          "quantity": 3,
+          "release_time": "2019-03-04T10:33:35-05:00",
+          "ready_time": "2019-03-04T10:47:43-05:00",
+          "deadline": "2019-03-04T11:02:43-05:00"
+        },
+        {
+          "task_id": "task_009",
+          "shop_id": "shop_01",
+          "quantity": 2,
+          "release_time": "2019-03-04T13:56:53-05:00",
+          "ready_time": "2019-03-04T13:59:11-05:00",
+          "deadline": "2019-03-04T14:14:11-05:00"
+        },
+        {
+          "task_id": "task_010",
+          "shop_id": "shop_13",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:31:08-05:00",
+          "ready_time": "2019-03-04T09:41:59-05:00",
+          "deadline": "2019-03-04T09:56:59-05:00"
+        },
+        {
+          "task_id": "task_011",
+          "shop_id": "shop_14",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:47:03-05:00",
+          "ready_time": "2019-03-04T12:50:35-05:00",
+          "deadline": "2019-03-04T13:05:35-05:00"
+        },
+        {
+          "task_id": "task_012",
+          "shop_id": "shop_03",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:02:15-05:00",
+          "ready_time": "2019-03-04T11:02:38-05:00",
+          "deadline": "2019-03-04T11:17:38-05:00"
+        },
+        {
+          "task_id": "task_013",
+          "shop_id": "shop_10",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:27:52-05:00",
+          "ready_time": "2019-03-04T09:44:48-05:00",
+          "deadline": "2019-03-04T09:59:48-05:00"
+        },
+        {
+          "task_id": "task_014",
+          "shop_id": "shop_09",
+          "quantity": 4,
+          "release_time": "2019-03-04T10:17:11-05:00",
+          "ready_time": "2019-03-04T10:29:22-05:00",
+          "deadline": "2019-03-04T10:44:22-05:00"
+        },
+        {
+          "task_id": "task_015",
+          "shop_id": "shop_12",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:38:57-05:00",
+          "ready_time": "2019-03-04T09:44:32-05:00",
+          "deadline": "2019-03-04T09:59:32-05:00"
+        },
+        {
+          "task_id": "task_016",
+          "shop_id": "shop_16",
+          "quantity": 3,
+          "release_time": "2019-03-04T13:16:00-05:00",
+          "ready_time": "2019-03-04T13:23:34-05:00",
+          "deadline": "2019-03-04T13:38:34-05:00"
+        },
+        {
+          "task_id": "task_017",
+          "shop_id": "shop_08",
+          "quantity": 1,
+          "release_time": "2019-03-04T13:01:45-05:00",
+          "ready_time": "2019-03-04T13:07:18-05:00",
+          "deadline": "2019-03-04T13:22:18-05:00"
+        },
+        {
+          "task_id": "task_018",
+          "shop_id": "shop_07",
+          "quantity": 5,
+          "release_time": "2019-03-04T11:39:30-05:00",
+          "ready_time": "2019-03-04T11:47:05-05:00",
+          "deadline": "2019-03-04T12:02:05-05:00"
+        },
+        {
+          "task_id": "task_019",
+          "shop_id": "shop_17",
+          "quantity": 5,
+          "release_time": "2019-03-04T09:54:37-05:00",
+          "ready_time": "2019-03-04T10:12:19-05:00",
+          "deadline": "2019-03-04T10:27:19-05:00"
+        },
+        {
+          "task_id": "task_020",
+          "shop_id": "shop_17",
+          "quantity": 4,
+          "release_time": "2019-03-04T10:05:55-05:00",
+          "ready_time": "2019-03-04T10:14:03-05:00",
+          "deadline": "2019-03-04T10:29:03-05:00"
+        },
+        {
+          "task_id": "task_021",
+          "shop_id": "shop_13",
+          "quantity": 3,
+          "release_time": "2019-03-04T11:58:58-05:00",
+          "ready_time": "2019-03-04T12:15:16-05:00",
+          "deadline": "2019-03-04T12:30:16-05:00"
+        },
+        {
+          "task_id": "task_022",
+          "shop_id": "shop_09",
+          "quantity": 3,
+          "release_time": "2019-03-04T11:42:21-05:00",
+          "ready_time": "2019-03-04T11:57:35-05:00",
+          "deadline": "2019-03-04T12:12:35-05:00"
+        },
+        {
+          "task_id": "task_023",
+          "shop_id": "shop_19",
+          "quantity": 2,
+          "release_time": "2019-03-04T10:15:26-05:00",
+          "ready_time": "2019-03-04T10:24:15-05:00",
+          "deadline": "2019-03-04T10:39:15-05:00"
+        },
+        {
+          "task_id": "task_024",
+          "shop_id": "shop_12",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:01:28-05:00",
+          "ready_time": "2019-03-04T12:15:02-05:00",
+          "deadline": "2019-03-04T12:30:02-05:00"
+        },
+        {
+          "task_id": "task_025",
+          "shop_id": "shop_09",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:40:10-05:00",
+          "ready_time": "2019-03-04T12:49:48-05:00",
+          "deadline": "2019-03-04T13:04:48-05:00"
+        },
+        {
+          "task_id": "task_026",
+          "shop_id": "shop_05",
+          "quantity": 3,
+          "release_time": "2019-03-04T10:03:09-05:00",
+          "ready_time": "2019-03-04T10:16:09-05:00",
+          "deadline": "2019-03-04T10:31:09-05:00"
+        },
+        {
+          "task_id": "task_027",
+          "shop_id": "shop_17",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:02:55-05:00",
+          "ready_time": "2019-03-04T09:10:50-05:00",
+          "deadline": "2019-03-04T09:25:50-05:00"
+        },
+        {
+          "task_id": "task_028",
+          "shop_id": "shop_04",
+          "quantity": 4,
+          "release_time": "2019-03-04T10:37:12-05:00",
+          "ready_time": "2019-03-04T10:42:17-05:00",
+          "deadline": "2019-03-04T10:57:17-05:00"
+        },
+        {
+          "task_id": "task_029",
+          "shop_id": "shop_11",
+          "quantity": 1,
+          "release_time": "2019-03-04T10:29:42-05:00",
+          "ready_time": "2019-03-04T10:34:12-05:00",
+          "deadline": "2019-03-04T10:49:12-05:00"
+        },
+        {
+          "task_id": "task_030",
+          "shop_id": "shop_07",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:02:19-05:00",
+          "ready_time": "2019-03-04T08:11:27-05:00",
+          "deadline": "2019-03-04T08:26:27-05:00"
+        },
+        {
+          "task_id": "task_031",
+          "shop_id": "shop_17",
+          "quantity": 4,
+          "release_time": "2019-03-04T08:03:45-05:00",
+          "ready_time": "2019-03-04T08:20:02-05:00",
+          "deadline": "2019-03-04T08:35:02-05:00"
+        },
+        {
+          "task_id": "task_032",
+          "shop_id": "shop_20",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:14:21-05:00",
+          "ready_time": "2019-03-04T11:26:54-05:00",
+          "deadline": "2019-03-04T11:41:54-05:00"
+        },
+        {
+          "task_id": "task_033",
+          "shop_id": "shop_20",
+          "quantity": 2,
+          "release_time": "2019-03-04T13:36:55-05:00",
+          "ready_time": "2019-03-04T13:42:04-05:00",
+          "deadline": "2019-03-04T13:57:04-05:00"
+        },
+        {
+          "task_id": "task_034",
+          "shop_id": "shop_16",
+          "quantity": 3,
+          "release_time": "2019-03-04T13:09:28-05:00",
+          "ready_time": "2019-03-04T13:15:04-05:00",
+          "deadline": "2019-03-04T13:30:04-05:00"
+        },
+        {
+          "task_id": "task_035",
+          "shop_id": "shop_12",
+          "quantity": 5,
+          "release_time": "2019-03-04T08:45:37-05:00",
+          "ready_time": "2019-03-04T09:03:48-05:00",
+          "deadline": "2019-03-04T09:18:48-05:00"
+        },
+        {
+          "task_id": "task_036",
+          "shop_id": "shop_11",
+          "quantity": 5,
+          "release_time": "2019-03-04T12:35:51-05:00",
+          "ready_time": "2019-03-04T12:43:21-05:00",
+          "deadline": "2019-03-04T12:58:21-05:00"
+        },
+        {
+          "task_id": "task_037",
+          "shop_id": "shop_03",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:28:44-05:00",
+          "ready_time": "2019-03-04T09:34:06-05:00",
+          "deadline": "2019-03-04T09:49:06-05:00"
+        },
+        {
+          "task_id": "task_038",
+          "shop_id": "shop_14",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:29:39-05:00",
+          "ready_time": "2019-03-04T11:39:38-05:00",
+          "deadline": "2019-03-04T11:54:38-05:00"
+        },
+        {
+          "task_id": "task_039",
+          "shop_id": "shop_13",
+          "quantity": 3,
+          "release_time": "2019-03-04T08:03:56-05:00",
+          "ready_time": "2019-03-04T08:13:54-05:00",
+          "deadline": "2019-03-04T08:28:54-05:00"
+        },
+        {
+          "task_id": "task_040",
+          "shop_id": "shop_16",
+          "quantity": 5,
+          "release_time": "2019-03-04T13:24:41-05:00",
+          "ready_time": "2019-03-04T13:31:46-05:00",
+          "deadline": "2019-03-04T13:46:46-05:00"
+        },
+        {
+          "task_id": "task_041",
+          "shop_id": "shop_07",
+          "quantity": 3,
+          "release_time": "2019-03-04T08:24:36-05:00",
+          "ready_time": "2019-03-04T08:29:15-05:00",
+          "deadline": "2019-03-04T08:44:15-05:00"
+        },
+        {
+          "task_id": "task_042",
+          "shop_id": "shop_13",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:00:42-05:00",
+          "ready_time": "2019-03-04T09:17:23-05:00",
+          "deadline": "2019-03-04T09:32:23-05:00"
+        },
+        {
+          "task_id": "task_043",
+          "shop_id": "shop_17",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:47:07-05:00",
+          "ready_time": "2019-03-04T09:50:17-05:00",
+          "deadline": "2019-03-04T10:05:17-05:00"
+        },
+        {
+          "task_id": "task_044",
+          "shop_id": "shop_18",
+          "quantity": 5,
+          "release_time": "2019-03-04T12:43:27-05:00",
+          "ready_time": "2019-03-04T13:02:37-05:00",
+          "deadline": "2019-03-04T13:17:37-05:00"
+        },
+        {
+          "task_id": "task_045",
+          "shop_id": "shop_15",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:01:24-05:00",
+          "ready_time": "2019-03-04T12:19:05-05:00",
+          "deadline": "2019-03-04T12:34:05-05:00"
+        },
+        {
+          "task_id": "task_046",
+          "shop_id": "shop_11",
+          "quantity": 3,
+          "release_time": "2019-03-04T10:42:22-05:00",
+          "ready_time": "2019-03-04T10:59:12-05:00",
+          "deadline": "2019-03-04T11:14:12-05:00"
+        },
+        {
+          "task_id": "task_047",
+          "shop_id": "shop_13",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:37:35-05:00",
+          "ready_time": "2019-03-04T11:56:14-05:00",
+          "deadline": "2019-03-04T12:11:14-05:00"
+        },
+        {
+          "task_id": "task_048",
+          "shop_id": "shop_06",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:38:42-05:00",
+          "ready_time": "2019-03-04T11:43:27-05:00",
+          "deadline": "2019-03-04T11:58:27-05:00"
+        },
+        {
+          "task_id": "task_049",
+          "shop_id": "shop_18",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:26:26-05:00",
+          "ready_time": "2019-03-04T08:31:16-05:00",
+          "deadline": "2019-03-04T08:46:16-05:00"
+        },
+        {
+          "task_id": "task_050",
+          "shop_id": "shop_09",
+          "quantity": 5,
+          "release_time": "2019-03-04T08:59:13-05:00",
+          "ready_time": "2019-03-04T09:16:38-05:00",
+          "deadline": "2019-03-04T09:31:38-05:00"
+        },
+        {
+          "task_id": "task_051",
+          "shop_id": "shop_07",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:33:12-05:00",
+          "ready_time": "2019-03-04T11:34:42-05:00",
+          "deadline": "2019-03-04T11:49:42-05:00"
+        },
+        {
+          "task_id": "task_052",
+          "shop_id": "shop_02",
+          "quantity": 2,
+          "release_time": "2019-03-04T13:23:19-05:00",
+          "ready_time": "2019-03-04T13:34:51-05:00",
+          "deadline": "2019-03-04T13:49:51-05:00"
+        },
+        {
+          "task_id": "task_053",
+          "shop_id": "shop_18",
+          "quantity": 3,
+          "release_time": "2019-03-04T13:20:21-05:00",
+          "ready_time": "2019-03-04T13:35:02-05:00",
+          "deadline": "2019-03-04T13:50:02-05:00"
+        },
+        {
+          "task_id": "task_054",
+          "shop_id": "shop_20",
+          "quantity": 5,
+          "release_time": "2019-03-04T08:14:29-05:00",
+          "ready_time": "2019-03-04T08:23:11-05:00",
+          "deadline": "2019-03-04T08:38:11-05:00"
+        },
+        {
+          "task_id": "task_055",
+          "shop_id": "shop_20",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:19:51-05:00",
+          "ready_time": "2019-03-04T09:34:49-05:00",
+          "deadline": "2019-03-04T09:49:49-05:00"
+        },
+        {
+          "task_id": "task_056",
+          "shop_id": "shop_02",
+          "quantity": 2,
+          "release_time": "2019-03-04T13:51:13-05:00",
+          "ready_time": "2019-03-04T14:07:31-05:00",
+          "deadline": "2019-03-04T14:22:31-05:00"
+        },
+        {
+          "task_id": "task_057",
+          "shop_id": "shop_17",
+          "quantity": 5,
+          "release_time": "2019-03-04T13:49:29-05:00",
+          "ready_time": "2019-03-04T14:05:30-05:00",
+          "deadline": "2019-03-04T14:20:30-05:00"
+        },
+        {
+          "task_id": "task_058",
+          "shop_id": "shop_09",
+          "quantity": 1,
+          "release_time": "2019-03-04T09:16:13-05:00",
+          "ready_time": "2019-03-04T09:34:33-05:00",
+          "deadline": "2019-03-04T09:49:33-05:00"
+        },
+        {
+          "task_id": "task_059",
+          "shop_id": "shop_20",
+          "quantity": 3,
+          "release_time": "2019-03-04T11:33:21-05:00",
+          "ready_time": "2019-03-04T11:45:40-05:00",
+          "deadline": "2019-03-04T12:00:40-05:00"
+        },
+        {
+          "task_id": "task_060",
+          "shop_id": "shop_14",
+          "quantity": 2,
+          "release_time": "2019-03-04T12:15:55-05:00",
+          "ready_time": "2019-03-04T12:26:54-05:00",
+          "deadline": "2019-03-04T12:41:54-05:00"
+        },
+        {
+          "task_id": "task_061",
+          "shop_id": "shop_19",
+          "quantity": 3,
+          "release_time": "2019-03-04T09:29:27-05:00",
+          "ready_time": "2019-03-04T09:42:01-05:00",
+          "deadline": "2019-03-04T09:57:01-05:00"
+        },
+        {
+          "task_id": "task_062",
+          "shop_id": "shop_04",
+          "quantity": 5,
+          "release_time": "2019-03-04T12:45:23-05:00",
+          "ready_time": "2019-03-04T12:51:05-05:00",
+          "deadline": "2019-03-04T13:06:05-05:00"
+        },
+        {
+          "task_id": "task_063",
+          "shop_id": "shop_07",
+          "quantity": 5,
+          "release_time": "2019-03-04T11:59:39-05:00",
+          "ready_time": "2019-03-04T12:17:12-05:00",
+          "deadline": "2019-03-04T12:32:12-05:00"
+        },
+        {
+          "task_id": "task_064",
+          "shop_id": "shop_14",
+          "quantity": 2,
+          "release_time": "2019-03-04T12:40:55-05:00",
+          "ready_time": "2019-03-04T12:53:47-05:00",
+          "deadline": "2019-03-04T13:08:47-05:00"
+        },
+        {
+          "task_id": "task_065",
+          "shop_id": "shop_04",
+          "quantity": 3,
+          "release_time": "2019-03-04T09:04:01-05:00",
+          "ready_time": "2019-03-04T09:05:25-05:00",
+          "deadline": "2019-03-04T09:20:25-05:00"
+        },
+        {
+          "task_id": "task_066",
+          "shop_id": "shop_13",
+          "quantity": 2,
+          "release_time": "2019-03-04T10:35:32-05:00",
+          "ready_time": "2019-03-04T10:54:18-05:00",
+          "deadline": "2019-03-04T11:09:18-05:00"
+        },
+        {
+          "task_id": "task_067",
+          "shop_id": "shop_15",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:39:56-05:00",
+          "ready_time": "2019-03-04T08:54:49-05:00",
+          "deadline": "2019-03-04T09:09:49-05:00"
+        },
+        {
+          "task_id": "task_068",
+          "shop_id": "shop_01",
+          "quantity": 2,
+          "release_time": "2019-03-04T10:48:29-05:00",
+          "ready_time": "2019-03-04T10:51:37-05:00",
+          "deadline": "2019-03-04T11:06:37-05:00"
+        },
+        {
+          "task_id": "task_069",
+          "shop_id": "shop_12",
+          "quantity": 4,
+          "release_time": "2019-03-04T09:11:31-05:00",
+          "ready_time": "2019-03-04T09:11:35-05:00",
+          "deadline": "2019-03-04T09:26:35-05:00"
+        },
+        {
+          "task_id": "task_070",
+          "shop_id": "shop_04",
+          "quantity": 4,
+          "release_time": "2019-03-04T13:10:39-05:00",
+          "ready_time": "2019-03-04T13:26:39-05:00",
+          "deadline": "2019-03-04T13:41:39-05:00"
+        },
+        {
+          "task_id": "task_071",
+          "shop_id": "shop_10",
+          "quantity": 3,
+          "release_time": "2019-03-04T11:41:41-05:00",
+          "ready_time": "2019-03-04T11:44:41-05:00",
+          "deadline": "2019-03-04T11:59:41-05:00"
+        },
+        {
+          "task_id": "task_072",
+          "shop_id": "shop_17",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:05:39-05:00",
+          "ready_time": "2019-03-04T12:25:18-05:00",
+          "deadline": "2019-03-04T12:40:18-05:00"
+        },
+        {
+          "task_id": "task_073",
+          "shop_id": "shop_05",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:31:25-05:00",
+          "ready_time": "2019-03-04T11:41:53-05:00",
+          "deadline": "2019-03-04T11:56:53-05:00"
+        },
+        {
+          "task_id": "task_074",
+          "shop_id": "shop_17",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:26:38-05:00",
+          "ready_time": "2019-03-04T08:46:16-05:00",
+          "deadline": "2019-03-04T09:01:16-05:00"
+        },
+        {
+          "task_id": "task_075",
+          "shop_id": "shop_05",
+          "quantity": 2,
+          "release_time": "2019-03-04T09:21:03-05:00",
+          "ready_time": "2019-03-04T09:37:29-05:00",
+          "deadline": "2019-03-04T09:52:29-05:00"
+        },
+        {
+          "task_id": "task_076",
+          "shop_id": "shop_11",
+          "quantity": 2,
+          "release_time": "2019-03-04T08:03:55-05:00",
+          "ready_time": "2019-03-04T08:09:58-05:00",
+          "deadline": "2019-03-04T08:24:58-05:00"
+        },
+        {
+          "task_id": "task_077",
+          "shop_id": "shop_03",
+          "quantity": 5,
+          "release_time": "2019-03-04T10:58:37-05:00",
+          "ready_time": "2019-03-04T10:58:56-05:00",
+          "deadline": "2019-03-04T11:13:56-05:00"
+        },
+        {
+          "task_id": "task_078",
+          "shop_id": "shop_13",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:40:23-05:00",
+          "ready_time": "2019-03-04T11:43:29-05:00",
+          "deadline": "2019-03-04T11:58:29-05:00"
+        },
+        {
+          "task_id": "task_079",
+          "shop_id": "shop_18",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:51:03-05:00",
+          "ready_time": "2019-03-04T11:56:22-05:00",
+          "deadline": "2019-03-04T12:11:22-05:00"
+        },
+        {
+          "task_id": "task_080",
+          "shop_id": "shop_07",
+          "quantity": 2,
+          "release_time": "2019-03-04T13:35:14-05:00",
+          "ready_time": "2019-03-04T13:54:22-05:00",
+          "deadline": "2019-03-04T14:09:22-05:00"
+        },
+        {
+          "task_id": "task_081",
+          "shop_id": "shop_02",
+          "quantity": 4,
+          "release_time": "2019-03-04T10:32:33-05:00",
+          "ready_time": "2019-03-04T10:44:19-05:00",
+          "deadline": "2019-03-04T10:59:19-05:00"
+        },
+        {
+          "task_id": "task_082",
+          "shop_id": "shop_14",
+          "quantity": 1,
+          "release_time": "2019-03-04T12:23:03-05:00",
+          "ready_time": "2019-03-04T12:24:51-05:00",
+          "deadline": "2019-03-04T12:39:51-05:00"
+        },
+        {
+          "task_id": "task_083",
+          "shop_id": "shop_07",
+          "quantity": 2,
+          "release_time": "2019-03-04T11:35:27-05:00",
+          "ready_time": "2019-03-04T11:43:29-05:00",
+          "deadline": "2019-03-04T11:58:29-05:00"
+        },
+        {
+          "task_id": "task_084",
+          "shop_id": "shop_10",
+          "quantity": 3,
+          "release_time": "2019-03-04T13:38:11-05:00",
+          "ready_time": "2019-03-04T13:50:44-05:00",
+          "deadline": "2019-03-04T14:05:44-05:00"
+        },
+        {
+          "task_id": "task_085",
+          "shop_id": "shop_14",
+          "quantity": 2,
+          "release_time": "2019-03-04T10:38:11-05:00",
+          "ready_time": "2019-03-04T10:43:42-05:00",
+          "deadline": "2019-03-04T10:58:42-05:00"
+        },
+        {
+          "task_id": "task_086",
+          "shop_id": "shop_11",
+          "quantity": 2,
+          "release_time": "2019-03-04T13:50:07-05:00",
+          "ready_time": "2019-03-04T14:02:08-05:00",
+          "deadline": "2019-03-04T14:17:08-05:00"
+        },
+        {
+          "task_id": "task_087",
+          "shop_id": "shop_12",
+          "quantity": 5,
+          "release_time": "2019-03-04T08:53:28-05:00",
+          "ready_time": "2019-03-04T08:59:27-05:00",
+          "deadline": "2019-03-04T09:14:27-05:00"
+        },
+        {
+          "task_id": "task_088",
+          "shop_id": "shop_15",
+          "quantity": 5,
+          "release_time": "2019-03-04T12:19:26-05:00",
+          "ready_time": "2019-03-04T12:25:13-05:00",
+          "deadline": "2019-03-04T12:40:13-05:00"
+        },
+        {
+          "task_id": "task_089",
+          "shop_id": "shop_11",
+          "quantity": 3,
+          "release_time": "2019-03-04T08:30:12-05:00",
+          "ready_time": "2019-03-04T08:46:44-05:00",
+          "deadline": "2019-03-04T09:01:44-05:00"
+        },
+        {
+          "task_id": "task_090",
+          "shop_id": "shop_20",
+          "quantity": 3,
+          "release_time": "2019-03-04T13:25:02-05:00",
+          "ready_time": "2019-03-04T13:34:28-05:00",
+          "deadline": "2019-03-04T13:49:28-05:00"
+        },
+        {
+          "task_id": "task_091",
+          "shop_id": "shop_05",
+          "quantity": 1,
+          "release_time": "2019-03-04T10:03:38-05:00",
+          "ready_time": "2019-03-04T10:08:49-05:00",
+          "deadline": "2019-03-04T10:23:49-05:00"
+        },
+        {
+          "task_id": "task_092",
+          "shop_id": "shop_19",
+          "quantity": 1,
+          "release_time": "2019-03-04T11:33:19-05:00",
+          "ready_time": "2019-03-04T11:35:15-05:00",
+          "deadline": "2019-03-04T11:50:15-05:00"
+        },
+        {
+          "task_id": "task_093",
+          "shop_id": "shop_03",
+          "quantity": 4,
+          "release_time": "2019-03-04T13:33:03-05:00",
+          "ready_time": "2019-03-04T13:44:29-05:00",
+          "deadline": "2019-03-04T13:59:29-05:00"
+        },
+        {
+          "task_id": "task_094",
+          "shop_id": "shop_18",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:16:46-05:00",
+          "ready_time": "2019-03-04T11:17:57-05:00",
+          "deadline": "2019-03-04T11:32:57-05:00"
+        },
+        {
+          "task_id": "task_095",
+          "shop_id": "shop_08",
+          "quantity": 3,
+          "release_time": "2019-03-04T12:14:18-05:00",
+          "ready_time": "2019-03-04T12:19:52-05:00",
+          "deadline": "2019-03-04T12:34:52-05:00"
+        },
+        {
+          "task_id": "task_096",
+          "shop_id": "shop_18",
+          "quantity": 4,
+          "release_time": "2019-03-04T11:30:41-05:00",
+          "ready_time": "2019-03-04T11:45:29-05:00",
+          "deadline": "2019-03-04T12:00:29-05:00"
+        },
+        {
+          "task_id": "task_097",
+          "shop_id": "shop_03",
+          "quantity": 4,
+          "release_time": "2019-03-04T10:04:50-05:00",
+          "ready_time": "2019-03-04T10:18:47-05:00",
+          "deadline": "2019-03-04T10:33:47-05:00"
+        },
+        {
+          "task_id": "task_098",
+          "shop_id": "shop_04",
+          "quantity": 5,
+          "release_time": "2019-03-04T08:46:26-05:00",
+          "ready_time": "2019-03-04T09:04:21-05:00",
+          "deadline": "2019-03-04T09:19:21-05:00"
+        },
+        {
+          "task_id": "task_099",
+          "shop_id": "shop_14",
+          "quantity": 1,
+          "release_time": "2019-03-04T10:21:27-05:00",
+          "ready_time": "2019-03-04T10:31:13-05:00",
+          "deadline": "2019-03-04T10:46:13-05:00"
+        },
+        {
+          "task_id": "task_100",
+          "shop_id": "shop_11",
+          "quantity": 1,
+          "release_time": "2019-03-04T11:14:49-05:00",
+          "ready_time": "2019-03-04T11:26:02-05:00",
+          "deadline": "2019-03-04T11:41:02-05:00"
+        }
+      ]
+    }
+  ],
+  "selection_rule": "Additional fixed existing-grid conditions: n60 deadline15 demand11002/traffic7301 (demand shift), n100 deadline15 demand11001/traffic7301 (workload shift). No outcome-based selection or replacement.",
+  "arms_in_order": [
+    "A_original",
+    "B_frozen_V11",
+    "C_slack_control"
+  ],
+  "ALNS_configuration": {
+    "version": "alns_online_v1",
+    "search_seed": 9101,
+    "max_iterations": 40,
+    "no_improvement_limit": 12,
+    "max_evaluation_requests": 4000,
+    "max_removed_tasks": 4,
+    "removal_fraction": 0.5,
+    "reaction": 0.2,
+    "minimum_operator_weight": 0.1,
+    "rewards": {
+      "new_best": 6.0,
+      "current_improvement": 3.0,
+      "accepted": 1.0,
+      "rejected": 0.1
+    },
+    "worse_acceptance_probability": 0.05,
+    "acceptance": "Accept lexicographically better current candidates; accept equal scores with deterministic canonical tie; diversify with probability 0.05 only if U is unchanged. Best-so-far is always compared by the exact shared lexicographic objective",
+    "budget_policy": "Deterministic per-observation iteration/evaluation-request limits including cache hits; no wall-clock stopping. Greedy initialization is reported separately from search",
+    "pilot_additional_cases": [
+      {
+        "tasks": 60,
+        "deadline_minutes": 15,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      },
+      {
+        "tasks": 140,
+        "deadline_minutes": 30,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      }
+    ],
+    "pilot_selection": "Fixed before ALNS outcomes: original 30/60/100 plus the two listed cells of the unchanged predeclared grid. Do not filter unsuccessful cells or tune parameters using actual execution KPIs"
+  },
+  "input_sha256": {
+    "research/risk_guided_small_evaluation.py": "e5c8ca0bf23ace2c226f08e7212be00ddb93841824c7034b1e957d72a231752b",
+    "tests/test_risk_guided_small_evaluation.py": "441148f3d754a749be065d7097f704850a1ff3fcd3b22163db8dc024085914c3",
+    "research/risk_guided_alns_v11.py": "984cb8b9f8f88473fc55c3df145b3e3565e4e4e578afb538bd7941ca69bcc578",
+    "research/risk_guided_alns.py": "dfed0b5b56322ed41c39609cb95cf4c8c1a53b7cb3159b9ee696f76adb8be54d",
+    "research/risk_guided_search_diagnostics.py": "301cb31d0614b34cc6d917dfa2757c4c03276a4995ab59a3fbb4cfc0901ef621",
+    "research/run_risk_guided_alns_v1.py": "4a546905ce144b565a527a668c64de8e8bacc238e3180264162c325ba2f4c018",
+    "research/risk_aware_alns_shadow.py": "4f2d44ff625721899bc75f257fdd0cceb1b9f6813118195792139facd5418765",
+    "backend/app/late_risk.py": "1417ca6b34727fb0c439dd79a556d3fe4c43b7def0301123d2b6fc1ae218d071",
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "config/alns.json": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "data/late_risk/dashboard_model/model_bundle.joblib": "8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+    "data/late_risk/dashboard_model/feature_schema.json": "2a242ff99de6e34ca3ae2d6b10b72c4e3747f58574113a90fd4eb8044b35ca8d",
+    "data/simulation/final_validation/summary.json": "778fd07abba7e7a6added996c3ebc0cd569ab63ae0ec0fbeb5cdfe4512006709",
+    "data/simulation/phase7_multiseed/pairs/n60_d15_g11002_t7301.json": "563bc39b4364fc633c81ced697d25e7355c80222af480adbc5db36e4e42b084c",
+    "data/simulation/phase7_validation/n100_d15.json": "ac9484d7d6a77ec41be4b479d26631f07c068cb77cb09903c76316709a9946bb"
+  },
+  "inference_cap": 24,
+  "control": "Same frozen V1.1 class and LateRiskScorer validation; swap only final anchor ranking function to monotonic decreasing slack, ties by Task ID. Rank is not a probability. No CatBoost inference in C.",
+  "budgets": "Identical configuration/caps and scorer-call budget; report actual evaluations, which may differ under unchanged early-stop rules.",
+  "timing": "Fresh routing and execution-traffic caches per arm; graph read-only shared, warm scorer load outside drive. One timed run/arm/condition; not a speed benchmark.",
+  "decision_difference_definition": "Count different complete commit records keyed by trip_id, including additions/deletions; includes forecast/timing changes.",
+  "win_tie_loss": "Exact lexicographic actual full-day (U,L,T) versus arm A within each condition. No threshold/model/policy tuning."
+}

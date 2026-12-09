@@ -276,6 +276,92 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/sandbox/sessions": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Create */
+        post: operations["create_sandbox_sessions_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/sandbox/sessions/{session_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Read */
+        get: operations["read_sandbox_sessions__session_id__get"];
+        put?: never;
+        post?: never;
+        /** Delete */
+        delete: operations["delete_sandbox_sessions__session_id__delete"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/sandbox/sessions/{session_id}/advance": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Advance */
+        post: operations["advance_sandbox_sessions__session_id__advance_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/sandbox/sessions/{session_id}/risk": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Risk */
+        get: operations["risk_sandbox_sessions__session_id__risk_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/sandbox/sessions/{session_id}/events": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Submit Event */
+        post: operations["submit_event_sandbox_sessions__session_id__events_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/health": {
         parameters: {
             query?: never;
@@ -348,6 +434,15 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
+        /** AdvanceSession */
+        AdvanceSession: {
+            /** Seconds */
+            seconds: number;
+            /** Expected Revision */
+            expected_revision: number;
+            /** Request Id */
+            request_id: string;
+        };
         /** Comparison */
         Comparison: {
             /** Scenario Id */
@@ -365,6 +460,41 @@ export interface components {
             outcome_alns: "win" | "tie" | "loss";
             /** Results */
             results: components["schemas"]["RunResult"][];
+        };
+        /** CongestionCommand */
+        CongestionCommand: {
+            /** Edge Id */
+            edge_id: string;
+            /** Duration Seconds */
+            duration_seconds: number;
+            /** Scheduled At */
+            scheduled_at?: string | null;
+            /** Expected Revision */
+            expected_revision: number;
+            /** Request Id */
+            request_id: string;
+            /**
+             * Type
+             * @constant
+             */
+            type: "TRAFFIC_CONGESTION";
+            /** Multiplier */
+            multiplier: number;
+        };
+        /** CreateSession */
+        CreateSession: {
+            /**
+             * Scenario Id
+             * @enum {string}
+             */
+            scenario_id: "load_30" | "load_60" | "load_100";
+            /**
+             * Algorithm
+             * @enum {string}
+             */
+            algorithm: "greedy_fleet_v2" | "alns_online_v1";
+            /** Request Id */
+            request_id: string;
         };
         /** ErrorDetail */
         ErrorDetail: {
@@ -603,6 +733,64 @@ export interface components {
             /** Source */
             source: string;
         };
+        /** LiveRiskResponse */
+        LiveRiskResponse: {
+            /** Session Id */
+            session_id: string;
+            /** Revision */
+            revision: number;
+            /**
+             * At
+             * Format: date-time
+             */
+            at: string;
+            /** Model Version */
+            model_version: string;
+            /** Tasks */
+            tasks: components["schemas"]["LateRiskTask"][];
+            /**
+             * Support Scope
+             * @constant
+             */
+            support_scope: "original_commit_only";
+            /** Provenance */
+            provenance: {
+                [key: string]: string;
+            };
+            /** Warnings */
+            warnings: string[];
+        };
+        /** LiveSnapshot */
+        LiveSnapshot: {
+            /** Session Id */
+            session_id: string;
+            /**
+             * At
+             * Format: date-time
+             */
+            at: string;
+            /**
+             * Horizon
+             * Format: date-time
+             */
+            horizon: string;
+            /** Elapsed Simulation Seconds */
+            elapsed_simulation_seconds: number;
+            /** Finished */
+            finished: boolean;
+            /**
+             * Objective Contract
+             * @constant
+             */
+            objective_contract: "released-fleet-v1";
+            /** Tasks */
+            tasks: components["schemas"]["TaskView"][];
+            /** Shippers */
+            shippers: components["schemas"]["ShipperView"][];
+            /** Trips */
+            trips: components["schemas"]["TripView"][];
+            metrics: components["schemas"]["Metrics"];
+        };
         /** Metrics */
         Metrics: {
             /** Released Tasks */
@@ -643,6 +831,31 @@ export interface components {
             committed_predicted_leg_seconds: number;
             /** Predicted Executed Travel Seconds */
             predicted_executed_travel_seconds: number | null;
+        };
+        /** NewTaskCommand */
+        NewTaskCommand: {
+            /**
+             * Type
+             * @default NEW_TASK
+             * @constant
+             */
+            type: "NEW_TASK";
+            /** Shop Id */
+            shop_id: string;
+            /** Quantity */
+            quantity: number;
+            /** Ready Delay Seconds */
+            ready_delay_seconds: number;
+            /** Deadline Offset Seconds */
+            deadline_offset_seconds: number;
+            /** Scheduled At */
+            scheduled_at?: string | null;
+            /** Task Id */
+            task_id?: string | null;
+            /** Expected Revision */
+            expected_revision: number;
+            /** Request Id */
+            request_id: string;
         };
         /** PositionView */
         PositionView: {
@@ -691,6 +904,93 @@ export interface components {
              * @enum {string}
              */
             algorithm: "greedy_fleet_v2" | "alns_online_v1";
+        };
+        /** RoadBlockCommand */
+        RoadBlockCommand: {
+            /** Edge Id */
+            edge_id: string;
+            /** Duration Seconds */
+            duration_seconds: number;
+            /** Scheduled At */
+            scheduled_at?: string | null;
+            /** Expected Revision */
+            expected_revision: number;
+            /** Request Id */
+            request_id: string;
+            /**
+             * Type
+             * @constant
+             */
+            type: "ROAD_BLOCK";
+        };
+        /** RoadEdgeEffect */
+        RoadEdgeEffect: {
+            /** Edge Id */
+            edge_id: string;
+            /** Blocked */
+            blocked: boolean;
+            /** Multiplier */
+            multiplier: number;
+        };
+        /** RoadEvent */
+        RoadEvent: {
+            /** Event Id */
+            event_id: string;
+            /**
+             * Type
+             * @enum {string}
+             */
+            type: "ROAD_BLOCK" | "TRAFFIC_CONGESTION";
+            /** Edge Id */
+            edge_id: string;
+            /** Multiplier */
+            multiplier: number;
+            /** Sequence */
+            sequence: number;
+            /**
+             * Source
+             * @enum {string}
+             */
+            source: "scenario" | "sandbox";
+            /**
+             * Accepted At
+             * Format: date-time
+             */
+            accepted_at: string;
+            /**
+             * Scheduled At
+             * Format: date-time
+             */
+            scheduled_at: string;
+            /**
+             * Ends At
+             * Format: date-time
+             */
+            ends_at: string;
+            /**
+             * Status
+             * @default scheduled
+             * @enum {string}
+             */
+            status: "scheduled" | "active" | "expired";
+            /** Applied At */
+            applied_at?: string | null;
+            /** Expired At */
+            expired_at?: string | null;
+        };
+        /** RoadEventResponse */
+        RoadEventResponse: {
+            session: components["schemas"]["SessionView"];
+            event: components["schemas"]["RoadEvent"];
+        };
+        /** RoadOverlayView */
+        RoadOverlayView: {
+            /** Revision */
+            revision: number;
+            /** Edges */
+            edges: components["schemas"]["RoadEdgeEffect"][];
+            /** Policy */
+            policy: string;
         };
         /** RouteRequest */
         RouteRequest: {
@@ -803,6 +1103,144 @@ export interface components {
                 [key: string]: string;
             };
         };
+        /** SessionView */
+        SessionView: {
+            /** Id */
+            id: string;
+            /** Scenario Id */
+            scenario_id: string;
+            /**
+             * Algorithm
+             * @enum {string}
+             */
+            algorithm: "greedy_fleet_v2" | "alns_online_v1";
+            /** Revision */
+            revision: number;
+            /**
+             * Status
+             * @enum {string}
+             */
+            status: "active" | "finished" | "resource_limit" | "failed";
+            snapshot: components["schemas"]["LiveSnapshot"];
+            routes: components["schemas"]["GeoCollection"];
+            /** Events */
+            events: {
+                [key: string]: unknown;
+            }[];
+            /** Event Count */
+            event_count: number;
+            /** Queue Size */
+            queue_size: number;
+            /** Event Schedule */
+            event_schedule: components["schemas"]["TaskEvent"][];
+            /** Road Events */
+            road_events: components["schemas"]["RoadEvent"][];
+            road_overlay: components["schemas"]["RoadOverlayView"];
+            /** Shipper Events */
+            shipper_events: components["schemas"]["ShipperEvent"][];
+            shipper_overlay: components["schemas"]["ShipperOverlayView"];
+            /**
+             * Requested Until
+             * Format: date-time
+             */
+            requested_until: string;
+            /** Reached Target */
+            reached_target: boolean;
+            /** Limits */
+            limits: {
+                [key: string]: number;
+            };
+        };
+        /** ShipperCommand */
+        ShipperCommand: {
+            /**
+             * Type
+             * @enum {string}
+             */
+            type: "SHIPPER_BREAKDOWN" | "SHIPPER_UNAVAILABLE";
+            /** Shipper Id */
+            shipper_id: string;
+            /** Duration Seconds */
+            duration_seconds: number;
+            /** Scheduled At */
+            scheduled_at?: string | null;
+            /** Expected Revision */
+            expected_revision: number;
+            /** Request Id */
+            request_id: string;
+        };
+        /** ShipperEffect */
+        ShipperEffect: {
+            /** Shipper Id */
+            shipper_id: string;
+            /**
+             * Phase
+             * @enum {string}
+             */
+            phase: "stopping_at_node" | "finishing_service" | "stopped" | "horizon_stopped";
+            /** Event Ids */
+            event_ids: string[];
+            /** Ends At */
+            ends_at: string | null;
+        };
+        /** ShipperEvent */
+        ShipperEvent: {
+            /** Event Id */
+            event_id: string;
+            /**
+             * Type
+             * @enum {string}
+             */
+            type: "SHIPPER_BREAKDOWN" | "SHIPPER_UNAVAILABLE";
+            /** Shipper Id */
+            shipper_id: string;
+            /** Sequence */
+            sequence: number;
+            /**
+             * Source
+             * @enum {string}
+             */
+            source: "scenario" | "sandbox";
+            /**
+             * Accepted At
+             * Format: date-time
+             */
+            accepted_at: string;
+            /**
+             * Scheduled At
+             * Format: date-time
+             */
+            scheduled_at: string;
+            /**
+             * Ends At
+             * Format: date-time
+             */
+            ends_at: string;
+            /**
+             * Status
+             * @default scheduled
+             * @enum {string}
+             */
+            status: "scheduled" | "active" | "expired";
+            /** Applied At */
+            applied_at?: string | null;
+            /** Expired At */
+            expired_at?: string | null;
+        };
+        /** ShipperEventResponse */
+        ShipperEventResponse: {
+            session: components["schemas"]["SessionView"];
+            event: components["schemas"]["ShipperEvent"];
+        };
+        /** ShipperOverlayView */
+        ShipperOverlayView: {
+            /** Revision */
+            revision: number;
+            /** Shippers */
+            shippers: components["schemas"]["ShipperEffect"][];
+            /** Policy */
+            policy: string;
+        };
         /** ShipperView */
         ShipperView: {
             /** Shipper Id */
@@ -858,6 +1296,63 @@ export interface components {
             /** Trips */
             trips: components["schemas"]["TripView"][];
             metrics: components["schemas"]["Metrics"];
+        };
+        /** TaskEvent */
+        TaskEvent: {
+            /** Event Id */
+            event_id: string;
+            /**
+             * Type
+             * @default NEW_TASK
+             * @constant
+             */
+            type: "NEW_TASK";
+            /**
+             * Source
+             * @enum {string}
+             */
+            source: "scenario" | "sandbox";
+            /** Sequence */
+            sequence: number;
+            /** Task Id */
+            task_id: string;
+            /** Shop Id */
+            shop_id: string;
+            /** Quantity */
+            quantity: number;
+            /**
+             * Accepted At
+             * Format: date-time
+             */
+            accepted_at: string;
+            /**
+             * Scheduled At
+             * Format: date-time
+             */
+            scheduled_at: string;
+            /**
+             * Ready Time
+             * Format: date-time
+             */
+            ready_time: string;
+            /**
+             * Deadline
+             * Format: date-time
+             */
+            deadline: string;
+            /**
+             * Status
+             * @default scheduled
+             * @enum {string}
+             */
+            status: "scheduled" | "applied";
+            /** Applied At */
+            applied_at?: string | null;
+        };
+        /** TaskEventResponse */
+        TaskEventResponse: {
+            session: components["schemas"]["SessionView"];
+            event: components["schemas"]["TaskEvent"];
         };
         /** TaskView */
         TaskView: {
@@ -2036,6 +2531,203 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+        };
+    };
+    create_sandbox_sessions_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateSession"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SessionView"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    read_sandbox_sessions__session_id__get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                session_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SessionView"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    delete_sandbox_sessions__session_id__delete: {
+        parameters: {
+            query: {
+                expected_revision: number;
+                request_id: string;
+            };
+            header?: never;
+            path: {
+                session_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    advance_sandbox_sessions__session_id__advance_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                session_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AdvanceSession"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SessionView"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    risk_sandbox_sessions__session_id__risk_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                session_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LiveRiskResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    submit_event_sandbox_sessions__session_id__events_post: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                session_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewTaskCommand"] | components["schemas"]["RoadBlockCommand"] | components["schemas"]["CongestionCommand"] | components["schemas"]["ShipperCommand"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TaskEventResponse"] | components["schemas"]["RoadEventResponse"] | components["schemas"]["ShipperEventResponse"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
                 };
             };
         };

@@ -1,0 +1,243 @@
+{
+  "status": "PASS",
+  "plan": {
+    "scenarios": 4,
+    "runs": 8,
+    "workload": 60,
+    "demand_seed": 11001,
+    "traffic_seed": 7301,
+    "deadline_after_ready_minutes": 30,
+    "variants": [
+      "baseline_4",
+      "fewer_3",
+      "fewer_2",
+      "burst_4"
+    ],
+    "predictor": "LightGBM",
+    "algorithm_order": [
+      "greedy",
+      "alns"
+    ],
+    "replays": 0,
+    "burst_policy": {
+      "selection": "Fixed transformation before outcomes; identical for both optimizers",
+      "original_release_window_seconds": 21600,
+      "burst_release_window_seconds": 3600,
+      "release_formula": "start + (original_release - start) * 3600 / 21600, rounded to datetime microseconds",
+      "ready_deadline_formula": "original timestamp + (new_release - original_release)",
+      "changed_fields": [
+        "release_time",
+        "ready_time",
+        "deadline"
+      ],
+      "preserved_fields": [
+        "task_id",
+        "shop_id",
+        "quantity",
+        "ready-minus-release",
+        "deadline-minus-ready",
+        "shipper_count=4",
+        "capacity=10",
+        "locations",
+        "service",
+        "traffic_seed",
+        "start_time",
+        "horizon"
+      ],
+      "traffic_note": "Same absolute-time Traffic V2 world; shifted releases naturally sample different clock times"
+    }
+  },
+  "plan_sha256": "58555470d8a7491813e9337e27b13926058d40487a9eb3ecae8966e0b2e97ce9",
+  "locked_at_utc": "2026-12-04T15:14:13.964463+00:00",
+  "generation_validation": "PASS",
+  "configuration": {
+    "version": "alns_online_v1",
+    "search_seed": 9101,
+    "max_iterations": 40,
+    "no_improvement_limit": 12,
+    "max_evaluation_requests": 4000,
+    "max_removed_tasks": 4,
+    "removal_fraction": 0.5,
+    "reaction": 0.2,
+    "minimum_operator_weight": 0.1,
+    "rewards": {
+      "new_best": 6.0,
+      "current_improvement": 3.0,
+      "accepted": 1.0,
+      "rejected": 0.1
+    },
+    "worse_acceptance_probability": 0.05,
+    "acceptance": "Accept lexicographically better current candidates; accept equal scores with deterministic canonical tie; diversify with probability 0.05 only if U is unchanged. Best-so-far is always compared by the exact shared lexicographic objective",
+    "budget_policy": "Deterministic per-observation iteration/evaluation-request limits including cache hits; no wall-clock stopping. Greedy initialization is reported separately from search",
+    "pilot_additional_cases": [
+      {
+        "tasks": 60,
+        "deadline_minutes": 15,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      },
+      {
+        "tasks": 140,
+        "deadline_minutes": 30,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      }
+    ],
+    "pilot_selection": "Fixed before ALNS outcomes: original 30/60/100 plus the two listed cells of the unchanged predeclared grid. Do not filter unsuccessful cells or tune parameters using actual execution KPIs"
+  },
+  "cases": [
+    {
+      "variant": "baseline_4",
+      "workload": 60,
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "deadline_after_ready_minutes": 30,
+      "shipper_count": 4,
+      "capacity_per_shipper": 10,
+      "total_quantity": 178,
+      "task_identity_sha256": "edec17587b15079a150068debe85c6f46421c24cd6d5f053de3a950afac3ca0e",
+      "tasks_sha256": "66f82ed62e2b4e4649a60a74799179f20610a3ab9b4e5b32cdaf9dcbcbd47f5a",
+      "physical_sha256": "b80ed594d539ec120636a1d8db13db75d67939f38cc99dbda73684d44ca6ea5a",
+      "scenario_sha256": "163c86987cfb4ba78b006b349f25668b46d5a344e9cac979587e4299761dadb5"
+    },
+    {
+      "variant": "fewer_3",
+      "workload": 60,
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "deadline_after_ready_minutes": 30,
+      "shipper_count": 3,
+      "capacity_per_shipper": 10,
+      "total_quantity": 178,
+      "task_identity_sha256": "edec17587b15079a150068debe85c6f46421c24cd6d5f053de3a950afac3ca0e",
+      "tasks_sha256": "66f82ed62e2b4e4649a60a74799179f20610a3ab9b4e5b32cdaf9dcbcbd47f5a",
+      "physical_sha256": "d22cf39ec26fc307ec126c7f64d57683274b7c02fc9778cd216fb2b28cc64a4b",
+      "scenario_sha256": "fde6d7a05ff95514dc6204870343ee831ac7eb8263d2548844dcd32bc4b271d1"
+    },
+    {
+      "variant": "fewer_2",
+      "workload": 60,
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "deadline_after_ready_minutes": 30,
+      "shipper_count": 2,
+      "capacity_per_shipper": 10,
+      "total_quantity": 178,
+      "task_identity_sha256": "edec17587b15079a150068debe85c6f46421c24cd6d5f053de3a950afac3ca0e",
+      "tasks_sha256": "66f82ed62e2b4e4649a60a74799179f20610a3ab9b4e5b32cdaf9dcbcbd47f5a",
+      "physical_sha256": "e983ec4479de0f62534f8a185b5e533d598b9e5aa0d0a9e144afd4cbd45d89db",
+      "scenario_sha256": "96ef6f3b2c840bb8eeb8e4fd2b833ccb46c9170cd03e46b416834fb2df7cb198"
+    },
+    {
+      "variant": "burst_4",
+      "workload": 60,
+      "demand_seed": 11001,
+      "traffic_seed": 7301,
+      "deadline_after_ready_minutes": 30,
+      "shipper_count": 4,
+      "capacity_per_shipper": 10,
+      "total_quantity": 178,
+      "task_identity_sha256": "edec17587b15079a150068debe85c6f46421c24cd6d5f053de3a950afac3ca0e",
+      "tasks_sha256": "76937bcb731e29858ff62c4c8d0b329800cf54c72a17982b2c363cfcad12592e",
+      "physical_sha256": "7544007573c72736d59a7ec0d76c89fc876292dd3b7b218fcc349e98430610a0",
+      "scenario_sha256": "a7db0a42f598b7c47c501139d7d3af71bf0aab9c27c930e2342c23b39e943dae"
+    }
+  ],
+  "provenance": {
+    "runner_sha256": "083ab4604243fd55fe290684c7ca7db220b05c4addd020a74f6fd66f769dff39",
+    "helpers_sha256": "01c1df9bf543f849892bad694f380f94dc8218a76882ebe80d0ce39e09ee713f",
+    "model_sha256": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+    "graph_sha256": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "feature_sha256": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "model_metadata_sha256": "e7795dd3aefeec1952575ce2947e40229604abb06f0252302c31562016bd1b03",
+    "simulation_config_sha256": "53a10ff26b75d0d7d50642cf4bba907c3137996a44c870ba4076a3db5280cffe",
+    "alns_config_sha256": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "traffic_calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+    "protected_file_count": 703,
+    "protected_manifest_sha256": "ca704d2411c8cf9cf803777b89ea21fc70878c486521afc106ee4b4a999413e4",
+    "previous_extended_file_count": 33,
+    "previous_extended_manifest_sha256": "84ac321d68f3c1c20d9329360378bff20befc6be44e3efcbc2d7f0aef60b0931"
+  },
+  "units": {
+    "U": "tasks not completed at horizon",
+    "L": "completed-task pickup lateness seconds",
+    "T": "actual simulated travel seconds, including partial edges at horizon"
+  },
+  "validation_policy": "U>0 is an observed stress outcome, not a software failure; task identity/accounting, capacity, committed plans, observation boundary and search budgets must still pass.",
+  "comparison_policy": "Exact executed lexicographic U,L,T; T-only interpretation requires same U and |delta L|<=1e-6 seconds. Commit forecasts stored separately.",
+  "timing_policy": "Serial runs, fresh RoutingService and empty cache per run; immutable LightGBM reused; no controlled speedup claim.",
+  "scope": "One demand and traffic seed; paired descriptive stress smoke, no broad robustness or independent-sample claim.",
+  "completed_runs": 8,
+  "completed_scenarios": 4,
+  "comparisons": {
+    "baseline_4": {
+      "greedy_U_L_T": [
+        0,
+        53.022129,
+        45906.590415000006
+      ],
+      "alns_U_L_T": [
+        0,
+        0.0,
+        45777.032193
+      ],
+      "winner": "alns",
+      "first_differing_component": "L",
+      "U_L_equivalent": false,
+      "T_delta_alns_minus_greedy_seconds": null
+    },
+    "fewer_3": {
+      "greedy_U_L_T": [
+        0,
+        332.958057,
+        40269.57697200001
+      ],
+      "alns_U_L_T": [
+        0,
+        311.24570900000003,
+        40652.594172000005
+      ],
+      "winner": "alns",
+      "first_differing_component": "L",
+      "U_L_equivalent": false,
+      "T_delta_alns_minus_greedy_seconds": null
+    },
+    "fewer_2": {
+      "greedy_U_L_T": [
+        0,
+        11721.044375,
+        36463.67452
+      ],
+      "alns_U_L_T": [
+        0,
+        3550.850924,
+        34456.182371
+      ],
+      "winner": "alns",
+      "first_differing_component": "L",
+      "U_L_equivalent": false,
+      "T_delta_alns_minus_greedy_seconds": null
+    },
+    "burst_4": {
+      "greedy_U_L_T": [
+        0,
+        80838.349665,
+        30111.796666000002
+      ],
+      "alns_U_L_T": [
+        0,
+        52894.902548,
+        27994.888652
+      ],
+      "winner": "alns",
+      "first_differing_component": "L",
+      "U_L_equivalent": false,
+      "T_delta_alns_minus_greedy_seconds": null
+    }
+  },
+  "elapsed_seconds": 499.83669329993427,
+  "protected_unchanged": true,
+  "previous_extended_unchanged": true,
+  "routing_inputs_unchanged": true,
+  "sum_run_runtime_seconds": 490.2192127997987
+}

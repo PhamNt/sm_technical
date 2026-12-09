@@ -1,0 +1,4783 @@
+{
+  "counts_A_E": {
+    "A": 19,
+    "B": 0,
+    "C": 0,
+    "D": 0,
+    "E": 0
+  },
+  "changed_removals": 19,
+  "both_repair_return_to_current": 19,
+  "accepted_in_both": 19,
+  "new_best_in_risk": 0,
+  "changes": [
+    {
+      "observation": 5,
+      "at": "2019-03-04T08:25:06.863020-05:00",
+      "iteration": 6,
+      "category": "A",
+      "baseline": {
+        "iteration": 6,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "2e64867d9ca76f7255203ae656276045bc10ec51417a8aeeb34ec4df0bf7e59c",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_054"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 6,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "a2eb0f6b153f7050cd1eb4a078fa72a3ce0bbfc41c3d9955222406037c73143a",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_041"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 6,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_054"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 6,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_041"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 5,
+      "at": "2019-03-04T08:25:06.863020-05:00",
+      "iteration": 7,
+      "category": "A",
+      "baseline": {
+        "iteration": 7,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "2e64867d9ca76f7255203ae656276045bc10ec51417a8aeeb34ec4df0bf7e59c",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_054"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 7,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "a2eb0f6b153f7050cd1eb4a078fa72a3ce0bbfc41c3d9955222406037c73143a",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_041"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "210dba8d0fe105e1d17ea9c044426ccfb898d54406b18c1ba39d8e1815e81db0",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_054"
+                  ]
+                },
+                {
+                  "location_id": "shop_07",
+                  "task_ids": [
+                    "task_041"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 7,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_054"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 7,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_041"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          3805.820070400616
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 19,
+      "at": "2019-03-04T09:21:14-05:00",
+      "iteration": 2,
+      "category": "A",
+      "baseline": {
+        "iteration": 2,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "a127aa7bf18eac28d01a30e26f4314abafa50010797f43f2f7909b1e341e52a8",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_006"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 2,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "e6a4ec8654e4b774b647c08a7790414288609dc0a108f78021e84e356809b7d3",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_055"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 2,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_006"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 2,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_055"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 19,
+      "at": "2019-03-04T09:21:14-05:00",
+      "iteration": 10,
+      "category": "A",
+      "baseline": {
+        "iteration": 10,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "a127aa7bf18eac28d01a30e26f4314abafa50010797f43f2f7909b1e341e52a8",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_006"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 10,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "e6a4ec8654e4b774b647c08a7790414288609dc0a108f78021e84e356809b7d3",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_055"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "627004d131838414edc4c9504f3096a2df93975e592565cbc1d3bc8c29319933",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_15",
+                  "task_ids": [
+                    "task_006"
+                  ]
+                },
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_055"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 10,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_006"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 10,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_055"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          9140.568055277745
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 20,
+      "at": "2019-03-04T09:29:38.485037-05:00",
+      "iteration": 1,
+      "category": "A",
+      "baseline": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "ce3d9e6df95018062e3ad64fccb4ea40909e344d625e241842570266407ac3cf",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_037"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "29209093b9aa9a2b2a1e3d74a5b6aa27e80b89e7a5063deeb7b57c9402571b34",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_013"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_037"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_013"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 20,
+      "at": "2019-03-04T09:29:38.485037-05:00",
+      "iteration": 7,
+      "category": "A",
+      "baseline": {
+        "iteration": 7,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "ce3d9e6df95018062e3ad64fccb4ea40909e344d625e241842570266407ac3cf",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_037"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 7,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "29209093b9aa9a2b2a1e3d74a5b6aa27e80b89e7a5063deeb7b57c9402571b34",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_013"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 7,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_037"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 7,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_013"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 20,
+      "at": "2019-03-04T09:29:38.485037-05:00",
+      "iteration": 9,
+      "category": "A",
+      "baseline": {
+        "iteration": 9,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "ce3d9e6df95018062e3ad64fccb4ea40909e344d625e241842570266407ac3cf",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_037"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 9,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "29209093b9aa9a2b2a1e3d74a5b6aa27e80b89e7a5063deeb7b57c9402571b34",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_013"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 9,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_037"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 9,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_013"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 20,
+      "at": "2019-03-04T09:29:38.485037-05:00",
+      "iteration": 10,
+      "category": "A",
+      "baseline": {
+        "iteration": 10,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "ce3d9e6df95018062e3ad64fccb4ea40909e344d625e241842570266407ac3cf",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_037"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 10,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "29209093b9aa9a2b2a1e3d74a5b6aa27e80b89e7a5063deeb7b57c9402571b34",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_013"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "d167dfcbbcc1866d964dbb290a265bd101e58a1027d2629744fb98f0e3c701aa",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_03",
+                  "task_ids": [
+                    "task_037"
+                  ]
+                },
+                {
+                  "location_id": "shop_10",
+                  "task_ids": [
+                    "task_013"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 10,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_037"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 10,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_013"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          10098.642616804513
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 22,
+      "at": "2019-03-04T09:46:09.933767-05:00",
+      "iteration": 1,
+      "category": "A",
+      "baseline": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "b7ab9d690568b4f52e3da49514037675f70ee4b104d8c4b7b31c4b8f596e9dfd",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_015"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "f3e9e1b00cdc863dbb2979ff8b62bd6a8a7d9909be36e72292b16593187d11a4",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_003"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_015"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_003"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 22,
+      "at": "2019-03-04T09:46:09.933767-05:00",
+      "iteration": 9,
+      "category": "A",
+      "baseline": {
+        "iteration": 9,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "b7ab9d690568b4f52e3da49514037675f70ee4b104d8c4b7b31c4b8f596e9dfd",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_015"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 9,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "f3e9e1b00cdc863dbb2979ff8b62bd6a8a7d9909be36e72292b16593187d11a4",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_003"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "3c2268dcd01c641b9983ac0c3c19c4946bf6095dda306e3e4dbb8d5393813392",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_12",
+                  "task_ids": [
+                    "task_015"
+                  ]
+                },
+                {
+                  "location_id": "shop_04",
+                  "task_ids": [
+                    "task_003"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 9,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_015"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 9,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_003"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          12480.500598543345
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 27,
+      "at": "2019-03-04T10:04:49.639143-05:00",
+      "iteration": 1,
+      "category": "A",
+      "baseline": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "c6eeb0309d0f501c9308f6ecdf3e3855704ddeef0d077da91eaf909eb7824153",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_019"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "a2efad80c0251a1281ec858ed088d707ea5356bf4b7ac9f84e09c4c455100438",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_026"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_019"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_026"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 27,
+      "at": "2019-03-04T10:04:49.639143-05:00",
+      "iteration": 10,
+      "category": "A",
+      "baseline": {
+        "iteration": 10,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "c6eeb0309d0f501c9308f6ecdf3e3855704ddeef0d077da91eaf909eb7824153",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_019"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 10,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "a2efad80c0251a1281ec858ed088d707ea5356bf4b7ac9f84e09c4c455100438",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_026"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 10,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_019"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 10,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_026"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 27,
+      "at": "2019-03-04T10:04:49.639143-05:00",
+      "iteration": 11,
+      "category": "A",
+      "baseline": {
+        "iteration": 11,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "c6eeb0309d0f501c9308f6ecdf3e3855704ddeef0d077da91eaf909eb7824153",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_019"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 11,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "a2efad80c0251a1281ec858ed088d707ea5356bf4b7ac9f84e09c4c455100438",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_026"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "0db8605de5ac5879114477dca26b4451d50c826fbc8c91b2da7cf35a7c356442",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_019"
+                  ]
+                },
+                {
+                  "location_id": "shop_05",
+                  "task_ids": [
+                    "task_026"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 11,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_019"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 11,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_026"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          14012.85953767705
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 51,
+      "at": "2019-03-04T11:37:53.449456-05:00",
+      "iteration": 1,
+      "category": "A",
+      "baseline": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "48e7b7f5dade202ca271f0e416cb3329ee0aab45dfa165393dc87d0f34fc99a8",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_059"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "74f6dfab98f4c3cfe89de1165c482d15e7cb6e7046d8c76fde4a5617f8f4a6f9",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_047"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_059"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_047"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 51,
+      "at": "2019-03-04T11:37:53.449456-05:00",
+      "iteration": 4,
+      "category": "A",
+      "baseline": {
+        "iteration": 4,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "48e7b7f5dade202ca271f0e416cb3329ee0aab45dfa165393dc87d0f34fc99a8",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_059"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 4,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "74f6dfab98f4c3cfe89de1165c482d15e7cb6e7046d8c76fde4a5617f8f4a6f9",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_047"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "4891dd0f18fbc6eb2069db34054fe794084b82a207ab0240412d2399071aa80d",
+          "plans": [
+            {
+              "shipper_id": "shipper_2",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_20",
+                  "task_ids": [
+                    "task_059"
+                  ]
+                },
+                {
+                  "location_id": "shop_13",
+                  "task_ids": [
+                    "task_047"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 4,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_059"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 4,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_047"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "previous_current_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          0.0,
+          24955.056217150024
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 63,
+      "at": "2019-03-04T12:47:03-05:00",
+      "iteration": 9,
+      "category": "A",
+      "baseline": {
+        "iteration": 9,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "a5221cc1ca4e36ad70271fe5ea8592802569d602368686dca8d8c5595f47c8c6",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_14",
+                  "task_ids": [
+                    "task_011"
+                  ]
+                },
+                {
+                  "location_id": "shop_18",
+                  "task_ids": [
+                    "task_044"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "1b43f53ab67eff3ad2c41fe38dca0735d0a516c8e7546a1709e97b7669831441",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_18",
+                  "task_ids": [
+                    "task_044"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_011"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "a5221cc1ca4e36ad70271fe5ea8592802569d602368686dca8d8c5595f47c8c6",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_14",
+                  "task_ids": [
+                    "task_011"
+                  ]
+                },
+                {
+                  "location_id": "shop_18",
+                  "task_ids": [
+                    "task_044"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 9,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "a5221cc1ca4e36ad70271fe5ea8592802569d602368686dca8d8c5595f47c8c6",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_14",
+                  "task_ids": [
+                    "task_011"
+                  ]
+                },
+                {
+                  "location_id": "shop_18",
+                  "task_ids": [
+                    "task_044"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "12e60d88bdef4fa979c896a9f58bdc88b8379c8967280d17424ae5b7e2904d50",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_14",
+                  "task_ids": [
+                    "task_011"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_044"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "a5221cc1ca4e36ad70271fe5ea8592802569d602368686dca8d8c5595f47c8c6",
+          "plans": [
+            {
+              "shipper_id": "shipper_4",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_14",
+                  "task_ids": [
+                    "task_011"
+                  ]
+                },
+                {
+                  "location_id": "shop_18",
+                  "task_ids": [
+                    "task_044"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 9,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_011"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          32051.68090125377
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          32051.68090125377
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          32051.68090125377
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 9,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_044"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          32051.68090125377
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          32051.68090125377
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          32051.68090125377
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 83,
+      "at": "2019-03-04T13:54:27.898327-05:00",
+      "iteration": 1,
+      "category": "A",
+      "baseline": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "d7ab831927962c4227ae247dd8384cfb687054b9dc9e5b52cddb76412f22a8d4",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_057"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 1,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "c4a05a3b43d5e58257f000fd110934f7ef3c621fafc17fc3b480f3c8db17f002",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_056"
+        ],
+        "repair": "regret2",
+        "after_repair": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_057"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 1,
+        "destroy": "related",
+        "repair": "regret2",
+        "removed_task_ids": [
+          "task_056"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 83,
+      "at": "2019-03-04T13:54:27.898327-05:00",
+      "iteration": 2,
+      "category": "A",
+      "baseline": {
+        "iteration": 2,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "d7ab831927962c4227ae247dd8384cfb687054b9dc9e5b52cddb76412f22a8d4",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_057"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 2,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "c4a05a3b43d5e58257f000fd110934f7ef3c621fafc17fc3b480f3c8db17f002",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_056"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 2,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_057"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 2,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_056"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    },
+    {
+      "observation": 83,
+      "at": "2019-03-04T13:54:27.898327-05:00",
+      "iteration": 5,
+      "category": "A",
+      "baseline": {
+        "iteration": 5,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "d7ab831927962c4227ae247dd8384cfb687054b9dc9e5b52cddb76412f22a8d4",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_057"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "risk": {
+        "iteration": 5,
+        "destroy": "related",
+        "before_destroy": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "after_destroy": {
+          "sha256": "c4a05a3b43d5e58257f000fd110934f7ef3c621fafc17fc3b480f3c8db17f002",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "removed": [
+          "task_056"
+        ],
+        "repair": "greedy",
+        "after_repair": {
+          "sha256": "fe1b126cb5c05cc85c04273b6ef37cc6245d52a9c001b0b505da3cf5ce18a962",
+          "plans": [
+            {
+              "shipper_id": "shipper_1",
+              "return_to_depot": true,
+              "stops": [
+                {
+                  "location_id": "shop_17",
+                  "task_ids": [
+                    "task_057"
+                  ]
+                },
+                {
+                  "location_id": "shop_02",
+                  "task_ids": [
+                    "task_056"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "baseline_trace": {
+        "iteration": 5,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_057"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "risk_trace": {
+        "iteration": 5,
+        "destroy": "related",
+        "repair": "greedy",
+        "removed_task_ids": [
+          "task_056"
+        ],
+        "destroy_changed_plan": true,
+        "probabilities": {
+          "destroy": {
+            "random": 0.3333333333333333,
+            "worst_contribution": 0.3333333333333333,
+            "related": 0.3333333333333333
+          },
+          "repair": {
+            "greedy": 0.5,
+            "regret2": 0.5
+          }
+        },
+        "candidate_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "previous_current_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "accepted": true,
+        "diversification": false,
+        "new_best": false,
+        "reward": 1.0,
+        "best_score": [
+          0,
+          1053.295137,
+          37703.0686111735
+        ],
+        "weights_after": {
+          "destroy": {
+            "random": 1.0,
+            "worst_contribution": 1.0,
+            "related": 1.0
+          },
+          "repair": {
+            "greedy": 1.0,
+            "regret2": 1.0
+          }
+        }
+      },
+      "both_repair_return_to_current": true,
+      "risk_candidate_equals_selected": true
+    }
+  ],
+  "OFF_parity": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true
+  },
+  "ON_parity": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true
+  }
+}

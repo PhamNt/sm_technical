@@ -1,7 +1,8 @@
 import { create } from 'zustand'
 import type { Algorithm, EventPage, GeoCollection, ReplayJob, Snapshot, LateRiskResponse } from '@/api/client'
 export type View = 'replay' | 'comparison' | 'experiments'
-export type Selection = { kind: 'shipper' | 'shop' | 'trip' | 'task'; id: string } | null
+export type Selection = { kind: 'shipper' | 'shop' | 'trip' | 'task'; id: string }
+  | { kind: 'road'; id: string | null; candidateIds: string[] } | null
 type State = {
   view: View; scenarioId: string; algorithm: Algorithm; playhead: number; playing: boolean; speed: number
   job: ReplayJob | null; snapshot: Snapshot | null; routes: GeoCollection | null; events: EventPage['events']; eventTimes: number[]
@@ -19,7 +20,8 @@ export const useReplay = create<State>((set) => ({
   togglePlay: () => set(state => ({ playing: !state.playing })), setSpeed: speed => set({ speed }), select: selection => set({ selection }),
 }))
 
-export function selectedEntities(snapshot: Snapshot | null, selection: Selection) {
+export type MapSnapshot = Pick<Snapshot, 'tasks' | 'shippers' | 'trips'>
+export function selectedEntities(snapshot: MapSnapshot | null, selection: Selection) {
   const task = selection?.kind === 'task' ? snapshot?.tasks.find(t => t.task_id === selection.id) : undefined
   const tripId = selection?.kind === 'trip' ? selection.id : task?.assigned_trip
   const trip = snapshot?.trips.find(t => t.trip_id === tripId)

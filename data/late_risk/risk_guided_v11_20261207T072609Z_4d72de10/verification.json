@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "OFF_parity": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true
+  },
+  "ON_determinism": {
+    "simulation": true,
+    "decisions": true,
+    "solution_history": true,
+    "search_history": true,
+    "traffic": true,
+    "estimated_objective": true,
+    "counts": true,
+    "risk_except_latency": true,
+    "diagnostics": true
+  },
+  "protected_manifest_passed": 152,
+  "invariants_passed": true,
+  "input_sha256": {
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/A_original.json": "c250d22da4107ebcdb73a552bd348a53c46179e125a58387544572a830994214",
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/B_repeat.json": "8f072b9a2c4684ec88fca280aa5842e89d6e26920de20357c5cba7adc45d9385",
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/B_risk_on.json": "f68189348acd2329d0358e0752c7bb600057f9b1829ccfe74a2ba4b444bc3d3f",
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/configuration.json": "e70cec6cfe34f9cdf708b96696e3d39181431e606c9981cf26cbe837f386c886",
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/OFF_audit.json": "aace15cb8bafe90bfa75fc86c7f7cfd3c249cc85339de3172152b69d42a6fd2d",
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/summary.json": "8cb934d70063aed61781b0d1a65b61867230c86fd19f3b7d2df36f935fecb800",
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/test_results.json": "57c8ff5a20598dcfa62819c565f731079fcfc900d96ec5938a907becb08b0358",
+    "data/late_risk/risk_guided_v1_20261207T064543Z_ada8edd2/verification.json": "3c86a95ee244e405be338d4c5f9f2f59b27e85bee9748b49c20580689199523e",
+    "research/risk_guided_alns_v11.py": "984cb8b9f8f88473fc55c3df145b3e3565e4e4e578afb538bd7941ca69bcc578",
+    "research/risk_guided_alns.py": "dfed0b5b56322ed41c39609cb95cf4c8c1a53b7cb3159b9ee696f76adb8be54d",
+    "research/risk_guided_search_diagnostics.py": "301cb31d0614b34cc6d917dfa2757c4c03276a4995ab59a3fbb4cfc0901ef621",
+    "research/risk_aware_alns_shadow.py": "4f2d44ff625721899bc75f257fdd0cceb1b9f6813118195792139facd5418765",
+    "backend/app/late_risk.py": "1417ca6b34727fb0c439dd79a556d3fe4c43b7def0301123d2b6fc1ae218d071",
+    "config/alns.json": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/engine.py": "af67755bb5a0e455307e446f24186d55bbc9411ee03f2fa66e9ac2caf24d4651",
+    "data/late_risk/dashboard_model/model_bundle.joblib": "8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5"
+  },
+  "output_sha256": {
+    "configuration.json": "62bd8a6fa66c6d725d61fa5ce1f6e984866b431e1665585a7f3f5b3a9fc76c7b",
+    "diagnosis.json": "7c4bd93a6ad09ef922d390fcb54f96f6024ab22bc88fe706038ca311c6104dd9",
+    "OFF.json": "f68cf150221cbf08764b4a99f46b63424b4c57a1b4723c83e96c988f44353d3f",
+    "ON.json": "188546c46dd77d1d99c50770d33904317cccba329170dc8e4b939ad8181b7c29",
+    "ON_repeat.json": "ace9b3bd5010d4c5b9683c35edce0205026353922138bf30c71706062d419159",
+    "summary.json": "9130192bf6ceb1d0c84bccd19434bc04b03acf5ac216b7011d1ea2174598b348"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "tests": {
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_risk_counterfactual_feasibility.py research/test_late_risk_step3.py",
+    "passed": 7,
+    "failed": 0
+  },
+  "protected_manifest_passed": 152,
+  "all_input_and_output_hashes_verified": true,
+  "source_sha256": {
+    "tests/test_risk_counterfactual_feasibility.py": "31bcbb10d04448a01792b12d0299bb75e1559029037b60bdfec89d5153a61a76"
+  },
+  "outcome_deltas_independent_recomputation": [
+    {
+      "ALNS_preferred": "0c5951f2e151c3e5",
+      "CatBoost_preferred": "21ac0dd2069129a1",
+      "CatBoost_minus_ALNS_actual_late_tasks": 0,
+      "CatBoost_minus_ALNS_actual_U_L_T": [
+        0,
+        839.1184619999999,
+        -10.08953499999916
+      ],
+      "actual_lexicographic_preferred": "0c5951f2e151c3e5"
+    },
+    {
+      "ALNS_preferred": "d7deb54b0a83f142",
+      "CatBoost_preferred": "21ac0dd2069129a1",
+      "CatBoost_minus_ALNS_actual_late_tasks": -1,
+      "CatBoost_minus_ALNS_actual_U_L_T": [
+        0,
+        284.4483459999999,
+        -438.22033699999884
+      ],
+      "actual_lexicographic_preferred": "d7deb54b0a83f142"
+    }
+  ],
+  "prior_blocked_attempt": {
+    "directory": "counterfactual_feasibility_20261207T060132Z_63e08bfd",
+    "reason": "Adapter lacked predicted_unloaded_at decision metadata for existing invariant validator; no valid branch outputs exported; fixed metadata only and repeated the same frozen pairs."
+  },
+  "output_sha256": {
+    "comparisons.json": "bede3365fd69b52c3c5d060493bf7e1e7762e18c0ce05003ba0ece4169b9e555",
+    "configuration.json": "cf8bc3c12300f93f361e24d6e30df2948105e2a931b64c11f8af3aa5b9878c8e",
+    "pair0_0c5951f2e151c3e5_simulation.json": "059136c00feab0d8a41d8794ccfef5f79632068e4e5f54560202407d8dcd0f7c",
+    "pair0_21ac0dd2069129a1_simulation.json": "ebc209dc83559685c0cf836d349be46c27d890884bbb4d61df9a776a59e38800",
+    "pair1_21ac0dd2069129a1_simulation.json": "ebc209dc83559685c0cf836d349be46c27d890884bbb4d61df9a776a59e38800",
+    "pair1_d7deb54b0a83f142_simulation.json": "0472a1d9e39e7c29827d96be15788322ded7e61de134019b994465613bd3fc94",
+    "replay_audit.json": "dbb500eabe3671a597797f6ef508c68a81defea9f1257b1c92c28d4b07e98116",
+    "verification.json": "5a60e2614911d5ea856c4506e940d01c23cc5c607928b132b64691ad8f4832e1"
+  }
+}

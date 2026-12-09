@@ -1,0 +1,19 @@
+{
+  "tests": {
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_risk_shadow_pilot.py",
+    "passed": 3,
+    "failed": 0
+  },
+  "protected_manifest_passed": 152,
+  "existing_output_hashes_verified": true,
+  "adapter_source_hash_verified": true,
+  "test_source_sha256": "8d83f4774d6df108677758102e92a147c3d403765e9128aaa5cf122f5790a5fa",
+  "output_sha256": {
+    "baseline.json": "86bdeafb96ef2464806974b11f03fb4bca74da92bcd2cb42d4e356551ddc8464",
+    "candidates.json": "d18660bc560d427a79a499097b6c2b589b0e63262dd38a1d79ff674cb32048ba",
+    "configuration.json": "69bbdd20655a6c88d49f7399cdd5192066f60ff8291959069e76ca1a107b23bb",
+    "shadow.json": "86bdeafb96ef2464806974b11f03fb4bca74da92bcd2cb42d4e356551ddc8464",
+    "summary.json": "3d3e5d1c72b49729cdd5ae83e6dfeb631871be341cbeae53b3a0a9e2b9ed482f",
+    "verification.json": "9dfc7dcfc93bb1e19e0e1c67411cd40a580ad7b414a1d8ea4d14c379f9cac7f5"
+  }
+}

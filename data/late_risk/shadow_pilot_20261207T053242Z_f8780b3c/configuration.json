@@ -1,0 +1,53 @@
+{
+  "scenario": "load_30",
+  "max_states": 10,
+  "max_candidates_per_state": 3,
+  "sampling": "First ten contexts observed from real ALNSSearch.evaluate, first three distinct valid nonempty evaluated plans per context; no outcome filtering.",
+  "ALNS_configuration": {
+    "version": "alns_online_v1",
+    "search_seed": 9101,
+    "max_iterations": 40,
+    "no_improvement_limit": 12,
+    "max_evaluation_requests": 4000,
+    "max_removed_tasks": 4,
+    "removal_fraction": 0.5,
+    "reaction": 0.2,
+    "minimum_operator_weight": 0.1,
+    "rewards": {
+      "new_best": 6.0,
+      "current_improvement": 3.0,
+      "accepted": 1.0,
+      "rejected": 0.1
+    },
+    "worse_acceptance_probability": 0.05,
+    "acceptance": "Accept lexicographically better current candidates; accept equal scores with deterministic canonical tie; diversify with probability 0.05 only if U is unchanged. Best-so-far is always compared by the exact shared lexicographic objective",
+    "budget_policy": "Deterministic per-observation iteration/evaluation-request limits including cache hits; no wall-clock stopping. Greedy initialization is reported separately from search",
+    "pilot_additional_cases": [
+      {
+        "tasks": 60,
+        "deadline_minutes": 15,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      },
+      {
+        "tasks": 140,
+        "deadline_minutes": 30,
+        "demand_seed": 11001,
+        "traffic_seed": 7301
+      }
+    ],
+    "pilot_selection": "Fixed before ALNS outcomes: original 30/60/100 plus the two listed cells of the unchanged predeclared grid. Do not filter unsuccessful cells or tune parameters using actual execution KPIs"
+  },
+  "input_sha256": {
+    "backend/app/late_risk.py": "1417ca6b34727fb0c439dd79a556d3fe4c43b7def0301123d2b6fc1ae218d071",
+    "simulation/alns.py": "c0852cdfb9ae77a5f80f55d8b406c6f020a9a88a94a2d21bc9e1289282281027",
+    "simulation/solution.py": "9263c21c17e000b38b655bf82ef8b26aeebc758936c6bdda93e48809ccc6fed6",
+    "config/alns.json": "a9b4190c73fde9456fe83d40fe10a10aaceefca9c9c2fb8532aa5c0469eb708e",
+    "data/late_risk/dashboard_model/model_bundle.joblib": "8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+    "data/late_risk/dashboard_model/feature_schema.json": "2a242ff99de6e34ca3ae2d6b10b72c4e3747f58574113a90fd4eb8044b35ca8d",
+    "data/late_risk/phase10_step1/dataset.parquet": "34ccb9e7886e04d961623b52be70add948eb859181a11bba7715cdd141a233c3"
+  },
+  "protected_manifest_files": 152,
+  "adapter_sha256": "4f2d44ff625721899bc75f257fdd0cceb1b9f6813118195792139facd5418765",
+  "ranking_numeric_tie_tolerance": 1e-12
+}

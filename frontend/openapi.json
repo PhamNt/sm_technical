@@ -1384,6 +1384,314 @@
         }
       }
     },
+    "/sandbox/sessions": {
+      "post": {
+        "tags": [
+          "live-sandbox-v1"
+        ],
+        "summary": "Create",
+        "operationId": "create_sandbox_sessions_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateSession"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sandbox/sessions/{session_id}": {
+      "get": {
+        "tags": [
+          "live-sandbox-v1"
+        ],
+        "summary": "Read",
+        "operationId": "read_sandbox_sessions__session_id__get",
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "live-sandbox-v1"
+        ],
+        "summary": "Delete",
+        "operationId": "delete_sandbox_sessions__session_id__delete",
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Session Id"
+            }
+          },
+          {
+            "name": "expected_revision",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "title": "Expected Revision"
+            }
+          },
+          {
+            "name": "request_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "title": "Request Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sandbox/sessions/{session_id}/advance": {
+      "post": {
+        "tags": [
+          "live-sandbox-v1"
+        ],
+        "summary": "Advance",
+        "operationId": "advance_sandbox_sessions__session_id__advance_post",
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdvanceSession"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sandbox/sessions/{session_id}/risk": {
+      "get": {
+        "tags": [
+          "live-sandbox-v1"
+        ],
+        "summary": "Risk",
+        "operationId": "risk_sandbox_sessions__session_id__risk_get",
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LiveRiskResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sandbox/sessions/{session_id}/events": {
+      "post": {
+        "tags": [
+          "live-sandbox-v1"
+        ],
+        "summary": "Submit Event",
+        "operationId": "submit_event_sandbox_sessions__session_id__events_post",
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "anyOf": [
+                  {
+                    "$ref": "#/components/schemas/NewTaskCommand"
+                  },
+                  {
+                    "$ref": "#/components/schemas/RoadBlockCommand"
+                  },
+                  {
+                    "$ref": "#/components/schemas/CongestionCommand"
+                  },
+                  {
+                    "$ref": "#/components/schemas/ShipperCommand"
+                  }
+                ],
+                "title": "Body"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/TaskEventResponse"
+                    },
+                    {
+                      "$ref": "#/components/schemas/RoadEventResponse"
+                    },
+                    {
+                      "$ref": "#/components/schemas/ShipperEventResponse"
+                    }
+                  ],
+                  "title": "Response Submit Event Sandbox Sessions  Session Id  Events Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/health": {
       "get": {
         "summary": "Health",
@@ -1492,6 +1800,35 @@
   },
   "components": {
     "schemas": {
+      "AdvanceSession": {
+        "properties": {
+          "seconds": {
+            "type": "integer",
+            "maximum": 300.0,
+            "minimum": 1.0,
+            "title": "Seconds"
+          },
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Expected Revision"
+          },
+          "request_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Request Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "seconds",
+          "expected_revision",
+          "request_id"
+        ],
+        "title": "AdvanceSession"
+      },
       "Comparison": {
         "properties": {
           "scenario_id": {
@@ -1536,6 +1873,103 @@
           "results"
         ],
         "title": "Comparison"
+      },
+      "CongestionCommand": {
+        "properties": {
+          "edge_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 5,
+            "pattern": "^\\d+:\\d+:\\d+$",
+            "title": "Edge Id"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "maximum": 7200.0,
+            "minimum": 1.0,
+            "title": "Duration Seconds"
+          },
+          "scheduled_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scheduled At"
+          },
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Expected Revision"
+          },
+          "request_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Request Id"
+          },
+          "type": {
+            "type": "string",
+            "const": "TRAFFIC_CONGESTION",
+            "title": "Type"
+          },
+          "multiplier": {
+            "type": "number",
+            "maximum": 5.0,
+            "exclusiveMinimum": 1.0,
+            "title": "Multiplier"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "edge_id",
+          "duration_seconds",
+          "expected_revision",
+          "request_id",
+          "type",
+          "multiplier"
+        ],
+        "title": "CongestionCommand"
+      },
+      "CreateSession": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "enum": [
+              "load_30",
+              "load_60",
+              "load_100"
+            ],
+            "title": "Scenario Id"
+          },
+          "algorithm": {
+            "type": "string",
+            "enum": [
+              "greedy_fleet_v2",
+              "alns_online_v1"
+            ],
+            "title": "Algorithm"
+          },
+          "request_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Request Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "algorithm",
+          "request_id"
+        ],
+        "title": "CreateSession"
       },
       "ErrorDetail": {
         "properties": {
@@ -2165,6 +2599,136 @@
         ],
         "title": "LateRiskTask"
       },
+      "LiveRiskResponse": {
+        "properties": {
+          "session_id": {
+            "type": "string",
+            "title": "Session Id"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "model_version": {
+            "type": "string",
+            "title": "Model Version"
+          },
+          "tasks": {
+            "items": {
+              "$ref": "#/components/schemas/LateRiskTask"
+            },
+            "type": "array",
+            "title": "Tasks"
+          },
+          "support_scope": {
+            "type": "string",
+            "const": "original_commit_only",
+            "title": "Support Scope"
+          },
+          "provenance": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Provenance"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "session_id",
+          "revision",
+          "at",
+          "model_version",
+          "tasks",
+          "support_scope",
+          "provenance",
+          "warnings"
+        ],
+        "title": "LiveRiskResponse"
+      },
+      "LiveSnapshot": {
+        "properties": {
+          "session_id": {
+            "type": "string",
+            "title": "Session Id"
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "horizon": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Horizon"
+          },
+          "elapsed_simulation_seconds": {
+            "type": "number",
+            "title": "Elapsed Simulation Seconds"
+          },
+          "finished": {
+            "type": "boolean",
+            "title": "Finished"
+          },
+          "objective_contract": {
+            "type": "string",
+            "const": "released-fleet-v1",
+            "title": "Objective Contract"
+          },
+          "tasks": {
+            "items": {
+              "$ref": "#/components/schemas/TaskView"
+            },
+            "type": "array",
+            "title": "Tasks"
+          },
+          "shippers": {
+            "items": {
+              "$ref": "#/components/schemas/ShipperView"
+            },
+            "type": "array",
+            "title": "Shippers"
+          },
+          "trips": {
+            "items": {
+              "$ref": "#/components/schemas/TripView"
+            },
+            "type": "array",
+            "title": "Trips"
+          },
+          "metrics": {
+            "$ref": "#/components/schemas/Metrics"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "session_id",
+          "at",
+          "horizon",
+          "elapsed_simulation_seconds",
+          "finished",
+          "objective_contract",
+          "tasks",
+          "shippers",
+          "trips",
+          "metrics"
+        ],
+        "title": "LiveSnapshot"
+      },
       "Metrics": {
         "properties": {
           "released_tasks": {
@@ -2285,6 +2849,88 @@
           "predicted_executed_travel_seconds"
         ],
         "title": "Metrics"
+      },
+      "NewTaskCommand": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "const": "NEW_TASK",
+            "title": "Type",
+            "default": "NEW_TASK"
+          },
+          "shop_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Shop Id"
+          },
+          "quantity": {
+            "type": "integer",
+            "maximum": 10.0,
+            "minimum": 1.0,
+            "title": "Quantity"
+          },
+          "ready_delay_seconds": {
+            "type": "integer",
+            "maximum": 32400.0,
+            "minimum": 0.0,
+            "title": "Ready Delay Seconds"
+          },
+          "deadline_offset_seconds": {
+            "type": "integer",
+            "maximum": 32400.0,
+            "minimum": 1.0,
+            "title": "Deadline Offset Seconds"
+          },
+          "scheduled_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scheduled At"
+          },
+          "task_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Task Id"
+          },
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Expected Revision"
+          },
+          "request_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Request Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "shop_id",
+          "quantity",
+          "ready_delay_seconds",
+          "deadline_offset_seconds",
+          "expected_revision",
+          "request_id"
+        ],
+        "title": "NewTaskCommand"
       },
       "PositionView": {
         "properties": {
@@ -2419,6 +3065,228 @@
           "algorithm"
         ],
         "title": "ReplayRequest"
+      },
+      "RoadBlockCommand": {
+        "properties": {
+          "edge_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 5,
+            "pattern": "^\\d+:\\d+:\\d+$",
+            "title": "Edge Id"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "maximum": 7200.0,
+            "minimum": 1.0,
+            "title": "Duration Seconds"
+          },
+          "scheduled_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scheduled At"
+          },
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Expected Revision"
+          },
+          "request_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Request Id"
+          },
+          "type": {
+            "type": "string",
+            "const": "ROAD_BLOCK",
+            "title": "Type"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "edge_id",
+          "duration_seconds",
+          "expected_revision",
+          "request_id",
+          "type"
+        ],
+        "title": "RoadBlockCommand"
+      },
+      "RoadEdgeEffect": {
+        "properties": {
+          "edge_id": {
+            "type": "string",
+            "title": "Edge Id"
+          },
+          "blocked": {
+            "type": "boolean",
+            "title": "Blocked"
+          },
+          "multiplier": {
+            "type": "number",
+            "title": "Multiplier"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "edge_id",
+          "blocked",
+          "multiplier"
+        ],
+        "title": "RoadEdgeEffect"
+      },
+      "RoadEvent": {
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "title": "Event Id"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "ROAD_BLOCK",
+              "TRAFFIC_CONGESTION"
+            ],
+            "title": "Type"
+          },
+          "edge_id": {
+            "type": "string",
+            "title": "Edge Id"
+          },
+          "multiplier": {
+            "type": "number",
+            "title": "Multiplier"
+          },
+          "sequence": {
+            "type": "integer",
+            "title": "Sequence"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "scenario",
+              "sandbox"
+            ],
+            "title": "Source"
+          },
+          "accepted_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Accepted At"
+          },
+          "scheduled_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Scheduled At"
+          },
+          "ends_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Ends At"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "scheduled",
+              "active",
+              "expired"
+            ],
+            "title": "Status",
+            "default": "scheduled"
+          },
+          "applied_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Applied At"
+          },
+          "expired_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expired At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "event_id",
+          "type",
+          "edge_id",
+          "multiplier",
+          "sequence",
+          "source",
+          "accepted_at",
+          "scheduled_at",
+          "ends_at"
+        ],
+        "title": "RoadEvent"
+      },
+      "RoadEventResponse": {
+        "properties": {
+          "session": {
+            "$ref": "#/components/schemas/SessionView"
+          },
+          "event": {
+            "$ref": "#/components/schemas/RoadEvent"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "session",
+          "event"
+        ],
+        "title": "RoadEventResponse"
+      },
+      "RoadOverlayView": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "edges": {
+            "items": {
+              "$ref": "#/components/schemas/RoadEdgeEffect"
+            },
+            "type": "array",
+            "title": "Edges"
+          },
+          "policy": {
+            "type": "string",
+            "title": "Policy"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "edges",
+          "policy"
+        ],
+        "title": "RoadOverlayView"
       },
       "RouteRequest": {
         "properties": {
@@ -2650,6 +3518,369 @@
         ],
         "title": "ScenarioInfo"
       },
+      "SessionView": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id"
+          },
+          "algorithm": {
+            "type": "string",
+            "enum": [
+              "greedy_fleet_v2",
+              "alns_online_v1"
+            ],
+            "title": "Algorithm"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "active",
+              "finished",
+              "resource_limit",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "snapshot": {
+            "$ref": "#/components/schemas/LiveSnapshot"
+          },
+          "routes": {
+            "$ref": "#/components/schemas/GeoCollection"
+          },
+          "events": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Events"
+          },
+          "event_count": {
+            "type": "integer",
+            "title": "Event Count"
+          },
+          "queue_size": {
+            "type": "integer",
+            "title": "Queue Size"
+          },
+          "event_schedule": {
+            "items": {
+              "$ref": "#/components/schemas/TaskEvent"
+            },
+            "type": "array",
+            "title": "Event Schedule"
+          },
+          "road_events": {
+            "items": {
+              "$ref": "#/components/schemas/RoadEvent"
+            },
+            "type": "array",
+            "title": "Road Events"
+          },
+          "road_overlay": {
+            "$ref": "#/components/schemas/RoadOverlayView"
+          },
+          "shipper_events": {
+            "items": {
+              "$ref": "#/components/schemas/ShipperEvent"
+            },
+            "type": "array",
+            "title": "Shipper Events"
+          },
+          "shipper_overlay": {
+            "$ref": "#/components/schemas/ShipperOverlayView"
+          },
+          "requested_until": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Requested Until"
+          },
+          "reached_target": {
+            "type": "boolean",
+            "title": "Reached Target"
+          },
+          "limits": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Limits"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "scenario_id",
+          "algorithm",
+          "revision",
+          "status",
+          "snapshot",
+          "routes",
+          "events",
+          "event_count",
+          "queue_size",
+          "event_schedule",
+          "road_events",
+          "road_overlay",
+          "shipper_events",
+          "shipper_overlay",
+          "requested_until",
+          "reached_target",
+          "limits"
+        ],
+        "title": "SessionView"
+      },
+      "ShipperCommand": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "SHIPPER_BREAKDOWN",
+              "SHIPPER_UNAVAILABLE"
+            ],
+            "title": "Type"
+          },
+          "shipper_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Shipper Id"
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "maximum": 7200.0,
+            "minimum": 1.0,
+            "title": "Duration Seconds"
+          },
+          "scheduled_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scheduled At"
+          },
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Expected Revision"
+          },
+          "request_id": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Request Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "type",
+          "shipper_id",
+          "duration_seconds",
+          "expected_revision",
+          "request_id"
+        ],
+        "title": "ShipperCommand"
+      },
+      "ShipperEffect": {
+        "properties": {
+          "shipper_id": {
+            "type": "string",
+            "title": "Shipper Id"
+          },
+          "phase": {
+            "type": "string",
+            "enum": [
+              "stopping_at_node",
+              "finishing_service",
+              "stopped",
+              "horizon_stopped"
+            ],
+            "title": "Phase"
+          },
+          "event_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Event Ids"
+          },
+          "ends_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ends At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "shipper_id",
+          "phase",
+          "event_ids",
+          "ends_at"
+        ],
+        "title": "ShipperEffect"
+      },
+      "ShipperEvent": {
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "title": "Event Id"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "SHIPPER_BREAKDOWN",
+              "SHIPPER_UNAVAILABLE"
+            ],
+            "title": "Type"
+          },
+          "shipper_id": {
+            "type": "string",
+            "title": "Shipper Id"
+          },
+          "sequence": {
+            "type": "integer",
+            "title": "Sequence"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "scenario",
+              "sandbox"
+            ],
+            "title": "Source"
+          },
+          "accepted_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Accepted At"
+          },
+          "scheduled_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Scheduled At"
+          },
+          "ends_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Ends At"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "scheduled",
+              "active",
+              "expired"
+            ],
+            "title": "Status",
+            "default": "scheduled"
+          },
+          "applied_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Applied At"
+          },
+          "expired_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expired At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "event_id",
+          "type",
+          "shipper_id",
+          "sequence",
+          "source",
+          "accepted_at",
+          "scheduled_at",
+          "ends_at"
+        ],
+        "title": "ShipperEvent"
+      },
+      "ShipperEventResponse": {
+        "properties": {
+          "session": {
+            "$ref": "#/components/schemas/SessionView"
+          },
+          "event": {
+            "$ref": "#/components/schemas/ShipperEvent"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "session",
+          "event"
+        ],
+        "title": "ShipperEventResponse"
+      },
+      "ShipperOverlayView": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "shippers": {
+            "items": {
+              "$ref": "#/components/schemas/ShipperEffect"
+            },
+            "type": "array",
+            "title": "Shippers"
+          },
+          "policy": {
+            "type": "string",
+            "title": "Policy"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "revision",
+          "shippers",
+          "policy"
+        ],
+        "title": "ShipperOverlayView"
+      },
       "ShipperView": {
         "properties": {
           "shipper_id": {
@@ -2787,6 +4018,117 @@
           "metrics"
         ],
         "title": "Snapshot"
+      },
+      "TaskEvent": {
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "title": "Event Id"
+          },
+          "type": {
+            "type": "string",
+            "const": "NEW_TASK",
+            "title": "Type",
+            "default": "NEW_TASK"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "scenario",
+              "sandbox"
+            ],
+            "title": "Source"
+          },
+          "sequence": {
+            "type": "integer",
+            "title": "Sequence"
+          },
+          "task_id": {
+            "type": "string",
+            "title": "Task Id"
+          },
+          "shop_id": {
+            "type": "string",
+            "title": "Shop Id"
+          },
+          "quantity": {
+            "type": "integer",
+            "title": "Quantity"
+          },
+          "accepted_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Accepted At"
+          },
+          "scheduled_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Scheduled At"
+          },
+          "ready_time": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Ready Time"
+          },
+          "deadline": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Deadline"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "scheduled",
+              "applied"
+            ],
+            "title": "Status",
+            "default": "scheduled"
+          },
+          "applied_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Applied At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "event_id",
+          "source",
+          "sequence",
+          "task_id",
+          "shop_id",
+          "quantity",
+          "accepted_at",
+          "scheduled_at",
+          "ready_time",
+          "deadline"
+        ],
+        "title": "TaskEvent"
+      },
+      "TaskEventResponse": {
+        "properties": {
+          "session": {
+            "$ref": "#/components/schemas/SessionView"
+          },
+          "event": {
+            "$ref": "#/components/schemas/TaskEvent"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "session",
+          "event"
+        ],
+        "title": "TaskEventResponse"
       },
       "TaskView": {
         "properties": {

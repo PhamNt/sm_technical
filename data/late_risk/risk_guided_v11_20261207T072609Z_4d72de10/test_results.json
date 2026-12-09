@@ -1,0 +1,35 @@
+{
+  "tests": {
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_risk_guided_alns_v11.py tests/test_risk_guided_alns.py tests/test_risk_guided_search_diagnostics.py",
+    "passed": 23,
+    "failed": 0
+  },
+  "protected_manifest_passed": 152,
+  "all_frozen_input_and_output_hashes_verified": true,
+  "independent_supported_subset_anchor_checks": 60,
+  "new_bests": [
+    {
+      "at": "2019-03-04T12:19:43.623654-05:00",
+      "iteration": 11,
+      "operator": "random",
+      "repair": "regret2",
+      "objective": [
+        0,
+        384.774869,
+        29824.643929595983
+      ]
+    }
+  ],
+  "source_sha256": {
+    "tests/test_risk_guided_alns_v11.py": "e22588f568ae564063c8db78622ddb8e64edda59f88bb1152c6568fac5f5b9bc"
+  },
+  "output_sha256": {
+    "configuration.json": "62bd8a6fa66c6d725d61fa5ce1f6e984866b431e1665585a7f3f5b3a9fc76c7b",
+    "diagnosis.json": "7c4bd93a6ad09ef922d390fcb54f96f6024ab22bc88fe706038ca311c6104dd9",
+    "OFF.json": "f68cf150221cbf08764b4a99f46b63424b4c57a1b4723c83e96c988f44353d3f",
+    "ON.json": "188546c46dd77d1d99c50770d33904317cccba329170dc8e4b939ad8181b7c29",
+    "ON_repeat.json": "ace9b3bd5010d4c5b9683c35edce0205026353922138bf30c71706062d419159",
+    "summary.json": "9130192bf6ceb1d0c84bccd19434bc04b03acf5ac216b7011d1ea2174598b348",
+    "verification.json": "0337fa023ab904ddc787bf751e9f1c69e9b2dd7bc757e40466b3b36159a4d9f1"
+  }
+}

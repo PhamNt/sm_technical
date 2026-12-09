@@ -1,0 +1,21 @@
+{
+  "tests": {
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_risk_guided_search_diagnostics.py tests/test_risk_guided_alns.py",
+    "passed": 18,
+    "failed": 0
+  },
+  "protected_manifest_passed": 152,
+  "all_frozen_input_and_output_hashes_verified": true,
+  "plans_compared_by_full_ordered_trip_shipper_stop_task_signature": true,
+  "all_19_match_incumbent_before_destroy": true,
+  "source_sha256": {
+    "tests/test_risk_guided_search_diagnostics.py": "84d62ea93c36ca53bf4b4f1fee1419b3cddf9eea4aea0695053540f321634b05"
+  },
+  "output_sha256": {
+    "configuration.json": "e9c958ee7c33c6f2ab07c864f648bd9cb87b0c694d7669c5c5e05372cf8be175",
+    "diagnosis.json": "551c20d3f72ef88fd992ec9ba80f703eea4f1d2b69a397bd924d5740b25b614c",
+    "OFF_diagnostics.json": "97f13ac50cdb01d1ce9ba6dbc31d3a28f3e84675ffa06d0a4cd9b7433d9328b3",
+    "ON_diagnostics.json": "162cba5f30bfce4f09daa2d6d58850369288d8f7469105a5e97e394e98de0b46",
+    "verification.json": "076ad479b06b1fac06b334beeba9990ec85d5277e870b6a276e257196d2b28c2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "tests": {
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_risk_guided_alns.py tests/test_risk_shadow_pilot.py tests/test_risk_shadow_pilot2.py",
+    "passed": 16,
+    "failed": 0
+  },
+  "protected_manifest_passed": 152,
+  "frozen_input_and_output_hashes_verified": true,
+  "risk_highest_priority_and_task_id_tie_break_checked_on_real_calls": 36,
+  "changed_actual_removed_task_sets": 19,
+  "all_49_dispatch_decisions_and_selected_solutions_identical": true,
+  "search_trace_changed": true,
+  "output_sha256": {
+    "A_original.json": "c250d22da4107ebcdb73a552bd348a53c46179e125a58387544572a830994214",
+    "B_repeat.json": "8f072b9a2c4684ec88fca280aa5842e89d6e26920de20357c5cba7adc45d9385",
+    "B_risk_on.json": "f68189348acd2329d0358e0752c7bb600057f9b1829ccfe74a2ba4b444bc3d3f",
+    "configuration.json": "e70cec6cfe34f9cdf708b96696e3d39181431e606c9981cf26cbe837f386c886",
+    "OFF_audit.json": "aace15cb8bafe90bfa75fc86c7f7cfd3c249cc85339de3172152b69d42a6fd2d",
+    "summary.json": "8cb934d70063aed61781b0d1a65b61867230c86fd19f3b7d2df36f935fecb800",
+    "verification.json": "3c86a95ee244e405be338d4c5f9f2f59b27e85bee9748b49c20580689199523e"
+  }
+}

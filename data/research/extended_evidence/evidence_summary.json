@@ -1,0 +1,1895 @@
+{
+  "schema_version": "extended_evidence_v1",
+  "created_at_utc": "2026-12-04T16:04:14.593834+00:00",
+  "units": {
+    "U": "tasks without completed pickup by horizon",
+    "L": "TOTAL completed-task pickup lateness in seconds, not mean lateness",
+    "T": "executed simulated travel seconds including partial edges at horizon",
+    "classification_metrics": "fractions; percentages explicitly labelled"
+  },
+  "source_artifacts": [
+    {
+      "role": "cat_csv",
+      "path": "data/late_risk/extended_evaluation/threshold_metrics.csv",
+      "sha256": "05c620b7a4071b8fa4c667ed8d12aaf48c91137922563e903ee92d03925966b4",
+      "bytes": 8637
+    },
+    {
+      "role": "cat_json",
+      "path": "data/late_risk/extended_evaluation/selected_threshold.json",
+      "sha256": "47bc1caad7cd8c55249d4f43811b8a4e935ff3450622530abc1260c3cbcf88e2",
+      "bytes": 9867
+    },
+    {
+      "role": "abl_csv",
+      "path": "data/simulation/extended_evaluation/ablation/multiseed_pilot/summary.csv",
+      "sha256": "997e2bbb5cd3c67847f4ed0806164efcf8a651928e142254765af18eaa90bec9",
+      "bytes": 10774
+    },
+    {
+      "role": "abl_json",
+      "path": "data/simulation/extended_evaluation/ablation/multiseed_pilot/summary.json",
+      "sha256": "cbf704915b354ae204c187b5b1aecd3f114a217da3b1e20e456dfe4af6688d46",
+      "bytes": 8033
+    },
+    {
+      "role": "abl_30",
+      "path": "data/simulation/extended_evaluation/ablation/smoke_30/summary.json",
+      "sha256": "50c8d761f6b14edbf846f851efeb3659b860ffd80009d1e1167e5f1959d8a4fc",
+      "bytes": 116887
+    },
+    {
+      "role": "abl_60",
+      "path": "data/simulation/extended_evaluation/ablation/batch_60/summary.json",
+      "sha256": "75ed3a0a1c0e9ad28669d1e5244f9ad7765e64d0c6d67a56a149439ff8cd0747",
+      "bytes": 116878
+    },
+    {
+      "role": "abl_100",
+      "path": "data/simulation/extended_evaluation/ablation/batch_100/summary.json",
+      "sha256": "0e590687a61f03bc76956b932f7b146b702c63a9a67524a3de8521fb62024e1f",
+      "bytes": 116879
+    },
+    {
+      "role": "stress_csv",
+      "path": "data/simulation/extended_evaluation/stress/multiseed_pilot/summary.csv",
+      "sha256": "cd1b7f104de91feb0c17574e21f0c747400a1cf3dcece849ea3ef79edd748b31",
+      "bytes": 18218
+    },
+    {
+      "role": "stress_json",
+      "path": "data/simulation/extended_evaluation/stress/multiseed_pilot/summary.json",
+      "sha256": "41491bfa9b85458fc1663647f2880d07ef5e37794a098a98dbe8e63ab80e8c39",
+      "bytes": 33037
+    },
+    {
+      "role": "stress_png",
+      "path": "data/simulation/extended_evaluation/stress/multiseed_pilot/total_lateness.png",
+      "sha256": "8e49e9c4d5b4f1f4790fe75474fe0849bf6766caabc63baaaa403b4138d7ecff",
+      "bytes": 100702
+    },
+    {
+      "role": "smoke_csv",
+      "path": "data/simulation/extended_evaluation/stress/smoke/summary.csv",
+      "sha256": "a438f7a06aacc5fe09986277b418dad772de603f574d95cf417377610a8ab297",
+      "bytes": 6098
+    },
+    {
+      "role": "smoke_json",
+      "path": "data/simulation/extended_evaluation/stress/smoke/summary.json",
+      "sha256": "3f5867865b7c142499b082ee0f751d51dd6fada16e5cfae802b0741a2b125cc8",
+      "bytes": 9277
+    }
+  ],
+  "catboost": {
+    "threshold": 0.1,
+    "selection_split": "VAL only",
+    "selection_rule": {
+      "dataset": "historical_phase10_step1",
+      "split": "val",
+      "population": "supported early-warning observations",
+      "grid": [
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9
+      ],
+      "minimum_precision": 0.7,
+      "objective": "maximum recall, tie: higher threshold",
+      "prediction_rule": "probability_catboost >= threshold",
+      "fallback": null,
+      "minimum_samples": 50,
+      "minimum_per_class": 5
+    },
+    "primary_supported_metrics_separate_splits": {
+      "val": {
+        "dataset": "historical_phase10_step1",
+        "split": "val",
+        "population": "supported",
+        "threshold": 0.1,
+        "n": 2279,
+        "positive": 623,
+        "negative": 1656,
+        "TP": 602,
+        "FP": 204,
+        "TN": 1452,
+        "FN": 21,
+        "precision": 0.7468982630272953,
+        "recall": 0.9662921348314607,
+        "f1": 0.8425472358292512,
+        "alerts": 806,
+        "sufficient_data": true,
+        "status": "OK"
+      },
+      "test": {
+        "dataset": "historical_phase10_step1",
+        "split": "test",
+        "population": "supported",
+        "threshold": 0.1,
+        "n": 2232,
+        "positive": 590,
+        "negative": 1642,
+        "TP": 583,
+        "FP": 192,
+        "TN": 1450,
+        "FN": 7,
+        "precision": 0.752258064516129,
+        "recall": 0.988135593220339,
+        "f1": 0.8542124542124542,
+        "alerts": 775,
+        "sufficient_data": true,
+        "status": "OK"
+      },
+      "final_validation": {
+        "dataset": "fresh_seed_final_validation",
+        "split": "final_validation",
+        "population": "supported",
+        "threshold": 0.1,
+        "n": 1280,
+        "positive": 79,
+        "negative": 1201,
+        "TP": 74,
+        "FP": 82,
+        "TN": 1119,
+        "FN": 5,
+        "precision": 0.47435897435897434,
+        "recall": 0.9367088607594937,
+        "f1": 0.6297872340425532,
+        "alerts": 156,
+        "sufficient_data": true,
+        "status": "OK"
+      }
+    },
+    "sample_accounting": {
+      "val": {
+        "source_rows": 2878,
+        "early_warning_rows": 2279,
+        "excluded_overdue": 599,
+        "supported_rows": 2279,
+        "unsupported_rows": 0,
+        "outside_train_range_by_feature": {
+          "predicted_slack_seconds": 0,
+          "stop_position": 0,
+          "trip_stop_count": 0,
+          "trip_predicted_travel_seconds": 0,
+          "trip_predicted_waiting_seconds": 0,
+          "task_quantity": 0,
+          "trip_total_parcels": 0
+        },
+        "duplicates": 0,
+        "invalid_labels": 0
+      },
+      "test": {
+        "source_rows": 2866,
+        "early_warning_rows": 2238,
+        "excluded_overdue": 628,
+        "supported_rows": 2232,
+        "unsupported_rows": 6,
+        "outside_train_range_by_feature": {
+          "predicted_slack_seconds": 0,
+          "stop_position": 0,
+          "trip_stop_count": 0,
+          "trip_predicted_travel_seconds": 0,
+          "trip_predicted_waiting_seconds": 6,
+          "task_quantity": 0,
+          "trip_total_parcels": 0
+        },
+        "duplicates": 0,
+        "invalid_labels": 0
+      },
+      "final_validation": {
+        "source_rows": 1280,
+        "early_warning_rows": 1280,
+        "excluded_overdue": 0,
+        "supported_rows": 1280,
+        "unsupported_rows": 0,
+        "outside_train_range_by_feature": {
+          "predicted_slack_seconds": 0,
+          "stop_position": 0,
+          "trip_stop_count": 0,
+          "trip_predicted_travel_seconds": 0,
+          "trip_predicted_waiting_seconds": 0,
+          "task_quantity": 0,
+          "trip_total_parcels": 0
+        },
+        "duplicates": 0,
+        "invalid_labels": 0
+      }
+    },
+    "near_deadline_supported_metrics": [
+      {
+        "dataset": "historical_phase10_step1",
+        "split": "val",
+        "population": "supported_slack_0_300",
+        "threshold": 0.1,
+        "n": 354,
+        "positive": 193,
+        "negative": 161,
+        "TP": 192,
+        "FP": 135,
+        "TN": 26,
+        "FN": 1,
+        "precision": 0.5871559633027523,
+        "recall": 0.9948186528497409,
+        "f1": 0.7384615384615385,
+        "alerts": 327,
+        "sufficient_data": true,
+        "status": "OK"
+      },
+      {
+        "dataset": "historical_phase10_step1",
+        "split": "test",
+        "population": "supported_slack_0_300",
+        "threshold": 0.1,
+        "n": 356,
+        "positive": 201,
+        "negative": 155,
+        "TP": 200,
+        "FP": 120,
+        "TN": 35,
+        "FN": 1,
+        "precision": 0.625,
+        "recall": 0.9950248756218906,
+        "f1": 0.7677543186180422,
+        "alerts": 320,
+        "sufficient_data": true,
+        "status": "OK"
+      },
+      {
+        "dataset": "fresh_seed_final_validation",
+        "split": "final_validation",
+        "population": "supported_slack_0_300",
+        "threshold": 0.1,
+        "n": 95,
+        "positive": 52,
+        "negative": 43,
+        "TP": 50,
+        "FP": 33,
+        "TN": 10,
+        "FN": 2,
+        "precision": 0.6024096385542169,
+        "recall": 0.9615384615384616,
+        "f1": 0.7407407407407407,
+        "alerts": 83,
+        "sufficient_data": true,
+        "status": "OK"
+      }
+    ],
+    "final_precision_target_met": false,
+    "final_precision_shortfall_percentage_points": 22.564102564102562,
+    "overlap_source_reported": {
+      "test_vs_final": {
+        "case_id+algorithm+task_id": 0,
+        "case_id": 0,
+        "demand_seed": 0,
+        "traffic_seed": 0,
+        "feature_time_outcome_fingerprint": 0
+      },
+      "train_val_vs_final": {
+        "case_id+algorithm+task_id": 0,
+        "case_id": 0,
+        "demand_seed": 0,
+        "traffic_seed": 0,
+        "feature_time_outcome_fingerprint": 0
+      },
+      "historical_group_split_disjoint": true,
+      "observation_key": [
+        "case_id",
+        "algorithm",
+        "task_id"
+      ],
+      "independent_test_sets_claimed": false,
+      "pooled": false,
+      "dependence": "TEST and final share graph, model, locations, simulated date and Traffic V2 calibration/generator. Policies are paired; tasks cluster within trips/cases and demand/traffic seeds are crossed. Disjoint observed seeds/IDs do not prove statistical independence; no IID intervals or pooled estimate."
+    },
+    "split_pooling": false,
+    "provenance_scope": "Observation-level overlap/labels/support were checked in the original study; this synthesis reads aggregate artifacts only.",
+    "model_bundle_sha256_source_reported": "8fb144f9dde879f9613132007defee0776726f4c9272c37501367c1b67ddd0c5",
+    "limitations": [
+      "VAL previously selected the model/configuration; threshold tuning remains development use.",
+      "TEST and final remain separate and are not claimed independent.",
+      "Alert classification only; no human intervention or operational lateness reduction evaluated."
+    ]
+  },
+  "ablation": {
+    "configurations": {
+      "A": {
+        "optimizer": "greedy",
+        "predictor": "constant_train"
+      },
+      "B": {
+        "optimizer": "greedy",
+        "predictor": "lightgbm"
+      },
+      "C": {
+        "optimizer": "alns",
+        "predictor": "constant_train"
+      },
+      "D": {
+        "optimizer": "alns",
+        "predictor": "lightgbm"
+      }
+    },
+    "baseline_train_mph": 14.253,
+    "primary_pilot": {
+      "plan": {
+        "workloads": [
+          60,
+          100
+        ],
+        "demand_seeds_per_workload": [
+          11001,
+          11002
+        ],
+        "traffic_seeds": [
+          7301
+        ],
+        "deadline_after_ready_minutes": 30,
+        "scenarios": 4,
+        "runs": 16,
+        "configuration_order": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "selection": "Fixed before execution; reused registered experiment seeds, not fresh held-out seeds",
+        "generation": "generate_scenario(n, scenario_seed=demand_seed-n); replace deadline with ready+offset",
+        "replays": 0
+      },
+      "scenarios": 4,
+      "runs": 16,
+      "outcomes": {
+        "predictor_greedy": {
+          "first": "A",
+          "second": "B",
+          "second_win_tie_loss": [
+            3,
+            0,
+            1
+          ],
+          "pairs": 4,
+          "T_comparable_pairs": 0
+        },
+        "predictor_alns": {
+          "first": "C",
+          "second": "D",
+          "second_win_tie_loss": [
+            4,
+            0,
+            0
+          ],
+          "pairs": 4,
+          "T_comparable_pairs": 0
+        },
+        "optimizer_constant": {
+          "first": "A",
+          "second": "C",
+          "second_win_tie_loss": [
+            4,
+            0,
+            0
+          ],
+          "pairs": 4,
+          "T_comparable_pairs": 1
+        },
+        "optimizer_lightgbm": {
+          "first": "B",
+          "second": "D",
+          "second_win_tie_loss": [
+            3,
+            0,
+            1
+          ],
+          "pairs": 4,
+          "T_comparable_pairs": 0
+        }
+      },
+      "per_case_pairs": [
+        {
+          "scenario_id": "ablation_n60_d30_g11001_t7301",
+          "workload": 60,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "predictor_greedy",
+          "first": "A",
+          "second": "B",
+          "winner": "B",
+          "first_U_L_T": [
+            0.0,
+            972.819934,
+            49065.997715000005
+          ],
+          "second_U_L_T": [
+            0.0,
+            53.022129,
+            45906.590415000006
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11002_t7301",
+          "workload": 60,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "predictor_greedy",
+          "first": "A",
+          "second": "B",
+          "winner": "A",
+          "first_U_L_T": [
+            0.0,
+            106.356659,
+            55536.452988000005
+          ],
+          "second_U_L_T": [
+            0.0,
+            145.935277,
+            49213.240625
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11001_t7301",
+          "workload": 100,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "predictor_greedy",
+          "first": "A",
+          "second": "B",
+          "winner": "B",
+          "first_U_L_T": [
+            0.0,
+            4243.662426,
+            65736.293949
+          ],
+          "second_U_L_T": [
+            0.0,
+            1669.995913,
+            61306.89388
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11002_t7301",
+          "workload": 100,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "predictor_greedy",
+          "first": "A",
+          "second": "B",
+          "winner": "B",
+          "first_U_L_T": [
+            0.0,
+            6965.156526,
+            74349.42015800001
+          ],
+          "second_U_L_T": [
+            0.0,
+            1383.842245,
+            66989.532471
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11001_t7301",
+          "workload": 60,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "predictor_alns",
+          "first": "C",
+          "second": "D",
+          "winner": "D",
+          "first_U_L_T": [
+            0.0,
+            227.741479,
+            48778.375783
+          ],
+          "second_U_L_T": [
+            0.0,
+            0.0,
+            45777.032193
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11002_t7301",
+          "workload": 60,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "predictor_alns",
+          "first": "C",
+          "second": "D",
+          "winner": "D",
+          "first_U_L_T": [
+            0.0,
+            106.356659,
+            55362.36028500001
+          ],
+          "second_U_L_T": [
+            0.0,
+            0.0,
+            49713.518325
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11001_t7301",
+          "workload": 100,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "predictor_alns",
+          "first": "C",
+          "second": "D",
+          "winner": "D",
+          "first_U_L_T": [
+            0.0,
+            2875.669786,
+            64626.705324
+          ],
+          "second_U_L_T": [
+            0.0,
+            1533.928058,
+            60155.037686
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11002_t7301",
+          "workload": 100,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "predictor_alns",
+          "first": "C",
+          "second": "D",
+          "winner": "D",
+          "first_U_L_T": [
+            0.0,
+            2622.999083,
+            67623.54331499999
+          ],
+          "second_U_L_T": [
+            0.0,
+            1549.923333,
+            66768.35159399999
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11001_t7301",
+          "workload": 60,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_constant",
+          "first": "A",
+          "second": "C",
+          "winner": "C",
+          "first_U_L_T": [
+            0.0,
+            972.819934,
+            49065.997715000005
+          ],
+          "second_U_L_T": [
+            0.0,
+            227.741479,
+            48778.375783
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11002_t7301",
+          "workload": 60,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_constant",
+          "first": "A",
+          "second": "C",
+          "winner": "C",
+          "first_U_L_T": [
+            0.0,
+            106.356659,
+            55536.452988000005
+          ],
+          "second_U_L_T": [
+            0.0,
+            106.356659,
+            55362.36028500001
+          ],
+          "U_L_equivalent": true,
+          "T_delta_seconds_second_minus_first": -174.0927029999948,
+          "T_reduction_percent": 0.3134746524730554,
+          "first_differing_component": "T"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11001_t7301",
+          "workload": 100,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_constant",
+          "first": "A",
+          "second": "C",
+          "winner": "C",
+          "first_U_L_T": [
+            0.0,
+            4243.662426,
+            65736.293949
+          ],
+          "second_U_L_T": [
+            0.0,
+            2875.669786,
+            64626.705324
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11002_t7301",
+          "workload": 100,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_constant",
+          "first": "A",
+          "second": "C",
+          "winner": "C",
+          "first_U_L_T": [
+            0.0,
+            6965.156526,
+            74349.42015800001
+          ],
+          "second_U_L_T": [
+            0.0,
+            2622.999083,
+            67623.54331499999
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11001_t7301",
+          "workload": 60,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_lightgbm",
+          "first": "B",
+          "second": "D",
+          "winner": "D",
+          "first_U_L_T": [
+            0.0,
+            53.022129,
+            45906.590415000006
+          ],
+          "second_U_L_T": [
+            0.0,
+            0.0,
+            45777.032193
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11002_t7301",
+          "workload": 60,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_lightgbm",
+          "first": "B",
+          "second": "D",
+          "winner": "D",
+          "first_U_L_T": [
+            0.0,
+            145.935277,
+            49213.240625
+          ],
+          "second_U_L_T": [
+            0.0,
+            0.0,
+            49713.518325
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11001_t7301",
+          "workload": 100,
+          "demand_seed": 11001,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_lightgbm",
+          "first": "B",
+          "second": "D",
+          "winner": "D",
+          "first_U_L_T": [
+            0.0,
+            1669.995913,
+            61306.89388
+          ],
+          "second_U_L_T": [
+            0.0,
+            1533.928058,
+            60155.037686
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11002_t7301",
+          "workload": 100,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_lightgbm",
+          "first": "B",
+          "second": "D",
+          "winner": "B",
+          "first_U_L_T": [
+            0.0,
+            1383.842245,
+            66989.532471
+          ],
+          "second_U_L_T": [
+            0.0,
+            1549.923333,
+            66768.35159399999
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        }
+      ],
+      "losses_preserved": [
+        {
+          "scenario_id": "ablation_n60_d30_g11002_t7301",
+          "workload": 60,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "predictor_greedy",
+          "first": "A",
+          "second": "B",
+          "winner": "A",
+          "first_U_L_T": [
+            0.0,
+            106.356659,
+            55536.452988000005
+          ],
+          "second_U_L_T": [
+            0.0,
+            145.935277,
+            49213.240625
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11002_t7301",
+          "workload": 100,
+          "demand_seed": 11002,
+          "traffic_seed": 7301,
+          "comparison": "optimizer_lightgbm",
+          "first": "B",
+          "second": "D",
+          "winner": "B",
+          "first_U_L_T": [
+            0.0,
+            1383.842245,
+            66989.532471
+          ],
+          "second_U_L_T": [
+            0.0,
+            1549.923333,
+            66768.35159399999
+          ],
+          "U_L_equivalent": false,
+          "T_delta_seconds_second_minus_first": null,
+          "T_reduction_percent": null,
+          "first_differing_component": "L"
+        }
+      ],
+      "T_comparable_pair_count": 1,
+      "T_interaction_eligible_cases": 0,
+      "T_interaction": [
+        {
+          "scenario_id": "ablation_n60_d30_g11001_t7301",
+          "all_four_U_L_equivalent": false,
+          "T_difference_in_differences_seconds": null
+        },
+        {
+          "scenario_id": "ablation_n60_d30_g11002_t7301",
+          "all_four_U_L_equivalent": false,
+          "T_difference_in_differences_seconds": null
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11001_t7301",
+          "all_four_U_L_equivalent": false,
+          "T_difference_in_differences_seconds": null
+        },
+        {
+          "scenario_id": "ablation_n100_d30_g11002_t7301",
+          "all_four_U_L_equivalent": false,
+          "T_difference_in_differences_seconds": null
+        }
+      ]
+    },
+    "exploratory_single_workload_pilots": {
+      "scenarios": 3,
+      "primary_configuration_results": 12,
+      "additional_integrity_replays": 3,
+      "cases": [
+        {
+          "source_summary": "data/simulation/extended_evaluation/ablation/smoke_30/summary.json",
+          "scenario_id": "load_30",
+          "workload": 30,
+          "demand_seed": 5130,
+          "primary_configuration_results": 4,
+          "A_integrity_replay": true,
+          "results": [
+            {
+              "scenario_id": "load_30",
+              "workload": 30,
+              "demand_seed": 5130,
+              "traffic_seed": 7301,
+              "configuration": "A",
+              "optimizer": "greedy",
+              "predictor": "constant_train",
+              "predictor_identity": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 29047.797233999998,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 17684.911933588293
+            },
+            {
+              "scenario_id": "load_30",
+              "workload": 30,
+              "demand_seed": 5130,
+              "traffic_seed": 7301,
+              "configuration": "B",
+              "optimizer": "greedy",
+              "predictor": "lightgbm",
+              "predictor_identity": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 25813.543535999994,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 22388.586405725717
+            },
+            {
+              "scenario_id": "load_30",
+              "workload": 30,
+              "demand_seed": 5130,
+              "traffic_seed": 7301,
+              "configuration": "C",
+              "optimizer": "alns",
+              "predictor": "constant_train",
+              "predictor_identity": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 29047.797233999998,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 17684.911933588293
+            },
+            {
+              "scenario_id": "load_30",
+              "workload": 30,
+              "demand_seed": 5130,
+              "traffic_seed": 7301,
+              "configuration": "D",
+              "optimizer": "alns",
+              "predictor": "lightgbm",
+              "predictor_identity": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 25813.543535999994,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 22388.586405725717
+            }
+          ]
+        },
+        {
+          "source_summary": "data/simulation/extended_evaluation/ablation/batch_60/summary.json",
+          "scenario_id": "load_60",
+          "workload": 60,
+          "demand_seed": 5160,
+          "primary_configuration_results": 4,
+          "A_integrity_replay": true,
+          "results": [
+            {
+              "scenario_id": "load_60",
+              "workload": 60,
+              "demand_seed": 5160,
+              "traffic_seed": 7301,
+              "configuration": "A",
+              "optimizer": "greedy",
+              "predictor": "constant_train",
+              "predictor_identity": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 54540.205087999995,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 32040.901818735885
+            },
+            {
+              "scenario_id": "load_60",
+              "workload": 60,
+              "demand_seed": 5160,
+              "traffic_seed": 7301,
+              "configuration": "B",
+              "optimizer": "greedy",
+              "predictor": "lightgbm",
+              "predictor_identity": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 50777.973318000004,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 41398.87575344895
+            },
+            {
+              "scenario_id": "load_60",
+              "workload": 60,
+              "demand_seed": 5160,
+              "traffic_seed": 7301,
+              "configuration": "C",
+              "optimizer": "alns",
+              "predictor": "constant_train",
+              "predictor_identity": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 53954.399882,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 32190.891150599196
+            },
+            {
+              "scenario_id": "load_60",
+              "workload": 60,
+              "demand_seed": 5160,
+              "traffic_seed": 7301,
+              "configuration": "D",
+              "optimizer": "alns",
+              "predictor": "lightgbm",
+              "predictor_identity": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 50777.973318000004,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 41398.87575344895
+            }
+          ]
+        },
+        {
+          "source_summary": "data/simulation/extended_evaluation/ablation/batch_100/summary.json",
+          "scenario_id": "load_100",
+          "workload": 100,
+          "demand_seed": 5200,
+          "primary_configuration_results": 4,
+          "A_integrity_replay": true,
+          "results": [
+            {
+              "scenario_id": "load_100",
+              "workload": 100,
+              "demand_seed": 5200,
+              "traffic_seed": 7301,
+              "configuration": "A",
+              "optimizer": "greedy",
+              "predictor": "constant_train",
+              "predictor_identity": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 68966.66402899999,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 40240.61417736253
+            },
+            {
+              "scenario_id": "load_100",
+              "workload": 100,
+              "demand_seed": 5200,
+              "traffic_seed": 7301,
+              "configuration": "B",
+              "optimizer": "greedy",
+              "predictor": "lightgbm",
+              "predictor_identity": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 62069.576342,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 49586.39566690391
+            },
+            {
+              "scenario_id": "load_100",
+              "workload": 100,
+              "demand_seed": 5200,
+              "traffic_seed": 7301,
+              "configuration": "C",
+              "optimizer": "alns",
+              "predictor": "constant_train",
+              "predictor_identity": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 67254.03357300001,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 39873.535959432134
+            },
+            {
+              "scenario_id": "load_100",
+              "workload": 100,
+              "demand_seed": 5200,
+              "traffic_seed": 7301,
+              "configuration": "D",
+              "optimizer": "alns",
+              "predictor": "lightgbm",
+              "predictor_identity": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+              "executed_U": 0,
+              "executed_L_seconds": 0.0,
+              "executed_T_seconds": 60757.16484600001,
+              "terminal_estimated_U": 0,
+              "terminal_estimated_L_seconds": 0.0,
+              "terminal_estimated_T_seconds": 49092.10046872233
+            }
+          ]
+        }
+      ]
+    },
+    "counting": "7 source scenario definitions and 28 primary configuration results across separate designs; 3 integrity replays are not new scenarios or independent results.",
+    "forecast_scope": "Primary commit forecasts remain separate from execution. Exploratory terminal estimates may include observed L/completions and are not pure at-commit forecasts.",
+    "limitations": [
+      "Paired A/B/C/D; shared demand across traffic seeds and shared generator prefixes across workloads. One traffic world seed; graph/model/locations/calibration shared. Descriptive pilot, no independent-sample or significance claim.",
+      "No significance claim; T percentages only when U/L equivalent. Zero eligible primary interaction cases does not establish absence of interaction."
+    ]
+  },
+  "stress": {
+    "plan": {
+      "scenarios": 12,
+      "runs": 24,
+      "workload": 60,
+      "demand_seeds": [
+        11001,
+        11002,
+        11003
+      ],
+      "traffic_seed": 7301,
+      "planned_reused_runs": 8,
+      "planned_new_runs": 16,
+      "deadline_after_ready_minutes": 30,
+      "variants": [
+        "baseline_4",
+        "fewer_3",
+        "fewer_2",
+        "burst_4"
+      ],
+      "predictor": "LightGBM",
+      "algorithm_order": [
+        "greedy",
+        "alns"
+      ],
+      "replays": 0,
+      "burst_policy": {
+        "selection": "Fixed transformation before outcomes; identical for both optimizers",
+        "original_release_window_seconds": 21600,
+        "burst_release_window_seconds": 3600,
+        "release_formula": "start + (original_release - start) * 3600 / 21600, rounded to datetime microseconds",
+        "ready_deadline_formula": "original timestamp + (new_release - original_release)",
+        "changed_fields": [
+          "release_time",
+          "ready_time",
+          "deadline"
+        ],
+        "preserved_fields": [
+          "task_id",
+          "shop_id",
+          "quantity",
+          "ready-minus-release",
+          "deadline-minus-ready",
+          "shipper_count=4",
+          "capacity=10",
+          "locations",
+          "service",
+          "traffic_seed",
+          "start_time",
+          "horizon"
+        ],
+        "traffic_note": "Same absolute-time Traffic V2 world; shifted releases naturally sample different clock times"
+      }
+    },
+    "scenarios": 12,
+    "configuration_results": 24,
+    "optimizer_pairs": 12,
+    "reused_smoke_results": 8,
+    "new_runs": 16,
+    "counting": "8 smoke results already included in 24, not added again.",
+    "units": {
+      "U": "tasks not completed at horizon",
+      "L": "completed-task pickup lateness seconds",
+      "T": "actual simulated travel seconds, including partial edges at horizon"
+    },
+    "condition_totals": {
+      "baseline_4": {
+        "greedy": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 397.19606899999997,
+          "T_min_seconds_report_only": 45906.590415000006,
+          "T_max_seconds_report_only": 49213.240625
+        },
+        "alns": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 66.04401,
+          "T_min_seconds_report_only": 45777.032193,
+          "T_max_seconds_report_only": 49713.518325
+        }
+      },
+      "fewer_3": {
+        "greedy": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 1760.304502,
+          "T_min_seconds_report_only": 40269.57697200001,
+          "T_max_seconds_report_only": 44915.182274
+        },
+        "alns": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 1251.746802,
+          "T_min_seconds_report_only": 40652.594172000005,
+          "T_max_seconds_report_only": 44472.70359600001
+        }
+      },
+      "fewer_2": {
+        "greedy": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 54167.940728,
+          "T_min_seconds_report_only": 36430.324554000006,
+          "T_max_seconds_report_only": 38980.514998
+        },
+        "alns": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 37384.845298,
+          "T_min_seconds_report_only": 34456.182371,
+          "T_max_seconds_report_only": 38418.41413
+        }
+      },
+      "burst_4": {
+        "greedy": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 255442.003225,
+          "T_min_seconds_report_only": 30111.796666000002,
+          "T_max_seconds_report_only": 32593.390549
+        },
+        "alns": {
+          "n_runs": 3,
+          "demand_seeds": [
+            11001,
+            11002,
+            11003
+          ],
+          "U_min": 0,
+          "U_max": 0,
+          "sum_total_lateness_seconds_over_3_fixed_seeds": 197103.657283,
+          "T_min_seconds_report_only": 27994.888652,
+          "T_max_seconds_report_only": 29163.208489
+        }
+      }
+    },
+    "win_tie_loss": {
+      "baseline_4": {
+        "alns_win_tie_loss_vs_greedy": [
+          3,
+          0,
+          0
+        ],
+        "pairs": 3
+      },
+      "fewer_3": {
+        "alns_win_tie_loss_vs_greedy": [
+          2,
+          0,
+          1
+        ],
+        "pairs": 3
+      },
+      "fewer_2": {
+        "alns_win_tie_loss_vs_greedy": [
+          3,
+          0,
+          0
+        ],
+        "pairs": 3
+      },
+      "burst_4": {
+        "alns_win_tie_loss_vs_greedy": [
+          3,
+          0,
+          0
+        ],
+        "pairs": 3
+      }
+    },
+    "per_seed_pairs": [
+      {
+        "condition": "baseline_4",
+        "demand_seed": 11001,
+        "greedy_U_L_T": [
+          0.0,
+          53.022129,
+          45906.590415000006
+        ],
+        "alns_U_L_T": [
+          0.0,
+          0.0,
+          45777.032193
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "baseline_4",
+        "demand_seed": 11002,
+        "greedy_U_L_T": [
+          0.0,
+          145.935277,
+          49213.240625
+        ],
+        "alns_U_L_T": [
+          0.0,
+          0.0,
+          49713.518325
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "baseline_4",
+        "demand_seed": 11003,
+        "greedy_U_L_T": [
+          0.0,
+          198.23866299999997,
+          48861.457936
+        ],
+        "alns_U_L_T": [
+          0.0,
+          66.04401,
+          47437.065975
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "fewer_3",
+        "demand_seed": 11001,
+        "greedy_U_L_T": [
+          0.0,
+          332.958057,
+          40269.57697200001
+        ],
+        "alns_U_L_T": [
+          0.0,
+          311.24570900000003,
+          40652.594172000005
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "fewer_3",
+        "demand_seed": 11002,
+        "greedy_U_L_T": [
+          0.0,
+          534.676373,
+          44915.182274
+        ],
+        "alns_U_L_T": [
+          0.0,
+          701.2894689999999,
+          44472.70359600001
+        ],
+        "winner": "greedy",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "fewer_3",
+        "demand_seed": 11003,
+        "greedy_U_L_T": [
+          0.0,
+          892.670072,
+          42090.594488999996
+        ],
+        "alns_U_L_T": [
+          0.0,
+          239.211624,
+          42800.77494
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "fewer_2",
+        "demand_seed": 11001,
+        "greedy_U_L_T": [
+          0.0,
+          11721.044375,
+          36463.67452
+        ],
+        "alns_U_L_T": [
+          0.0,
+          3550.850924,
+          34456.182371
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "fewer_2",
+        "demand_seed": 11002,
+        "greedy_U_L_T": [
+          0.0,
+          22448.911106,
+          38980.514998
+        ],
+        "alns_U_L_T": [
+          0.0,
+          18697.320692,
+          38418.41413
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "fewer_2",
+        "demand_seed": 11003,
+        "greedy_U_L_T": [
+          0.0,
+          19997.985247,
+          36430.324554000006
+        ],
+        "alns_U_L_T": [
+          0.0,
+          15136.673682,
+          35562.518695000006
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "burst_4",
+        "demand_seed": 11001,
+        "greedy_U_L_T": [
+          0.0,
+          80838.349665,
+          30111.796666000002
+        ],
+        "alns_U_L_T": [
+          0.0,
+          52894.902548,
+          27994.888652
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "burst_4",
+        "demand_seed": 11002,
+        "greedy_U_L_T": [
+          0.0,
+          78895.258564,
+          32593.390549
+        ],
+        "alns_U_L_T": [
+          0.0,
+          58479.575872,
+          29163.208489
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      },
+      {
+        "condition": "burst_4",
+        "demand_seed": 11003,
+        "greedy_U_L_T": [
+          0.0,
+          95708.394996,
+          30823.726367
+        ],
+        "alns_U_L_T": [
+          0.0,
+          85729.178863,
+          28862.473763
+        ],
+        "winner": "alns",
+        "T_comparison_eligible": false
+      }
+    ],
+    "greedy_wins_preserved": [
+      {
+        "condition": "fewer_3",
+        "demand_seed": 11002,
+        "greedy_U_L_T": [
+          0.0,
+          534.676373,
+          44915.182274
+        ],
+        "alns_U_L_T": [
+          0.0,
+          701.2894689999999,
+          44472.70359600001
+        ],
+        "winner": "greedy",
+        "T_comparison_eligible": false
+      }
+    ],
+    "within_seed_degradation_vs_4_shippers": [
+      {
+        "condition": "fewer_3",
+        "optimizer": "greedy",
+        "demand_seed": 11001,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 279.935928,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 6.27960557751274,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_3",
+        "optimizer": "greedy",
+        "demand_seed": 11002,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 388.74109599999997,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 3.6637911270761485,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_3",
+        "optimizer": "greedy",
+        "demand_seed": 11003,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 694.431409,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 4.503006923528334,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_3",
+        "optimizer": "alns",
+        "demand_seed": 11001,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 311.24570900000003,
+        "same_U": true,
+        "L_multiplier_vs_baseline": null,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_3",
+        "optimizer": "alns",
+        "demand_seed": 11002,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 701.2894689999999,
+        "same_U": true,
+        "L_multiplier_vs_baseline": null,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_3",
+        "optimizer": "alns",
+        "demand_seed": 11003,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 173.16761400000001,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 3.622003327780975,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_2",
+        "optimizer": "greedy",
+        "demand_seed": 11001,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 11668.022245999999,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 221.0594820702126,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_2",
+        "optimizer": "greedy",
+        "demand_seed": 11002,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 22302.975829,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 153.82785826349578,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_2",
+        "optimizer": "greedy",
+        "demand_seed": 11003,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 19799.746584,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 100.87832990984208,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_2",
+        "optimizer": "alns",
+        "demand_seed": 11001,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 3550.850924,
+        "same_U": true,
+        "L_multiplier_vs_baseline": null,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_2",
+        "optimizer": "alns",
+        "demand_seed": 11002,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 18697.320692,
+        "same_U": true,
+        "L_multiplier_vs_baseline": null,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "fewer_2",
+        "optimizer": "alns",
+        "demand_seed": 11003,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 15070.629672000001,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 229.1907121024299,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "burst_4",
+        "optimizer": "greedy",
+        "demand_seed": 11001,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 80785.327536,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 1524.6153104301036,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "burst_4",
+        "optimizer": "greedy",
+        "demand_seed": 11002,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 78749.323287,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 540.6181437816437,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "burst_4",
+        "optimizer": "greedy",
+        "demand_seed": 11003,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 95510.156333,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 482.7937877890148,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "burst_4",
+        "optimizer": "alns",
+        "demand_seed": 11001,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 52894.902548,
+        "same_U": true,
+        "L_multiplier_vs_baseline": null,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "burst_4",
+        "optimizer": "alns",
+        "demand_seed": 11002,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 58479.575872,
+        "same_U": true,
+        "L_multiplier_vs_baseline": null,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      },
+      {
+        "condition": "burst_4",
+        "optimizer": "alns",
+        "demand_seed": 11003,
+        "traffic_seed": 7301,
+        "delta_U": 0.0,
+        "delta_total_lateness_seconds": 85663.134853,
+        "same_U": true,
+        "L_multiplier_vs_baseline": 1298.0613815393704,
+        "lexicographic_change_vs_4_shippers": "worse",
+        "T_change_interpretable": false,
+        "T_delta_seconds": null
+      }
+    ],
+    "burst_policy": {
+      "selection": "Fixed transformation before outcomes; identical for both optimizers",
+      "original_release_window_seconds": 21600,
+      "burst_release_window_seconds": 3600,
+      "release_formula": "start + (original_release - start) * 3600 / 21600, rounded to datetime microseconds",
+      "ready_deadline_formula": "original timestamp + (new_release - original_release)",
+      "changed_fields": [
+        "release_time",
+        "ready_time",
+        "deadline"
+      ],
+      "preserved_fields": [
+        "task_id",
+        "shop_id",
+        "quantity",
+        "ready-minus-release",
+        "deadline-minus-ready",
+        "shipper_count=4",
+        "capacity=10",
+        "locations",
+        "service",
+        "traffic_seed",
+        "start_time",
+        "horizon"
+      ],
+      "traffic_note": "Same absolute-time Traffic V2 world; shifted releases naturally sample different clock times"
+    },
+    "limitations": [
+      "Conditions within a demand seed share tasks; all seeds share one traffic world, locations, model and calibration. Not IID; no significance or population robustness claim.",
+      "L is TOTAL completed-task pickup lateness, not mean lateness. No T-only ranking when U/L differ. No broad robustness claim."
+    ]
+  },
+  "cross_study_dependence": {
+    "matching_ablation_stress_configuration_results": 4,
+    "matched_conditions": [
+      {
+        "demand_seed": 11001,
+        "optimizer": "greedy"
+      },
+      {
+        "demand_seed": 11001,
+        "optimizer": "alns"
+      },
+      {
+        "demand_seed": 11002,
+        "optimizer": "greedy"
+      },
+      {
+        "demand_seed": 11002,
+        "optimizer": "alns"
+      }
+    ],
+    "basis": "Same task/predictor/optimizer/deadline/seed/world design and executed U,L,T. IDs/timing may differ. Not additive independent validation."
+  },
+  "provenance": {
+    "ablation_predictor_identity": {
+      "constant_train": "6071c1109aea82fe01857c5be2706e3b968433bb26c4e935f9be68920110256f",
+      "lightgbm": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d"
+    },
+    "stress_predictor_identity": "7451603fe2b00ebb3d69bc95074fefd198dac6bb6c4d4aaba80779c8d1e9eb8d",
+    "shared_graph_sha256": "7a0bd6abc9581c74b8845b369b1df14cb81eee81536e6753ce428e838f70eb68",
+    "shared_feature_sha256": "14f37d83b7e55d0b68683a781598f7b424965a7c6839abc4912c42e2ae3141cc",
+    "shared_traffic_calibration_sha256": "2c28ac2fe74fffe47587aaf61f3d19ed128daaed1b8bc4c947004174cdd40385",
+    "runtime_note": "No simulations/inference were run for synthesis; historical execution timing is not synthesis runtime or controlled speedup."
+  },
+  "figures": {
+    "ablation_pilot_evidence.png": {
+      "width": 2720,
+      "height": 1060,
+      "sha256": "6f49015a496c4f808a4cd258e16ed9e8da30752b94395e8f708427d819448c5a",
+      "readable": true
+    },
+    "catboost_threshold_evidence.png": {
+      "width": 2480,
+      "height": 960,
+      "sha256": "05b1f295ac4c961a820b859cb1a7d7e82cf4c5e14f5654011c26fd8b16e2c9f7",
+      "readable": true
+    },
+    "stress_pilot_evidence.png": {
+      "width": 2240,
+      "height": 768,
+      "sha256": "8e49e9c4d5b4f1f4790fe75474fe0849bf6766caabc63baaaa403b4138d7ecff",
+      "readable": true
+    }
+  },
+  "evidence_table": {
+    "file": "evidence_tables.csv",
+    "rows": 163,
+    "sha256": "15ea0bbd065c14a863f318c568d7d6efc0b14b87885940f6bf4ee173315632a3"
+  },
+  "checks": {
+    "status": "PASS",
+    "catboost_57_confusion_matrices_and_rates_recomputed": true,
+    "VAL_threshold_selection_recomputed": true,
+    "sample_counts_checked_separately": true,
+    "ablation_primary_4_scenarios_16_runs": true,
+    "ablation_exploratory_3_scenarios_12_results_3_integrity_replays": true,
+    "stress_12_scenarios_24_results_12_pairs_includes_8_smoke": true,
+    "stress_reused_CSV_artifact_hashes_match": true,
+    "all_outcome_counts_L_totals_and_eligible_percentages_recomputed": true,
+    "all_T_percentages_gated_by_U_L_equivalence": true,
+    "all_within_seed_degradation_recomputed": true,
+    "cross_study_matching_design_results_identified": 4,
+    "PNG_files_readable": 3,
+    "source_artifacts_unchanged": true,
+    "evidence_csv_rows": 163,
+    "scope": "Aggregate arithmetic and metadata checks only. Prior label/support/observation-overlap/runtime-invariant checks are source-reported. No run JSON/event histories, models, training data, simulation or inference loaded.",
+    "sample_exclusion_and_support_accounting_arithmetic": true,
+    "CSV_roundtrip_T_percentage_gate_checked": true
+  },
+  "limitations": [
+    "No VAL/TEST/final pooling or independent TEST/final claim.",
+    "Shared demand/prefixes/worlds and cross-study matching designs are not IID.",
+    "Pilot outcomes are descriptive; no significance test or broad robustness claim.",
+    "No intervention study: alerts are not evidence of reduced operational lateness."
+  ]
+}

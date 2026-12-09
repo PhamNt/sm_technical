@@ -1,0 +1,204 @@
+{
+  "tests": {
+    "command": "python -B -m pytest -q -p no:cacheprovider tests/test_risk_shadow_pilot.py tests/test_risk_shadow_pilot2.py",
+    "passed": 6,
+    "failed": 0
+  },
+  "protected_manifest_passed": 152,
+  "all_input_and_output_hashes_verified": true,
+  "semantic_plan_deduplication_passed": true,
+  "independently_recomputed_pairs": [
+    {
+      "state": 0,
+      "a": "210dba8d0fe105e1",
+      "b": "2d9c7ce6c7e31e86",
+      "a_U_L_T": [
+        0,
+        0.0,
+        3805.820070400616
+      ],
+      "b_U_L_T": [
+        0,
+        9.966553,
+        3750.379189264499
+      ],
+      "a_risk": 0.039530810446448815,
+      "b_risk": 0.8736764271247729,
+      "strict_reversal": false
+    },
+    {
+      "state": 1,
+      "a": "627004d131838414",
+      "b": "630b2ccf7913327c",
+      "a_U_L_T": [
+        0,
+        0.0,
+        9140.568055277745
+      ],
+      "b_U_L_T": [
+        0,
+        241.720375,
+        9014.781540799504
+      ],
+      "a_risk": 0.0936982639655201,
+      "b_risk": 0.9794972235631342,
+      "strict_reversal": false
+    },
+    {
+      "state": 2,
+      "a": "d167dfcbbcc1866d",
+      "b": "5560d183c3da41f2",
+      "a_U_L_T": [
+        0,
+        0.0,
+        10098.642616804513
+      ],
+      "b_U_L_T": [
+        0,
+        97.721889,
+        10136.573900580006
+      ],
+      "a_risk": 0.0024589600708973007,
+      "b_risk": 0.8892987346809508,
+      "strict_reversal": false
+    },
+    {
+      "state": 3,
+      "a": "3c2268dcd01c641b",
+      "b": "09fae6d1ba1dd0b6",
+      "a_U_L_T": [
+        0,
+        0.0,
+        12480.500598543345
+      ],
+      "b_U_L_T": [
+        0,
+        261.046763,
+        12355.852312623058
+      ],
+      "a_risk": 0.17149806005198312,
+      "b_risk": 0.9845211349488568,
+      "strict_reversal": false
+    },
+    {
+      "state": 5,
+      "a": "0db8605de5ac5879",
+      "b": "a6a0e401480a2015",
+      "a_U_L_T": [
+        0,
+        0.0,
+        14012.85953767705
+      ],
+      "b_U_L_T": [
+        0,
+        0.0,
+        14014.247533730091
+      ],
+      "a_risk": 0.019066454495550084,
+      "b_risk": 0.28180854767850244,
+      "strict_reversal": false
+    },
+    {
+      "state": 6,
+      "a": "4891dd0f18fbc6eb",
+      "b": "36ffa325eb03de64",
+      "a_U_L_T": [
+        0,
+        0.0,
+        24955.056217150024
+      ],
+      "b_U_L_T": [
+        0,
+        356.994115,
+        24837.527142099712
+      ],
+      "a_risk": 0.004714816012181142,
+      "b_risk": 0.982016234743445,
+      "strict_reversal": false
+    },
+    {
+      "state": 7,
+      "a": "0c5951f2e151c3e5",
+      "b": "d7deb54b0a83f142",
+      "a_U_L_T": [
+        1,
+        183.74013300000001,
+        26264.105185649998
+      ],
+      "b_U_L_T": [
+        1,
+        488.42810199999997,
+        26481.29068888106
+      ],
+      "a_risk": 2.058271941287217,
+      "b_risk": 2.2088452421437763,
+      "strict_reversal": false
+    },
+    {
+      "state": 7,
+      "a": "0c5951f2e151c3e5",
+      "b": "21ac0dd2069129a1",
+      "a_U_L_T": [
+        1,
+        183.74013300000001,
+        26264.105185649998
+      ],
+      "b_U_L_T": [
+        1,
+        881.783369,
+        26213.315403250836
+      ],
+      "a_risk": 2.058271941287217,
+      "b_risk": 1.9775902304501871,
+      "strict_reversal": true
+    },
+    {
+      "state": 7,
+      "a": "d7deb54b0a83f142",
+      "b": "21ac0dd2069129a1",
+      "a_U_L_T": [
+        1,
+        488.42810199999997,
+        26481.29068888106
+      ],
+      "b_U_L_T": [
+        1,
+        881.783369,
+        26213.315403250836
+      ],
+      "a_risk": 2.2088452421437763,
+      "b_risk": 1.9775902304501871,
+      "strict_reversal": true
+    },
+    {
+      "state": 8,
+      "a": "4f13277df40f5b8d",
+      "b": "31eb51216c1f7b8c",
+      "a_U_L_T": [
+        0,
+        221.462556,
+        26861.73740364385
+      ],
+      "b_U_L_T": [
+        0,
+        612.66551,
+        26883.684372932956
+      ],
+      "a_risk": 0.8189940010740184,
+      "b_risk": 0.9889151002365802,
+      "strict_reversal": false
+    }
+  ],
+  "source_sha256": {
+    "research/risk_aware_alns_shadow2.py": "330af74c55023c60a2b89a7febcf74d4e8b1ea675bc6c626154a57273ba94bcc",
+    "tests/test_risk_shadow_pilot2.py": "88f5d49d3be2b78f36ae304c433e293ee63d1be50576854b189af9c064a5f5a7"
+  },
+  "output_sha256": {
+    "candidates.json": "deb3927619dc971aafc2b79a9e1f4b3c456bbc06e218fbb1c587955fd14fa28e",
+    "configuration.json": "c4280739506ede6df5d51351df80f4d7148b62792221f0d3d2634c4c17f2ff6b",
+    "pilot_n60_d15_g11001_t7301_baseline.json": "c250d22da4107ebcdb73a552bd348a53c46179e125a58387544572a830994214",
+    "pilot_n60_d15_g11001_t7301_shadow.json": "c250d22da4107ebcdb73a552bd348a53c46179e125a58387544572a830994214",
+    "summary.json": "6fb5204f1741a335fa46de49794e615f33fd795c45f598a6e4e9b7e3e9d05a47",
+    "verification.json": "72a24d756775337abbedb6f648e833508cc3594dfd762eff7352befbeb75ba3f"
+  }
+}
