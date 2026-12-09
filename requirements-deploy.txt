@@ -1,0 +1,3 @@
+-r requirements-routing.txt
+# Required to deserialize the dashboard and live risk model.
+catboost==1.2.8
