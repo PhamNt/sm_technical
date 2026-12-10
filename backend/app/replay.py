@@ -21,10 +21,10 @@ from shapely import transform
 from backend.routing.graph import edge_geometry
 from ml.preprocess import ROOT, sha256
 from simulation.checks import replay_digest
-from simulation.run_greedy import make_traffic
 from simulation.domain import utc_time
 from backend.app.dashboard_models import ReplayJob
 from backend.app.late_risk import LazyRiskScorer, committed_rows, WARNINGS
+from backend.app.replay_traffic import ReferenceReplayTraffic
 
 ALGORITHMS = {"greedy_fleet_v2":"greedy", "alns_online_v1":"alns"}
 OP_KEYS = ("baseline_version","algorithm","objective_contract","configuration","simulation","decisions","solution_history",
@@ -436,7 +436,7 @@ class DashboardService:
                     path=ROOT/"data/road/manhattan_working.graphml"
                     if sha256(path)!=self.routing.graph_sha256: raise ValueError("Graph SHA256 mismatch")
                     self.geometry=RoadGeometry(ox.load_graphml(path))
-            traffic=self.traffic_factory(doc) if self.traffic_factory else make_traffic(self.geometry.graph,"v2",doc["scenario"]["traffic_seed"])[0]
+            traffic=self.traffic_factory(doc) if self.traffic_factory else ReferenceReplayTraffic(self.geometry.graph,doc["scenario"]["traffic_seed"])
             if self.traffic_factory is None and traffic.realization_id != self.repository.row(case)["traffic"]["realization_id"]:
                 raise ValueError("Replay V2 realization differs from artifact")
             index=ReplayIndex(doc,algorithm,self.geometry,self.routing,traffic)

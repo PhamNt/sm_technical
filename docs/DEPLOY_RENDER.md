@@ -76,6 +76,20 @@ Sau các bước này, có thể tắt máy cá nhân. Không cần chạy Uvico
   và Dockerfile mới, thay vì chạy entrypoint `backend.app.main:app` cũ.
 - **Hết phiên live:** đóng phiên còn mở hoặc đợi idle timeout 20 phút.
 
+## Trường giao thông của replay trên Linux
+
+Replay dùng `data/deployment/replay_traffic_v2.json`: các giá trị persistent và
+hourly speed knots xuất từ môi trường Windows đã tạo kết quả gốc. Thư viện toán
+Windows/Linux có thể lệch vài ulp khi tính log/cos/erf, làm SHA256 realization
+khác nhau dù seed và dữ liệu giống nhau. File tham chiếu được pin SHA256 trong
+`backend/app/replay_traffic.py`; identity gốc vẫn được tính lại và xác minh.
+Live Sandbox tiếp tục dùng bộ tạo V2 bình thường, không đọc file replay này.
+
+Chỉ xuất lại bằng `python -m scripts.export_replay_traffic` trên môi trường tái
+lập đúng realization ID của tất cả kết quả gốc, rồi kiểm tra và cập nhật hash
+trong module. Không cần xuất lại khi deploy. Không sửa metadata thí nghiệm hoặc
+bỏ kiểm tra identity để né lỗi này.
+
 ## Kiểm tra tại máy (tùy chọn)
 
 Nếu đã cài Docker:
